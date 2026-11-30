@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T01:34:10Z",
-  "source_data_as_of": "2026-11-29T20:38:10Z",
+  "generated_at": "2026-11-30T10:31:28Z",
+  "source_data_as_of": "2026-11-30T08:34:56Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-23T01:34:10Z",
-  "eligible_count_before_dedup": 366,
+  "window_start": "2026-11-23T10:31:28Z",
+  "eligible_count_before_dedup": 375,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "d2363ce369e01a2d87274a3937933e696fb3a98d"
+    "commit": "a1101b827c62c3b10a9590343a319e419954a028"
   },
   "articles": [
     {
@@ -21,7 +21,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50675069",
       "category": "AI",
       "posted_at": "2026-11-28T05:42:49Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 30,
       "comment_count": 6,
       "score_gain_24h_observed": null,
@@ -68,11 +68,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50686688",
       "category": "Other",
       "posted_at": "2026-11-29T10:46:31Z",
-      "fetched_at": "2026-11-29T20:38:10Z",
-      "score": 528,
-      "comment_count": 268,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-11-30T08:34:56Z",
+      "score": 630,
+      "comment_count": 306,
+      "score_gain_24h_observed": 102,
+      "comment_gain_24h_observed": 38,
       "keywords": [],
       "selection_hints": [
         "agent",
@@ -88,9 +88,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50653477",
       "category": "AI",
       "posted_at": "2026-11-26T09:44:23Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 422,
-      "comment_count": 337,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 426,
+      "comment_count": 339,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -110,7 +110,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50638220",
       "category": "Programming",
       "posted_at": "2026-11-25T03:47:42Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 228,
       "comment_count": 84,
       "score_gain_24h_observed": null,
@@ -130,7 +130,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50665488",
       "category": "AI",
       "posted_at": "2026-11-27T11:09:04Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 121,
       "comment_count": 166,
       "score_gain_24h_observed": null,
@@ -150,8 +150,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50671275",
       "category": "AI",
       "posted_at": "2026-11-27T20:23:14Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 88,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 89,
       "comment_count": 38,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -172,7 +172,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50671651",
       "category": "Other",
       "posted_at": "2026-11-27T21:07:34Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 80,
       "comment_count": 35,
       "score_gain_24h_observed": null,
@@ -236,8 +236,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50684551",
       "category": "AI",
       "posted_at": "2026-11-29T02:52:45Z",
-      "fetched_at": "2026-11-29T20:38:10Z",
-      "score": 28,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 29,
       "comment_count": 13,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -281,7 +281,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50620120",
       "category": "Other",
       "posted_at": "2026-11-23T22:10:43Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 26,
       "comment_count": 11,
       "score_gain_24h_observed": null,
@@ -292,26 +292,6 @@
         "MCP"
       ],
       "snippet": ""
-    },
-    {
-      "id": "HN-50608604",
-      "hn_id": 50608604,
-      "title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft",
-      "url": "https://www.kradle.ai?1",
-      "hn_url": "https://news.ycombinator.com/item?id=50608604",
-      "category": "AI",
-      "posted_at": "2026-11-23T07:39:04Z",
-      "fetched_at": "2026-11-27T21:23:03Z",
-      "score": 16,
-      "comment_count": 6,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "agent"
-      ],
-      "snippet": "Hi HN - This is James and Kemal. In past lives we led Firebase and Tensorflow/JAX respectively. HN has been a particularly big part of my (James’) career and the trajectory I’ve taken would be meaningfully different without it. Thank you! Our team shipped a benchmark: KradleBench. We test AI in Minecraft Worlds. 1. The worlds are multi-agent. Humans and other AIs are in there too, often pursuing their own goals. Collaboration and conflict skills fall out of this property. 2. The world are dynami"
     },
     {
       "id": "HN-50675022",
@@ -332,6 +312,28 @@
       "selection_hints": [
         "LLM",
         "token"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50687907",
+      "hn_id": 50687907,
+      "title": "The Tao of Coding with Agent Harnesses",
+      "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
+      "hn_url": "https://news.ycombinator.com/item?id=50687907",
+      "category": "Other",
+      "posted_at": "2026-11-29T13:54:01Z",
+      "fetched_at": "2026-11-30T08:34:56Z",
+      "score": 17,
+      "comment_count": 0,
+      "score_gain_24h_observed": 11,
+      "comment_gain_24h_observed": 0,
+      "keywords": [
+        "coding agent"
+      ],
+      "selection_hints": [
+        "agent",
+        "coding"
       ],
       "snippet": ""
     },
@@ -422,28 +424,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50687907",
-      "hn_id": 50687907,
-      "title": "The Tao of Coding with Agent Harnesses",
-      "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
-      "hn_url": "https://news.ycombinator.com/item?id=50687907",
-      "category": "Other",
-      "posted_at": "2026-11-29T13:54:01Z",
-      "fetched_at": "2026-11-29T20:38:10Z",
-      "score": 6,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "coding agent"
-      ],
-      "selection_hints": [
-        "agent",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50671684",
       "hn_id": 50671684,
       "title": "show-me: a coding agent skill for compact visual representations",
@@ -495,8 +475,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50644817",
       "category": "Security",
       "posted_at": "2026-11-25T17:18:26Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 1716,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 1719,
       "comment_count": 733,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -516,9 +496,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50660180",
       "category": "AI",
       "posted_at": "2026-11-26T21:47:45Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 1159,
-      "comment_count": 547,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 1163,
+      "comment_count": 550,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -530,25 +510,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50609685",
-      "hn_id": 50609685,
-      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
-      "url": "https://z.ai/blog/glm-5.4",
-      "hn_url": "https://news.ycombinator.com/item?id=50609685",
-      "category": "Other",
-      "posted_at": "2026-11-23T10:06:43Z",
-      "fetched_at": "2026-11-27T21:23:03Z",
-      "score": 1183,
-      "comment_count": 388,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50627340",
       "hn_id": 50627340,
       "title": "LLM agents work for their parent companies, not for you",
@@ -556,9 +517,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50627340",
       "category": "AI",
       "posted_at": "2026-11-24T12:40:15Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 1033,
-      "comment_count": 416,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 1034,
+      "comment_count": 417,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -575,9 +536,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50647673",
       "category": "AI",
       "posted_at": "2026-11-25T21:18:02Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 691,
-      "comment_count": 550,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 692,
+      "comment_count": 551,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -596,9 +557,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50663595",
       "category": "AI",
       "posted_at": "2026-11-27T06:44:34Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 736,
-      "comment_count": 297,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 738,
+      "comment_count": 298,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -636,9 +597,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50647181",
       "category": "Security",
       "posted_at": "2026-11-25T20:38:00Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 433,
-      "comment_count": 271,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 434,
+      "comment_count": 273,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -655,7 +616,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50637686",
       "category": "AI",
       "posted_at": "2026-11-25T02:34:21Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 468,
       "comment_count": 218,
       "score_gain_24h_observed": null,
@@ -754,7 +715,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50630594",
       "category": "Security",
       "posted_at": "2026-11-24T16:32:17Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 299,
       "comment_count": 156,
       "score_gain_24h_observed": null,
@@ -785,25 +746,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50673521",
-      "hn_id": 50673521,
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "hn_url": "https://news.ycombinator.com/item?id=50673521",
-      "category": "AI",
-      "posted_at": "2026-11-28T01:32:56Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 231,
-      "comment_count": 185,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50676752",
       "hn_id": 50676752,
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -811,14 +753,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=50676752",
       "category": "AI",
       "posted_at": "2026-11-28T11:57:04Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 317,
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 320,
       "comment_count": 98,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50673521",
+      "hn_id": 50673521,
+      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50673521",
+      "category": "AI",
+      "posted_at": "2026-11-28T01:32:56Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 235,
+      "comment_count": 183,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -830,14 +791,54 @@
       "hn_url": "https://news.ycombinator.com/item?id=50651863",
       "category": "Other",
       "posted_at": "2026-11-26T05:37:51Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
       "score": 268,
-      "comment_count": 124,
+      "comment_count": 125,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "quantization"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50690043",
+      "hn_id": 50690043,
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "hn_url": "https://news.ycombinator.com/item?id=50690043",
+      "category": "Database",
+      "posted_at": "2026-11-29T17:26:09Z",
+      "fetched_at": "2026-11-30T08:34:56Z",
+      "score": 236,
+      "comment_count": 118,
+      "score_gain_24h_observed": 126,
+      "comment_gain_24h_observed": 68,
+      "keywords": [],
+      "selection_hints": [
+        "database"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50629853",
+      "hn_id": 50629853,
+      "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+      "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+      "hn_url": "https://news.ycombinator.com/item?id=50629853",
+      "category": "Security",
+      "posted_at": "2026-11-24T15:43:52Z",
+      "fetched_at": "2026-11-30T08:34:08Z",
+      "score": 193,
+      "comment_count": 125,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
       ],
       "snippet": ""
     }
