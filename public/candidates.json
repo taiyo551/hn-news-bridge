@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T16:32:25Z",
-  "source_data_as_of": "2026-12-01T02:22:07Z",
+  "generated_at": "2026-12-02T14:05:16Z",
+  "source_data_as_of": "2026-12-02T02:48:46Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-24T16:32:25Z",
-  "eligible_count_before_dedup": 350,
+  "window_start": "2026-11-25T14:05:16Z",
+  "eligible_count_before_dedup": 357,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "363c8b42fec8b8917121c0dd7fd100b8ad5e2f70"
+    "commit": "656878222ef7002273cebfaaa0f5c7e97367f2e7"
   },
   "articles": [
     {
@@ -38,29 +38,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50635912",
-      "hn_id": 50635912,
-      "title": "Show HN: Rhebok – free local RAG for your coding agent",
-      "url": "https://github.com/Stellenbosch-Technologies/rhebok",
-      "hn_url": "https://news.ycombinator.com/item?id=50635912",
-      "category": "Other",
-      "posted_at": "2026-11-24T22:49:01Z",
-      "fetched_at": "2026-11-28T07:56:10Z",
-      "score": 4,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "coding agent"
-      ],
-      "selection_hints": [
-        "RAG",
-        "agent",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50686688",
       "hn_id": 50686688,
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
@@ -68,9 +45,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50686688",
       "category": "Other",
       "posted_at": "2026-11-29T10:46:31Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 663,
-      "comment_count": 320,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 664,
+      "comment_count": 321,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -88,9 +65,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50653477",
       "category": "AI",
       "posted_at": "2026-11-26T09:44:23Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
       "score": 427,
-      "comment_count": 339,
+      "comment_count": 340,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -110,9 +87,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50703563",
       "category": "AI",
       "posted_at": "2026-11-30T18:11:45Z",
-      "fetched_at": "2026-12-01T02:22:07Z",
-      "score": 175,
-      "comment_count": 159,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 262,
+      "comment_count": 210,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -123,22 +100,24 @@
       "snippet": ""
     },
     {
-      "id": "HN-50638220",
-      "hn_id": 50638220,
-      "title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
-      "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-      "hn_url": "https://news.ycombinator.com/item?id=50638220",
-      "category": "Programming",
-      "posted_at": "2026-11-25T03:47:42Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 228,
-      "comment_count": 85,
+      "id": "HN-50713581",
+      "hn_id": 50713581,
+      "title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "url": "https://draftmux.raine.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50713581",
+      "category": "Other",
+      "posted_at": "2026-12-01T11:29:50Z",
+      "fetched_at": "2026-12-02T02:48:46Z",
+      "score": 199,
+      "comment_count": 93,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "coding agent"
+      ],
       "selection_hints": [
-        "AI",
-        "search"
+        "agent",
+        "coding"
       ],
       "snippet": ""
     },
@@ -170,9 +149,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50671275",
       "category": "AI",
       "posted_at": "2026-11-27T20:23:14Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
       "score": 89,
-      "comment_count": 38,
+      "comment_count": 39,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -190,9 +169,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50671651",
       "category": "Other",
       "posted_at": "2026-11-27T21:07:34Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 80,
-      "comment_count": 35,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 81,
+      "comment_count": 39,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -203,6 +182,28 @@
         "coding"
       ],
       "snippet": ""
+    },
+    {
+      "id": "HN-50715415",
+      "hn_id": 50715415,
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "hn_url": "https://news.ycombinator.com/item?id=50715415",
+      "category": "AI",
+      "posted_at": "2026-12-01T14:24:52Z",
+      "fetched_at": "2026-12-02T02:48:46Z",
+      "score": 59,
+      "comment_count": 33,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
+      ],
+      "snippet": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with gua"
     },
     {
       "id": "HN-50658093",
@@ -292,6 +293,28 @@
       "snippet": "has anyone else been hired by agents? i had a very pleasant experience as it was a more reasonable client then any of my other commercial clients I have worked with, but my final invoice was paid in 2000 bank transactions of $5!?!"
     },
     {
+      "id": "HN-50701614",
+      "hn_id": 50701614,
+      "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+      "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+      "hn_url": "https://news.ycombinator.com/item?id=50701614",
+      "category": "AI",
+      "posted_at": "2026-11-30T16:07:12Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 26,
+      "comment_count": 8,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai agents"
+      ],
+      "selection_hints": [
+        "AI",
+        "SQL"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50675022",
       "hn_id": 50675022,
       "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
@@ -321,7 +344,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50687907",
       "category": "Other",
       "posted_at": "2026-11-29T13:54:01Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
       "score": 20,
       "comment_count": 0,
       "score_gain_24h_observed": null,
@@ -350,7 +373,7 @@
       "comment_gain_24h_observed": null,
       "keywords": [
         "apple silicon",
-        "inference engine"
+        "inkling mini"
       ],
       "selection_hints": [
         "agent",
@@ -366,9 +389,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50701903",
       "category": "Programming",
       "posted_at": "2026-11-30T16:26:06Z",
-      "fetched_at": "2026-12-01T02:22:07Z",
-      "score": 7,
-      "comment_count": 1,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 9,
+      "comment_count": 3,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -421,6 +444,46 @@
       "snippet": ""
     },
     {
+      "id": "HN-50720923",
+      "hn_id": 50720923,
+      "title": "Google's plan to turn Search into a 'personal knowledge agent'",
+      "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+      "hn_url": "https://news.ycombinator.com/item?id=50720923",
+      "category": "Other",
+      "posted_at": "2026-12-01T20:57:22Z",
+      "fetched_at": "2026-12-02T02:48:46Z",
+      "score": 5,
+      "comment_count": 2,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "search",
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50702188",
+      "hn_id": 50702188,
+      "title": "Coding with AI Is Harder, Actually",
+      "url": "https://gist.github.com/slezica/828f6ac761374f57a743be4dd9d4c9a7",
+      "hn_url": "https://news.ycombinator.com/item?id=50702188",
+      "category": "AI",
+      "posted_at": "2026-11-30T16:46:17Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 7,
+      "comment_count": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI",
+        "coding"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50671684",
       "hn_id": 50671684,
       "title": "show-me: a coding agent skill for compact visual representations",
@@ -450,9 +513,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50644817",
       "category": "Security",
       "posted_at": "2026-11-25T17:18:26Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 1722,
-      "comment_count": 735,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 1724,
+      "comment_count": 738,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -469,9 +532,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50660180",
       "category": "AI",
       "posted_at": "2026-11-26T21:47:45Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 1171,
-      "comment_count": 555,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 1175,
+      "comment_count": 557,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -483,27 +546,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50647673",
-      "hn_id": 50647673,
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "hn_url": "https://news.ycombinator.com/item?id=50647673",
-      "category": "AI",
-      "posted_at": "2026-11-25T21:18:02Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 694,
-      "comment_count": 554,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "york times"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "https://archive.ph/pcUgy"
-    },
-    {
       "id": "HN-50698903",
       "hn_id": 50698903,
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
@@ -511,9 +553,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50698903",
       "category": "Security",
       "posted_at": "2026-11-30T12:24:47Z",
-      "fetched_at": "2026-12-01T02:22:07Z",
-      "score": 806,
-      "comment_count": 405,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 927,
+      "comment_count": 460,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -526,6 +568,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-50647673",
+      "hn_id": 50647673,
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+      "hn_url": "https://news.ycombinator.com/item?id=50647673",
+      "category": "AI",
+      "posted_at": "2026-11-25T21:18:02Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 695,
+      "comment_count": 554,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "york times"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "https://archive.ph/pcUgy"
+    },
+    {
       "id": "HN-50663595",
       "hn_id": 50663595,
       "title": "Group chat where your AI talks behind your back",
@@ -533,9 +596,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50663595",
       "category": "AI",
       "posted_at": "2026-11-27T06:44:34Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 741,
-      "comment_count": 298,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 745,
+      "comment_count": 299,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -545,40 +608,21 @@
       "snippet": ""
     },
     {
-      "id": "HN-50647181",
-      "hn_id": 50647181,
-      "title": "Slow Ubuntu security response times",
-      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
-      "hn_url": "https://news.ycombinator.com/item?id=50647181",
-      "category": "Security",
-      "posted_at": "2026-11-25T20:38:00Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 434,
-      "comment_count": 273,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "security"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50637686",
-      "hn_id": 50637686,
-      "title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
-      "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
-      "hn_url": "https://news.ycombinator.com/item?id=50637686",
+      "id": "HN-50705136",
+      "hn_id": 50705136,
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "url": "https://www.crowdgpt.net/",
+      "hn_url": "https://news.ycombinator.com/item?id=50705136",
       "category": "AI",
-      "posted_at": "2026-11-25T02:34:21Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 468,
-      "comment_count": 218,
+      "posted_at": "2026-11-30T19:48:01Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 587,
+      "comment_count": 238,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
-        "inference"
+        "AI"
       ],
       "snippet": ""
     },
@@ -590,14 +634,90 @@
       "hn_url": "https://news.ycombinator.com/item?id=50699217",
       "category": "AI",
       "posted_at": "2026-11-30T13:00:19Z",
-      "fetched_at": "2026-12-01T02:22:07Z",
-      "score": 484,
-      "comment_count": 160,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 528,
+      "comment_count": 183,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50712416",
+      "hn_id": 50712416,
+      "title": "Hetzner Inference API",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "hn_url": "https://news.ycombinator.com/item?id=50712416",
+      "category": "Other",
+      "posted_at": "2026-12-01T08:51:47Z",
+      "fetched_at": "2026-12-02T02:48:46Z",
+      "score": 534,
+      "comment_count": 174,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "inference"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50647181",
+      "hn_id": 50647181,
+      "title": "Slow Ubuntu security response times",
+      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
+      "hn_url": "https://news.ycombinator.com/item?id=50647181",
+      "category": "Security",
+      "posted_at": "2026-11-25T20:38:00Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 434,
+      "comment_count": 273,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50717444",
+      "hn_id": 50717444,
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50717444",
+      "category": "Programming",
+      "posted_at": "2026-12-01T16:55:20Z",
+      "fetched_at": "2026-12-02T02:48:46Z",
+      "score": 464,
+      "comment_count": 114,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "Python"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50699176",
+      "hn_id": 50699176,
+      "title": "AI is now smarter than me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50699176",
+      "category": "AI",
+      "posted_at": "2026-11-30T12:56:40Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 265,
+      "comment_count": 280,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -621,6 +741,44 @@
       "snippet": ""
     },
     {
+      "id": "HN-50702171",
+      "hn_id": 50702171,
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "hn_url": "https://news.ycombinator.com/item?id=50702171",
+      "category": "Other",
+      "posted_at": "2026-11-30T16:45:17Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 438,
+      "comment_count": 75,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50717029",
+      "hn_id": 50717029,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "category": "AI",
+      "posted_at": "2026-12-01T16:27:59Z",
+      "fetched_at": "2026-12-02T02:48:46Z",
+      "score": 337,
+      "comment_count": 149,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "prompt"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50690043",
       "hn_id": 50690043,
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
@@ -628,9 +786,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50690043",
       "category": "Database",
       "posted_at": "2026-11-29T17:26:09Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 308,
-      "comment_count": 170,
+      "fetched_at": "2026-12-02T02:47:47Z",
+      "score": 310,
+      "comment_count": 173,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -659,44 +817,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50705136",
-      "hn_id": 50705136,
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "hn_url": "https://news.ycombinator.com/item?id=50705136",
-      "category": "AI",
-      "posted_at": "2026-11-30T19:48:01Z",
-      "fetched_at": "2026-12-01T02:22:07Z",
-      "score": 313,
-      "comment_count": 119,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50699176",
-      "hn_id": 50699176,
-      "title": "AI is now smarter than me",
-      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50699176",
-      "category": "AI",
-      "posted_at": "2026-11-30T12:56:40Z",
-      "fetched_at": "2026-12-01T02:22:07Z",
-      "score": 203,
-      "comment_count": 221,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50676752",
       "hn_id": 50676752,
       "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
@@ -704,7 +824,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50676752",
       "category": "AI",
       "posted_at": "2026-11-28T11:57:04Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
+      "fetched_at": "2026-12-02T02:47:47Z",
       "score": 323,
       "comment_count": 99,
       "score_gain_24h_observed": null,
@@ -714,120 +834,6 @@
         "LLM"
       ],
       "snippet": ""
-    },
-    {
-      "id": "HN-50673521",
-      "hn_id": 50673521,
-      "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-      "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-      "hn_url": "https://news.ycombinator.com/item?id=50673521",
-      "category": "AI",
-      "posted_at": "2026-11-28T01:32:56Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 235,
-      "comment_count": 185,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50651863",
-      "hn_id": 50651863,
-      "title": "An algebraic quantization of gravity from the null cone",
-      "url": "https://arxiv.org/abs/2611.34924",
-      "hn_url": "https://news.ycombinator.com/item?id=50651863",
-      "category": "Other",
-      "posted_at": "2026-11-26T05:37:51Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 268,
-      "comment_count": 125,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "quantization"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50635246",
-      "hn_id": 50635246,
-      "title": "New York Ban AI Chatbot Toys for 5 Years",
-      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-      "hn_url": "https://news.ycombinator.com/item?id=50635246",
-      "category": "AI",
-      "posted_at": "2026-11-24T21:49:50Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 212,
-      "comment_count": 171,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50677861",
-      "hn_id": 50677861,
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "hn_url": "https://news.ycombinator.com/item?id=50677861",
-      "category": "AI",
-      "posted_at": "2026-11-28T14:09:39Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 148,
-      "comment_count": 107,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50679023",
-      "hn_id": 50679023,
-      "title": "If AI takes every job who will buy things?",
-      "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-      "hn_url": "https://news.ycombinator.com/item?id=50679023",
-      "category": "AI",
-      "posted_at": "2026-11-28T16:09:11Z",
-      "fetched_at": "2026-11-30T08:34:08Z",
-      "score": 67,
-      "comment_count": 183,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50634426",
-      "hn_id": 50634426,
-      "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
-      "url": "https://news.ycombinator.com/item?id=50634426",
-      "hn_url": "https://news.ycombinator.com/item?id=50634426",
-      "category": "Other",
-      "posted_at": "2026-11-24T20:44:15Z",
-      "fetched_at": "2026-12-01T02:21:12Z",
-      "score": 112,
-      "comment_count": 114,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "MCP"
-      ],
-      "snippet": "Hey HN, we’re Harshith, Param, and Vishnu and we're building Versine ( https://versine.com ). Versine lets you send and request money just by talking or texting with your AI (think Venmo with an MCP). We’re software engineers who have worked on distributed systems at Stripe, Databricks, and Amazon. Versine is an MCP that sits in front of a wallet with a balance. With it, your agent can do things like: - Send money to someone with your approval (via passkey in our app) - Send and request money to"
     }
   ],
   "candidate_count": 40
