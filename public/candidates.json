@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-02T14:05:16Z",
-  "source_data_as_of": "2026-12-02T02:48:46Z",
+  "generated_at": "2026-12-03T16:48:37Z",
+  "source_data_as_of": "2026-12-03T07:36:33Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-25T14:05:16Z",
-  "eligible_count_before_dedup": 357,
+  "window_start": "2026-11-26T16:48:37Z",
+  "eligible_count_before_dedup": 378,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "656878222ef7002273cebfaaa0f5c7e97367f2e7"
+    "commit": "20063192eb72080ecc7cc8d90141d38a58e81e40"
   },
   "articles": [
     {
@@ -38,6 +38,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-50733887",
+      "hn_id": 50733887,
+      "title": "I tried billing LLM inference by the GPU-hour; it ended up tracking per-token",
+      "url": "https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/",
+      "hn_url": "https://news.ycombinator.com/item?id=50733887",
+      "category": "AI",
+      "posted_at": "2026-12-02T18:53:21Z",
+      "fetched_at": "2026-12-03T07:36:33Z",
+      "score": 3,
+      "comment_count": 1,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "LLM",
+        "inference",
+        "token"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50686688",
       "hn_id": 50686688,
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
@@ -45,37 +66,15 @@
       "hn_url": "https://news.ycombinator.com/item?id=50686688",
       "category": "Other",
       "posted_at": "2026-11-29T10:46:31Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 664,
-      "comment_count": 321,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 667,
+      "comment_count": 322,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "agent",
         "token"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50653477",
-      "hn_id": 50653477,
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "hn_url": "https://news.ycombinator.com/item?id=50653477",
-      "category": "AI",
-      "posted_at": "2026-11-26T09:44:23Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 427,
-      "comment_count": 340,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai agents"
-      ],
-      "selection_hints": [
-        "AI",
-        "MCP"
       ],
       "snippet": ""
     },
@@ -87,9 +86,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50703563",
       "category": "AI",
       "posted_at": "2026-11-30T18:11:45Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 262,
-      "comment_count": 210,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 266,
+      "comment_count": 212,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -107,9 +106,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50713581",
       "category": "Other",
       "posted_at": "2026-12-01T11:29:50Z",
-      "fetched_at": "2026-12-02T02:48:46Z",
-      "score": 199,
-      "comment_count": 93,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 227,
+      "comment_count": 102,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -191,9 +190,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50715415",
       "category": "AI",
       "posted_at": "2026-12-01T14:24:52Z",
-      "fetched_at": "2026-12-02T02:48:46Z",
-      "score": 59,
-      "comment_count": 33,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 65,
+      "comment_count": 36,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -300,7 +299,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50701614",
       "category": "AI",
       "posted_at": "2026-11-30T16:07:12Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
       "score": 26,
       "comment_count": 8,
       "score_gain_24h_observed": null,
@@ -359,27 +358,48 @@
       "snippet": ""
     },
     {
-      "id": "HN-50646482",
-      "hn_id": 50646482,
-      "title": "Show HN: Rust agent with an Inkling 2 Mini inference engine for Apple Silicon",
-      "url": "https://github.com/onatm/rustling",
-      "hn_url": "https://news.ycombinator.com/item?id=50646482",
-      "category": "Programming",
-      "posted_at": "2026-11-25T19:42:36Z",
-      "fetched_at": "2026-11-28T20:11:45Z",
-      "score": 14,
-      "comment_count": 0,
+      "id": "HN-50724857",
+      "hn_id": 50724857,
+      "title": "Show HN: Open-Source Tour of Python",
+      "url": "https://tourofpython.dev",
+      "hn_url": "https://news.ycombinator.com/item?id=50724857",
+      "category": "Security",
+      "posted_at": "2026-12-02T04:05:03Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 16,
+      "comment_count": 2,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "apple silicon",
-        "inkling mini"
+        "open source"
       ],
       "selection_hints": [
-        "agent",
-        "inference"
+        "Python",
+        "open source"
       ],
-      "snippet": ""
+      "snippet": "Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms"
+    },
+    {
+      "id": "HN-50724638",
+      "hn_id": 50724638,
+      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+      "url": "https://compunity.ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724638",
+      "category": "OS",
+      "posted_at": "2026-12-02T03:31:00Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 6,
+      "comment_count": 6,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "local ai"
+      ],
+      "selection_hints": [
+        "AI",
+        "search"
+      ],
+      "snippet": "Hey, you dont like the windows search like i do? Use Compunity. Its small local AI that puts all your files into vectordb and lets you ask in natural language. Where is my file x? What did x do last summer? Is any human reading this or am i lost in the dead internet theory? Cheers, Massi."
     },
     {
       "id": "HN-50701903",
@@ -398,6 +418,26 @@
       "selection_hints": [
         "vector",
         "database"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50720923",
+      "hn_id": 50720923,
+      "title": "Google's plan to turn Search into a 'personal knowledge agent'",
+      "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
+      "hn_url": "https://news.ycombinator.com/item?id=50720923",
+      "category": "Other",
+      "posted_at": "2026-12-01T20:57:22Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 6,
+      "comment_count": 2,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "search",
+        "agent"
       ],
       "snippet": ""
     },
@@ -444,26 +484,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50720923",
-      "hn_id": 50720923,
-      "title": "Google's plan to turn Search into a 'personal knowledge agent'",
-      "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
-      "hn_url": "https://news.ycombinator.com/item?id=50720923",
-      "category": "Other",
-      "posted_at": "2026-12-01T20:57:22Z",
-      "fetched_at": "2026-12-02T02:48:46Z",
-      "score": 5,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "search",
-        "agent"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50702188",
       "hn_id": 50702188,
       "title": "Coding with AI Is Harder, Actually",
@@ -506,25 +526,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50644817",
-      "hn_id": 50644817,
-      "title": "1Password Security Incident",
-      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-      "hn_url": "https://news.ycombinator.com/item?id=50644817",
-      "category": "Security",
-      "posted_at": "2026-11-25T17:18:26Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 1724,
-      "comment_count": 738,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "security"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50660180",
       "hn_id": 50660180,
       "title": "AI made self-hosting fun again",
@@ -532,8 +533,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50660180",
       "category": "AI",
       "posted_at": "2026-11-26T21:47:45Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 1175,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 1179,
       "comment_count": 557,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -553,9 +554,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50698903",
       "category": "Security",
       "posted_at": "2026-11-30T12:24:47Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 927,
-      "comment_count": 460,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 947,
+      "comment_count": 468,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -568,25 +569,23 @@
       "snippet": ""
     },
     {
-      "id": "HN-50647673",
-      "hn_id": 50647673,
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "hn_url": "https://news.ycombinator.com/item?id=50647673",
-      "category": "AI",
-      "posted_at": "2026-11-25T21:18:02Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 695,
-      "comment_count": 554,
+      "id": "HN-50729515",
+      "hn_id": 50729515,
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "hn_url": "https://news.ycombinator.com/item?id=50729515",
+      "category": "Other",
+      "posted_at": "2026-12-02T14:34:39Z",
+      "fetched_at": "2026-12-03T07:36:33Z",
+      "score": 478,
+      "comment_count": 693,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "york times"
-      ],
+      "keywords": [],
       "selection_hints": [
         "AI"
       ],
-      "snippet": "https://archive.ph/pcUgy"
+      "snippet": ""
     },
     {
       "id": "HN-50663595",
@@ -596,12 +595,52 @@
       "hn_url": "https://news.ycombinator.com/item?id=50663595",
       "category": "AI",
       "posted_at": "2026-11-27T06:44:34Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 745,
-      "comment_count": 299,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 747,
+      "comment_count": 298,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50717444",
+      "hn_id": 50717444,
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "hn_url": "https://news.ycombinator.com/item?id=50717444",
+      "category": "Programming",
+      "posted_at": "2026-12-01T16:55:20Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 714,
+      "comment_count": 160,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "Python"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50736464",
+      "hn_id": 50736464,
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50736464",
+      "category": "AI",
+      "posted_at": "2026-12-02T21:26:00Z",
+      "fetched_at": "2026-12-03T07:36:33Z",
+      "score": 691,
+      "comment_count": 154,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "post quantum"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -615,33 +654,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50705136",
       "category": "AI",
       "posted_at": "2026-11-30T19:48:01Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 587,
-      "comment_count": 238,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 596,
+      "comment_count": 241,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50699217",
-      "hn_id": 50699217,
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50699217",
-      "category": "AI",
-      "posted_at": "2026-11-30T13:00:19Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 528,
-      "comment_count": 183,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM"
       ],
       "snippet": ""
     },
@@ -653,9 +673,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50712416",
       "category": "Other",
       "posted_at": "2026-12-01T08:51:47Z",
-      "fetched_at": "2026-12-02T02:48:46Z",
-      "score": 534,
-      "comment_count": 174,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 560,
+      "comment_count": 190,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -665,40 +685,80 @@
       "snippet": ""
     },
     {
-      "id": "HN-50647181",
-      "hn_id": 50647181,
-      "title": "Slow Ubuntu security response times",
-      "url": "https://www.openwall.com/lists/oss-security/2026/11/25/9",
-      "hn_url": "https://news.ycombinator.com/item?id=50647181",
-      "category": "Security",
-      "posted_at": "2026-11-25T20:38:00Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 434,
-      "comment_count": 273,
+      "id": "HN-50699217",
+      "hn_id": 50699217,
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "hn_url": "https://news.ycombinator.com/item?id=50699217",
+      "category": "AI",
+      "posted_at": "2026-11-30T13:00:19Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 533,
+      "comment_count": 185,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
-        "security"
+        "LLM"
       ],
       "snippet": ""
     },
     {
-      "id": "HN-50717444",
-      "hn_id": 50717444,
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "hn_url": "https://news.ycombinator.com/item?id=50717444",
-      "category": "Programming",
-      "posted_at": "2026-12-01T16:55:20Z",
-      "fetched_at": "2026-12-02T02:48:46Z",
-      "score": 464,
-      "comment_count": 114,
+      "id": "HN-50717029",
+      "hn_id": 50717029,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "category": "AI",
+      "posted_at": "2026-12-01T16:27:59Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 458,
+      "comment_count": 203,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
-        "Python"
+        "prompt"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50724017",
+      "hn_id": 50724017,
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724017",
+      "category": "AI",
+      "posted_at": "2026-12-02T01:56:11Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 451,
+      "comment_count": 197,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50727922",
+      "hn_id": 50727922,
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "hn_url": "https://news.ycombinator.com/item?id=50727922",
+      "category": "AI",
+      "posted_at": "2026-12-02T11:52:13Z",
+      "fetched_at": "2026-12-03T07:36:33Z",
+      "score": 362,
+      "comment_count": 278,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "bitter lesson"
+      ],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -710,14 +770,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=50699176",
       "category": "AI",
       "posted_at": "2026-11-30T12:56:40Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 265,
-      "comment_count": 280,
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 274,
+      "comment_count": 290,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50702171",
+      "hn_id": 50702171,
+      "title": "A Visual Guide to Agent Harnesses",
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "hn_url": "https://news.ycombinator.com/item?id=50702171",
+      "category": "Other",
+      "posted_at": "2026-11-30T16:45:17Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
+      "score": 450,
+      "comment_count": 80,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "agent"
       ],
       "snippet": ""
     },
@@ -741,44 +820,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50702171",
-      "hn_id": 50702171,
-      "title": "A Visual Guide to Agent Harnesses",
-      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-      "hn_url": "https://news.ycombinator.com/item?id=50702171",
-      "category": "Other",
-      "posted_at": "2026-11-30T16:45:17Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 438,
-      "comment_count": 75,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "agent"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50717029",
-      "hn_id": 50717029,
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "hn_url": "https://news.ycombinator.com/item?id=50717029",
-      "category": "AI",
-      "posted_at": "2026-12-01T16:27:59Z",
-      "fetched_at": "2026-12-02T02:48:46Z",
-      "score": 337,
-      "comment_count": 149,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "prompt"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50690043",
       "hn_id": 50690043,
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
@@ -786,7 +827,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50690043",
       "category": "Database",
       "posted_at": "2026-11-29T17:26:09Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
+      "fetched_at": "2026-12-03T07:35:28Z",
       "score": 310,
       "comment_count": 173,
       "score_gain_24h_observed": null,
@@ -794,44 +835,6 @@
       "keywords": [],
       "selection_hints": [
         "database"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50669561",
-      "hn_id": 50669561,
-      "title": "I'm Scared of AI",
-      "url": "https://thesoapbox.email/archive/3",
-      "hn_url": "https://news.ycombinator.com/item?id=50669561",
-      "category": "AI",
-      "posted_at": "2026-11-27T17:45:31Z",
-      "fetched_at": "2026-11-29T07:35:49Z",
-      "score": 220,
-      "comment_count": 255,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50676752",
-      "hn_id": 50676752,
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "hn_url": "https://news.ycombinator.com/item?id=50676752",
-      "category": "AI",
-      "posted_at": "2026-11-28T11:57:04Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 323,
-      "comment_count": 99,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM"
       ],
       "snippet": ""
     }
