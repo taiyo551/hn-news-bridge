@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T09:15:46Z",
+  "generated_at": "2026-12-04T18:17:36Z",
   "source_data_as_of": "2026-12-04T07:59:47Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-27T09:15:46Z",
-  "eligible_count_before_dedup": 409,
+  "window_start": "2026-11-27T18:17:36Z",
+  "eligible_count_before_dedup": 384,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
@@ -121,26 +121,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50665488",
-      "hn_id": 50665488,
-      "title": "AI on brink of making online security useless, mathematicians fear",
-      "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-      "hn_url": "https://news.ycombinator.com/item?id=50665488",
-      "category": "AI",
-      "posted_at": "2026-11-27T11:09:04Z",
-      "fetched_at": "2026-11-30T08:34:08Z",
-      "score": 121,
-      "comment_count": 166,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "security"
-      ],
-      "snippet": "https://archive.ph/4hRp8"
-    },
-    {
       "id": "HN-50671275",
       "hn_id": 50671275,
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
@@ -203,28 +183,6 @@
         "open source"
       ],
       "snippet": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with gua"
-    },
-    {
-      "id": "HN-50665732",
-      "hn_id": 50665732,
-      "title": "Pizza history: AI agent's cardless purchase is a first for UK",
-      "url": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer",
-      "hn_url": "https://news.ycombinator.com/item?id=50665732",
-      "category": "AI",
-      "posted_at": "2026-11-27T11:41:11Z",
-      "fetched_at": "2026-11-29T07:35:49Z",
-      "score": 20,
-      "comment_count": 45,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai agent"
-      ],
-      "selection_hints": [
-        "AI",
-        "agent"
-      ],
-      "snippet": ""
     },
     {
       "id": "HN-50684551",
@@ -836,6 +794,44 @@
       ],
       "selection_hints": [
         "open source"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50752383",
+      "hn_id": 50752383,
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "hn_url": "https://news.ycombinator.com/item?id=50752383",
+      "category": "AI",
+      "posted_at": "2026-12-03T20:58:47Z",
+      "fetched_at": "2026-12-04T07:59:47Z",
+      "score": 246,
+      "comment_count": 227,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50713966",
+      "hn_id": 50713966,
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50713966",
+      "category": "AI",
+      "posted_at": "2026-12-01T12:13:00Z",
+      "fetched_at": "2026-12-04T07:59:00Z",
+      "score": 243,
+      "comment_count": 190,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     }
