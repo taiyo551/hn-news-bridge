@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T18:17:36Z",
-  "source_data_as_of": "2026-12-04T07:59:47Z",
+  "generated_at": "2026-12-05T01:16:00Z",
+  "source_data_as_of": "2026-12-04T20:56:28Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-27T18:17:36Z",
-  "eligible_count_before_dedup": 384,
+  "window_start": "2026-11-28T01:16:00Z",
+  "eligible_count_before_dedup": 403,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "5ad43aff8a9b32fa75e11ee13da5db9597732778"
+    "commit": "0a86b7a0f4482ad212bc754e8215e5215df0ce2e"
   },
   "articles": [
     {
@@ -45,7 +45,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50733887",
       "category": "AI",
       "posted_at": "2026-12-02T18:53:21Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 5,
       "comment_count": 1,
       "score_gain_24h_observed": null,
@@ -86,8 +86,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50703563",
       "category": "AI",
       "posted_at": "2026-11-30T18:11:45Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 267,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 268,
       "comment_count": 212,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -106,51 +106,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50713581",
       "category": "Other",
       "posted_at": "2026-12-01T11:29:50Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 233,
       "comment_count": 102,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "coding agent"
-      ],
-      "selection_hints": [
-        "agent",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50671275",
-      "hn_id": 50671275,
-      "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "hn_url": "https://news.ycombinator.com/item?id=50671275",
-      "category": "AI",
-      "posted_at": "2026-11-27T20:23:14Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 89,
-      "comment_count": 39,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50671651",
-      "hn_id": 50671651,
-      "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-      "url": "https://sessiongraph.ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=50671651",
-      "category": "Other",
-      "posted_at": "2026-11-27T21:07:34Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 81,
-      "comment_count": 39,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -170,9 +128,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50715415",
       "category": "AI",
       "posted_at": "2026-12-01T14:24:52Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 66,
-      "comment_count": 37,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 68,
+      "comment_count": 38,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -208,28 +166,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50672702",
-      "hn_id": 50672702,
-      "title": "I was hired by an AI agent",
-      "url": "https://news.ycombinator.com/item?id=50672702",
-      "hn_url": "https://news.ycombinator.com/item?id=50672702",
-      "category": "AI",
-      "posted_at": "2026-11-27T23:31:19Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 17,
-      "comment_count": 20,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai agent"
-      ],
-      "selection_hints": [
-        "AI",
-        "agent"
-      ],
-      "snippet": "has anyone else been hired by agents? i had a very pleasant experience as it was a more reasonable client then any of my other commercial clients I have worked with, but my final invoice was paid in 2000 bank transactions of $5!?!"
-    },
-    {
       "id": "HN-50701614",
       "hn_id": 50701614,
       "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
@@ -237,7 +173,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50701614",
       "category": "AI",
       "posted_at": "2026-11-30T16:07:12Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 26,
       "comment_count": 8,
       "score_gain_24h_observed": null,
@@ -303,7 +239,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50724857",
       "category": "Security",
       "posted_at": "2026-12-02T04:05:03Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 17,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -316,6 +252,28 @@
         "open source"
       ],
       "snippet": "Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms"
+    },
+    {
+      "id": "HN-50724638",
+      "hn_id": 50724638,
+      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
+      "url": "https://compunity.ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724638",
+      "category": "OS",
+      "posted_at": "2026-12-02T03:31:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 6,
+      "comment_count": 7,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "local ai"
+      ],
+      "selection_hints": [
+        "AI",
+        "search"
+      ],
+      "snippet": "Hey, you dont like the windows search like i do? Use Compunity. Its small local AI that puts all your files into vectordb and lets you ask in natural language. Where is my file x? What did x do last summer? Is any human reading this or am i lost in the dead internet theory? Cheers, Massi."
     },
     {
       "id": "HN-50701903",
@@ -338,28 +296,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50724638",
-      "hn_id": 50724638,
-      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
-      "url": "https://compunity.ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=50724638",
-      "category": "OS",
-      "posted_at": "2026-12-02T03:31:00Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 6,
-      "comment_count": 6,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "local ai"
-      ],
-      "selection_hints": [
-        "AI",
-        "search"
-      ],
-      "snippet": "Hey, you dont like the windows search like i do? Use Compunity. Its small local AI that puts all your files into vectordb and lets you ask in natural language. Where is my file x? What did x do last summer? Is any human reading this or am i lost in the dead internet theory? Cheers, Massi."
-    },
-    {
       "id": "HN-50751347",
       "hn_id": 50751347,
       "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
@@ -367,8 +303,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50751347",
       "category": "AI",
       "posted_at": "2026-12-03T19:43:11Z",
-      "fetched_at": "2026-12-04T07:59:47Z",
-      "score": 7,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 8,
       "comment_count": 2,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -422,6 +358,29 @@
       "snippet": ""
     },
     {
+      "id": "HN-50764484",
+      "hn_id": 50764484,
+      "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes",
+      "hn_url": "https://news.ycombinator.com/item?id=50764484",
+      "category": "AI",
+      "posted_at": "2026-12-04T18:04:14Z",
+      "fetched_at": "2026-12-04T20:56:28Z",
+      "score": 7,
+      "comment_count": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai agent",
+        "anthropic openai"
+      ],
+      "selection_hints": [
+        "AI",
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50702188",
       "hn_id": 50702188,
       "title": "Coding with AI Is Harder, Actually",
@@ -442,28 +401,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50671684",
-      "hn_id": 50671684,
-      "title": "show-me: a coding agent skill for compact visual representations",
-      "url": "https://www.humanlayer.com/blog/show-me-skill",
-      "hn_url": "https://news.ycombinator.com/item?id=50671684",
-      "category": "Other",
-      "posted_at": "2026-11-27T21:11:58Z",
-      "fetched_at": "2026-11-29T20:37:18Z",
-      "score": 3,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "coding agent"
-      ],
-      "selection_hints": [
-        "agent",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50698903",
       "hn_id": 50698903,
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
@@ -471,9 +408,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50698903",
       "category": "Security",
       "posted_at": "2026-11-30T12:24:47Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 950,
-      "comment_count": 473,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 951,
+      "comment_count": 475,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -486,6 +423,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-50754860",
+      "hn_id": 50754860,
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50754860",
+      "category": "AI",
+      "posted_at": "2026-12-04T00:55:48Z",
+      "fetched_at": "2026-12-04T20:56:28Z",
+      "score": 823,
+      "comment_count": 431,
+      "score_gain_24h_observed": 331,
+      "comment_gain_24h_observed": 180,
+      "keywords": [
+        "big tech"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsolete"
+    },
+    {
       "id": "HN-50736464",
       "hn_id": 50736464,
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
@@ -493,9 +451,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50736464",
       "category": "AI",
       "posted_at": "2026-12-02T21:26:00Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 988,
-      "comment_count": 228,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 992,
+      "comment_count": 232,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -514,9 +472,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50729515",
       "category": "Other",
       "posted_at": "2026-12-02T14:34:39Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 494,
-      "comment_count": 719,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 497,
+      "comment_count": 722,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -533,9 +491,28 @@
       "hn_url": "https://news.ycombinator.com/item?id=50742477",
       "category": "Other",
       "posted_at": "2026-12-03T08:18:38Z",
-      "fetched_at": "2026-12-04T07:59:47Z",
-      "score": 539,
-      "comment_count": 427,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 546,
+      "comment_count": 447,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50762585",
+      "hn_id": 50762585,
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50762585",
+      "category": "AI",
+      "posted_at": "2026-12-04T16:00:11Z",
+      "fetched_at": "2026-12-04T20:56:28Z",
+      "score": 553,
+      "comment_count": 360,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -552,8 +529,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50717444",
       "category": "Programming",
       "posted_at": "2026-12-01T16:55:20Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 726,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 729,
       "comment_count": 162,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -571,14 +548,52 @@
       "hn_url": "https://news.ycombinator.com/item?id=50705136",
       "category": "AI",
       "posted_at": "2026-11-30T19:48:01Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 597,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 598,
       "comment_count": 241,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50760520",
+      "hn_id": 50760520,
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50760520",
+      "category": "AI",
+      "posted_at": "2026-12-04T13:35:38Z",
+      "fetched_at": "2026-12-04T20:56:28Z",
+      "score": 501,
+      "comment_count": 298,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50759957",
+      "hn_id": 50759957,
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "hn_url": "https://news.ycombinator.com/item?id=50759957",
+      "category": "Security",
+      "posted_at": "2026-12-04T12:37:52Z",
+      "fetched_at": "2026-12-04T20:56:28Z",
+      "score": 564,
+      "comment_count": 219,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
       ],
       "snippet": ""
     },
@@ -590,7 +605,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50712416",
       "category": "Other",
       "posted_at": "2026-12-01T08:51:47Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 563,
       "comment_count": 193,
       "score_gain_24h_observed": null,
@@ -602,27 +617,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50754860",
-      "hn_id": 50754860,
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "hn_url": "https://news.ycombinator.com/item?id=50754860",
-      "category": "AI",
-      "posted_at": "2026-12-04T00:55:48Z",
-      "fetched_at": "2026-12-04T07:59:47Z",
-      "score": 492,
-      "comment_count": 251,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "big tech"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsolete"
-    },
-    {
       "id": "HN-50727922",
       "hn_id": 50727922,
       "title": "The bitter lesson ate your AI factory",
@@ -630,9 +624,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50727922",
       "category": "AI",
       "posted_at": "2026-12-02T11:52:13Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 430,
-      "comment_count": 299,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 441,
+      "comment_count": 303,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -651,33 +645,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50699217",
       "category": "AI",
       "posted_at": "2026-11-30T13:00:19Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 534,
-      "comment_count": 187,
+      "comment_count": 188,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50717029",
-      "hn_id": 50717029,
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "hn_url": "https://news.ycombinator.com/item?id=50717029",
-      "category": "AI",
-      "posted_at": "2026-12-01T16:27:59Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 461,
-      "comment_count": 207,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "prompt"
       ],
       "snippet": ""
     },
@@ -689,9 +664,47 @@
       "hn_url": "https://news.ycombinator.com/item?id=50724017",
       "category": "AI",
       "posted_at": "2026-12-02T01:56:11Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 465,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 470,
       "comment_count": 201,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50717029",
+      "hn_id": 50717029,
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "hn_url": "https://news.ycombinator.com/item?id=50717029",
+      "category": "AI",
+      "posted_at": "2026-12-01T16:27:59Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 462,
+      "comment_count": 208,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "prompt"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50757517",
+      "hn_id": 50757517,
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50757517",
+      "category": "AI",
+      "posted_at": "2026-12-04T07:24:44Z",
+      "fetched_at": "2026-12-04T20:56:28Z",
+      "score": 362,
+      "comment_count": 287,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -708,9 +721,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50699176",
       "category": "AI",
       "posted_at": "2026-11-30T12:56:40Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 277,
-      "comment_count": 290,
+      "comment_count": 291,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -727,7 +740,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50702171",
       "category": "Other",
       "posted_at": "2026-11-30T16:45:17Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
+      "fetched_at": "2026-12-04T20:55:38Z",
       "score": 456,
       "comment_count": 81,
       "score_gain_24h_observed": null,
@@ -746,11 +759,30 @@
       "hn_url": "https://news.ycombinator.com/item?id=50729675",
       "category": "AI",
       "posted_at": "2026-12-02T14:48:05Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 242,
-      "comment_count": 270,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 243,
+      "comment_count": 273,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50752383",
+      "hn_id": 50752383,
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "hn_url": "https://news.ycombinator.com/item?id=50752383",
+      "category": "AI",
+      "posted_at": "2026-12-03T20:58:47Z",
+      "fetched_at": "2026-12-04T20:56:28Z",
+      "score": 257,
+      "comment_count": 236,
+      "score_gain_24h_observed": 11,
+      "comment_gain_24h_observed": 9,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -784,8 +816,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50724381",
       "category": "Security",
       "posted_at": "2026-12-02T02:50:06Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 366,
+      "fetched_at": "2026-12-04T20:55:38Z",
+      "score": 368,
       "comment_count": 112,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -794,44 +826,6 @@
       ],
       "selection_hints": [
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50752383",
-      "hn_id": 50752383,
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "hn_url": "https://news.ycombinator.com/item?id=50752383",
-      "category": "AI",
-      "posted_at": "2026-12-03T20:58:47Z",
-      "fetched_at": "2026-12-04T07:59:47Z",
-      "score": 246,
-      "comment_count": 227,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50713966",
-      "hn_id": 50713966,
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50713966",
-      "category": "AI",
-      "posted_at": "2026-12-01T12:13:00Z",
-      "fetched_at": "2026-12-04T07:59:00Z",
-      "score": 243,
-      "comment_count": 190,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     }
