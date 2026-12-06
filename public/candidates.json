@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T18:52:59Z",
-  "source_data_as_of": "2026-12-05T07:56:59Z",
+  "generated_at": "2026-12-06T01:08:17Z",
+  "source_data_as_of": "2026-12-05T20:36:41Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-28T18:52:59Z",
-  "eligible_count_before_dedup": 404,
+  "window_start": "2026-11-29T01:08:17Z",
+  "eligible_count_before_dedup": 440,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "9a0ac100f15bc4ab648bd0e0ac842e792f1eebad"
+    "commit": "9c7bb225382fd3394d1ed37cbac23eac0a61e657"
   },
   "articles": [
     {
@@ -82,12 +82,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50713581",
       "category": "Other",
       "posted_at": "2026-12-01T11:29:50Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 234,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 235,
       "comment_count": 102,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
+        "coding agent"
+      ],
+      "selection_hints": [
+        "agent",
+        "coding"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50774578",
+      "hn_id": 50774578,
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "hn_url": "https://news.ycombinator.com/item?id=50774578",
+      "category": "Other",
+      "posted_at": "2026-12-05T15:38:36Z",
+      "fetched_at": "2026-12-05T20:36:41Z",
+      "score": 207,
+      "comment_count": 72,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "vibe coding",
         "coding agent"
       ],
       "selection_hints": [
@@ -104,9 +127,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50715415",
       "category": "AI",
       "posted_at": "2026-12-01T14:24:52Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
       "score": 68,
-      "comment_count": 38,
+      "comment_count": 39,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -193,7 +216,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50724857",
       "category": "Security",
       "posted_at": "2026-12-02T04:05:03Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
       "score": 17,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -299,11 +322,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50764484",
       "category": "AI",
       "posted_at": "2026-12-04T18:04:14Z",
-      "fetched_at": "2026-12-05T07:56:59Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
       "score": 7,
       "comment_count": 0,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ai agent",
         "anthropic openai"
@@ -342,11 +365,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50762585",
       "category": "AI",
       "posted_at": "2026-12-04T16:00:11Z",
-      "fetched_at": "2026-12-05T07:56:59Z",
-      "score": 865,
-      "comment_count": 599,
-      "score_gain_24h_observed": 312,
-      "comment_gain_24h_observed": 239,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 972,
+      "comment_count": 658,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -383,9 +406,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50754860",
       "category": "AI",
       "posted_at": "2026-12-04T00:55:48Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 850,
-      "comment_count": 466,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 865,
+      "comment_count": 480,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -404,9 +427,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50736464",
       "category": "AI",
       "posted_at": "2026-12-02T21:26:00Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 998,
-      "comment_count": 235,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 1000,
+      "comment_count": 237,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -425,28 +448,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50729515",
       "category": "Other",
       "posted_at": "2026-12-02T14:34:39Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
       "score": 497,
-      "comment_count": 722,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50742477",
-      "hn_id": 50742477,
-      "title": "A fictional, and simplified, account of an AI-enabled attack",
-      "url": "https://ai-killchain.airwars.org",
-      "hn_url": "https://news.ycombinator.com/item?id=50742477",
-      "category": "Other",
-      "posted_at": "2026-12-03T08:18:38Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 546,
-      "comment_count": 456,
+      "comment_count": 723,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -463,9 +467,28 @@
       "hn_url": "https://news.ycombinator.com/item?id=50757517",
       "category": "AI",
       "posted_at": "2026-12-04T07:24:44Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 555,
-      "comment_count": 381,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 671,
+      "comment_count": 452,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50742477",
+      "hn_id": 50742477,
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "hn_url": "https://news.ycombinator.com/item?id=50742477",
+      "category": "Other",
+      "posted_at": "2026-12-03T08:18:38Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 547,
+      "comment_count": 460,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -482,11 +505,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50760520",
       "category": "AI",
       "posted_at": "2026-12-04T13:35:38Z",
-      "fetched_at": "2026-12-05T07:56:59Z",
-      "score": 589,
-      "comment_count": 329,
-      "score_gain_24h_observed": 88,
-      "comment_gain_24h_observed": 31,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 610,
+      "comment_count": 347,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -501,7 +524,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50717444",
       "category": "Programming",
       "posted_at": "2026-12-01T16:55:20Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
       "score": 730,
       "comment_count": 162,
       "score_gain_24h_observed": null,
@@ -558,8 +581,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50727922",
       "category": "AI",
       "posted_at": "2026-12-02T11:52:13Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 446,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 448,
       "comment_count": 304,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -591,25 +614,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50724017",
-      "hn_id": 50724017,
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "hn_url": "https://news.ycombinator.com/item?id=50724017",
-      "category": "AI",
-      "posted_at": "2026-12-02T01:56:11Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 470,
-      "comment_count": 201,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50717029",
       "hn_id": 50717029,
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
@@ -617,14 +621,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=50717029",
       "category": "AI",
       "posted_at": "2026-12-01T16:27:59Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 462,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 464,
       "comment_count": 208,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "prompt"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50724017",
+      "hn_id": 50724017,
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "hn_url": "https://news.ycombinator.com/item?id=50724017",
+      "category": "AI",
+      "posted_at": "2026-12-02T01:56:11Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 470,
+      "comment_count": 201,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -674,7 +697,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50729675",
       "category": "AI",
       "posted_at": "2026-12-02T14:48:05Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
       "score": 243,
       "comment_count": 273,
       "score_gain_24h_observed": null,
@@ -693,9 +716,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50752383",
       "category": "AI",
       "posted_at": "2026-12-03T20:58:47Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
+      "fetched_at": "2026-12-05T20:35:55Z",
       "score": 263,
-      "comment_count": 241,
+      "comment_count": 242,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -712,8 +735,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50724381",
       "category": "Security",
       "posted_at": "2026-12-02T02:50:06Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 370,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 371,
       "comment_count": 113,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -752,14 +775,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50713966",
       "category": "AI",
       "posted_at": "2026-12-01T12:13:00Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 246,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 248,
       "comment_count": 191,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50769052",
+      "hn_id": 50769052,
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "hn_url": "https://news.ycombinator.com/item?id=50769052",
+      "category": "Other",
+      "posted_at": "2026-12-05T01:02:50Z",
+      "fetched_at": "2026-12-05T20:36:41Z",
+      "score": 255,
+      "comment_count": 178,
+      "score_gain_24h_observed": 186,
+      "comment_gain_24h_observed": 128,
+      "keywords": [
+        "real world"
+      ],
+      "selection_hints": [
+        "benchmark"
       ],
       "snippet": ""
     },
@@ -771,52 +815,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50760716",
       "category": "Other",
       "posted_at": "2026-12-04T13:52:04Z",
-      "fetched_at": "2026-12-05T07:56:59Z",
-      "score": 258,
-      "comment_count": 148,
-      "score_gain_24h_observed": 32,
-      "comment_gain_24h_observed": 17,
+      "fetched_at": "2026-12-05T20:35:55Z",
+      "score": 267,
+      "comment_count": 150,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "prompt"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50740535",
-      "hn_id": 50740535,
-      "title": "Agent harnesses need their eBPF",
-      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
-      "hn_url": "https://news.ycombinator.com/item?id=50740535",
-      "category": "Other",
-      "posted_at": "2026-12-03T03:55:54Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 297,
-      "comment_count": 94,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "agent"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50733215",
-      "hn_id": 50733215,
-      "title": "AI adoption is an org design problem",
-      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-      "hn_url": "https://news.ycombinator.com/item?id=50733215",
-      "category": "AI",
-      "posted_at": "2026-12-02T18:22:32Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 194,
-      "comment_count": 177,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     }
