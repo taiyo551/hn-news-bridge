@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T09:23:57Z",
+  "generated_at": "2026-12-06T18:08:14Z",
   "source_data_as_of": "2026-12-06T07:42:50Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-29T09:23:57Z",
-  "eligible_count_before_dedup": 468,
+  "window_start": "2026-11-29T18:08:14Z",
+  "eligible_count_before_dedup": 448,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
@@ -54,26 +54,6 @@
       "selection_hints": [
         "LLM",
         "inference",
-        "token"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50686688",
-      "hn_id": 50686688,
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "hn_url": "https://news.ycombinator.com/item?id=50686688",
-      "category": "Other",
-      "posted_at": "2026-11-29T10:46:31Z",
-      "fetched_at": "2026-12-03T07:35:28Z",
-      "score": 667,
-      "comment_count": 322,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "agent",
         "token"
       ],
       "snippet": ""
@@ -184,28 +164,6 @@
       "selection_hints": [
         "AI",
         "SQL"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50687907",
-      "hn_id": 50687907,
-      "title": "The Tao of Coding with Agent Harnesses",
-      "url": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses",
-      "hn_url": "https://news.ycombinator.com/item?id=50687907",
-      "category": "Other",
-      "posted_at": "2026-11-29T13:54:01Z",
-      "fetched_at": "2026-12-02T02:47:47Z",
-      "score": 20,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "coding agent"
-      ],
-      "selection_hints": [
-        "agent",
-        "coding"
       ],
       "snippet": ""
     },
@@ -770,25 +728,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50690043",
-      "hn_id": 50690043,
-      "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-      "hn_url": "https://news.ycombinator.com/item?id=50690043",
-      "category": "Database",
-      "posted_at": "2026-11-29T17:26:09Z",
-      "fetched_at": "2026-12-03T07:35:28Z",
-      "score": 310,
-      "comment_count": 173,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "database"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50769052",
       "hn_id": 50769052,
       "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
@@ -820,6 +759,63 @@
       "fetched_at": "2026-12-06T07:41:53Z",
       "score": 248,
       "comment_count": 191,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50760716",
+      "hn_id": 50760716,
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "hn_url": "https://news.ycombinator.com/item?id=50760716",
+      "category": "Other",
+      "posted_at": "2026-12-04T13:52:04Z",
+      "fetched_at": "2026-12-06T07:41:53Z",
+      "score": 268,
+      "comment_count": 151,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "prompt"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50740535",
+      "hn_id": 50740535,
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "hn_url": "https://news.ycombinator.com/item?id=50740535",
+      "category": "Other",
+      "posted_at": "2026-12-03T03:55:54Z",
+      "fetched_at": "2026-12-06T07:41:53Z",
+      "score": 297,
+      "comment_count": 98,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50733215",
+      "hn_id": 50733215,
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "hn_url": "https://news.ycombinator.com/item?id=50733215",
+      "category": "AI",
+      "posted_at": "2026-12-02T18:22:32Z",
+      "fetched_at": "2026-12-06T07:41:53Z",
+      "score": 198,
+      "comment_count": 180,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
