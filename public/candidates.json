@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-07T00:33:47Z",
-  "source_data_as_of": "2026-12-06T20:38:18Z",
+  "generated_at": "2026-12-07T08:52:29Z",
+  "source_data_as_of": "2026-12-07T08:24:39Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-11-30T00:33:47Z",
-  "eligible_count_before_dedup": 454,
+  "window_start": "2026-11-30T08:52:29Z",
+  "eligible_count_before_dedup": 489,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "a2e48fac3c556f9c8ce0d93feadab7646e21b995"
+    "commit": "41ce641db90bc03c8816536bebca723ff9534d76"
   },
   "articles": [
     {
@@ -28,6 +28,7 @@
       "comment_gain_24h_observed": null,
       "keywords": [
         "open source",
+        "ai coding",
         "coding agents"
       ],
       "selection_hints": [
@@ -66,9 +67,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50774578",
       "category": "Other",
       "posted_at": "2026-12-05T15:38:36Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 476,
-      "comment_count": 161,
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 484,
+      "comment_count": 160,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -109,8 +110,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50713581",
       "category": "Other",
       "posted_at": "2026-12-01T11:29:50Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 236,
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 237,
       "comment_count": 102,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -164,6 +165,29 @@
       "selection_hints": [
         "AI",
         "SQL"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50791415",
+      "hn_id": 50791415,
+      "title": "Eric S. Raymond: Jensen Huang takedown was about open-source AI",
+      "url": "https://twitter.com/esrtweet/status/2129681978777600207",
+      "hn_url": "https://news.ycombinator.com/item?id=50791415",
+      "category": "AI",
+      "posted_at": "2026-12-07T05:20:21Z",
+      "fetched_at": "2026-12-07T08:24:39Z",
+      "score": 13,
+      "comment_count": 6,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "jensen huang",
+        "open source"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
       ],
       "snippet": ""
     },
@@ -324,11 +348,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50777674",
       "category": "AI",
       "posted_at": "2026-12-05T20:46:57Z",
-      "fetched_at": "2026-12-06T20:38:18Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
       "score": 5,
       "comment_count": 0,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI",
@@ -344,9 +368,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50762585",
       "category": "AI",
       "posted_at": "2026-12-04T16:00:11Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 993,
-      "comment_count": 675,
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 997,
+      "comment_count": 677,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -385,8 +409,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50754860",
       "category": "AI",
       "posted_at": "2026-12-04T00:55:48Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 875,
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 880,
       "comment_count": 494,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -406,7 +430,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50736464",
       "category": "AI",
       "posted_at": "2026-12-02T21:26:00Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
       "score": 1005,
       "comment_count": 238,
       "score_gain_24h_observed": null,
@@ -416,6 +440,25 @@
       ],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50783703",
+      "hn_id": 50783703,
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "hn_url": "https://news.ycombinator.com/item?id=50783703",
+      "category": "AI",
+      "posted_at": "2026-12-06T13:36:11Z",
+      "fetched_at": "2026-12-07T08:24:39Z",
+      "score": 922,
+      "comment_count": 303,
+      "score_gain_24h_observed": 460,
+      "comment_gain_24h_observed": 92,
+      "keywords": [],
+      "selection_hints": [
+        "LLM"
       ],
       "snippet": ""
     },
@@ -446,14 +489,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50757517",
       "category": "AI",
       "posted_at": "2026-12-04T07:24:44Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 713,
-      "comment_count": 481,
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 721,
+      "comment_count": 486,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50784883",
+      "hn_id": 50784883,
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "hn_url": "https://news.ycombinator.com/item?id=50784883",
+      "category": "AI",
+      "posted_at": "2026-12-06T16:04:41Z",
+      "fetched_at": "2026-12-07T08:24:39Z",
+      "score": 877,
+      "comment_count": 310,
+      "score_gain_24h_observed": 273,
+      "comment_gain_24h_observed": 81,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
       ],
       "snippet": ""
     },
@@ -484,9 +548,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50760520",
       "category": "AI",
       "posted_at": "2026-12-04T13:35:38Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 620,
-      "comment_count": 354,
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 622,
+      "comment_count": 356,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -503,7 +567,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50717444",
       "category": "Programming",
       "posted_at": "2026-12-01T16:55:20Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
       "score": 731,
       "comment_count": 162,
       "score_gain_24h_observed": null,
@@ -534,23 +598,44 @@
       "snippet": ""
     },
     {
-      "id": "HN-50784883",
-      "hn_id": 50784883,
-      "title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "hn_url": "https://news.ycombinator.com/item?id=50784883",
-      "category": "AI",
-      "posted_at": "2026-12-06T16:04:41Z",
-      "fetched_at": "2026-12-06T20:38:18Z",
-      "score": 604,
-      "comment_count": 229,
+      "id": "HN-50779419",
+      "hn_id": 50779419,
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "hn_url": "https://news.ycombinator.com/item?id=50779419",
+      "category": "Other",
+      "posted_at": "2026-12-06T00:06:28Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 613,
+      "comment_count": 183,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "open source"
+        "bitter lesson"
       ],
       "selection_hints": [
-        "open source"
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50727922",
+      "hn_id": 50727922,
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "hn_url": "https://news.ycombinator.com/item?id=50727922",
+      "category": "AI",
+      "posted_at": "2026-12-02T11:52:13Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 451,
+      "comment_count": 306,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "bitter lesson"
+      ],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -574,27 +659,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50727922",
-      "hn_id": 50727922,
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "hn_url": "https://news.ycombinator.com/item?id=50727922",
-      "category": "AI",
-      "posted_at": "2026-12-02T11:52:13Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 450,
-      "comment_count": 305,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "bitter lesson"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50699217",
       "hn_id": 50699217,
       "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
@@ -614,25 +678,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50783703",
-      "hn_id": 50783703,
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "hn_url": "https://news.ycombinator.com/item?id=50783703",
-      "category": "AI",
-      "posted_at": "2026-12-06T13:36:11Z",
-      "fetched_at": "2026-12-06T20:38:18Z",
-      "score": 462,
-      "comment_count": 211,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50724017",
       "hn_id": 50724017,
       "title": "Code-driven AI illustrations are more useful than images from image models",
@@ -640,8 +685,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50724017",
       "category": "AI",
       "posted_at": "2026-12-02T01:56:11Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 472,
+      "fetched_at": "2026-12-07T08:23:45Z",
+      "score": 473,
       "comment_count": 201,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -659,7 +704,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50717029",
       "category": "AI",
       "posted_at": "2026-12-01T16:27:59Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
       "score": 464,
       "comment_count": 209,
       "score_gain_24h_observed": null,
@@ -671,23 +716,21 @@
       "snippet": ""
     },
     {
-      "id": "HN-50779419",
-      "hn_id": 50779419,
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "hn_url": "https://news.ycombinator.com/item?id=50779419",
+      "id": "HN-50787397",
+      "hn_id": 50787397,
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "hn_url": "https://news.ycombinator.com/item?id=50787397",
       "category": "Other",
-      "posted_at": "2026-12-06T00:06:28Z",
-      "fetched_at": "2026-12-06T20:38:18Z",
-      "score": 505,
-      "comment_count": 154,
-      "score_gain_24h_observed": 238,
-      "comment_gain_24h_observed": 67,
-      "keywords": [
-        "bitter lesson"
-      ],
+      "posted_at": "2026-12-06T20:29:13Z",
+      "fetched_at": "2026-12-07T08:24:39Z",
+      "score": 295,
+      "comment_count": 288,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
       "selection_hints": [
-        "agent"
+        "AI"
       ],
       "snippet": ""
     },
@@ -737,9 +780,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50729675",
       "category": "AI",
       "posted_at": "2026-12-02T14:48:05Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
       "score": 243,
-      "comment_count": 276,
+      "comment_count": 277,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -775,7 +818,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50724381",
       "category": "Security",
       "posted_at": "2026-12-02T02:50:06Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
+      "fetched_at": "2026-12-07T08:23:45Z",
       "score": 372,
       "comment_count": 113,
       "score_gain_24h_observed": null,
@@ -785,46 +828,6 @@
       ],
       "selection_hints": [
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50769052",
-      "hn_id": 50769052,
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "hn_url": "https://news.ycombinator.com/item?id=50769052",
-      "category": "Other",
-      "posted_at": "2026-12-05T01:02:50Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 278,
-      "comment_count": 191,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "real world"
-      ],
-      "selection_hints": [
-        "benchmark"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50713966",
-      "hn_id": 50713966,
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50713966",
-      "category": "AI",
-      "posted_at": "2026-12-01T12:13:00Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 248,
-      "comment_count": 191,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     }
