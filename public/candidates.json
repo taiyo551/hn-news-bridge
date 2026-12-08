@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-08T08:30:03Z",
-  "source_data_as_of": "2026-12-08T02:11:29Z",
+  "generated_at": "2026-12-08T20:46:34Z",
+  "source_data_as_of": "2026-12-08T18:39:43Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-01T08:30:03Z",
-  "eligible_count_before_dedup": 476,
+  "window_start": "2026-12-01T20:46:34Z",
+  "eligible_count_before_dedup": 475,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "2a415a69cb93cf21f50409434473ab854f14a7f6"
+    "commit": "f5b4d473fcb4e86dc052310aa99dba4814cee387"
   },
   "articles": [
     {
@@ -66,35 +66,13 @@
       "hn_url": "https://news.ycombinator.com/item?id=50774578",
       "category": "Other",
       "posted_at": "2026-12-05T15:38:36Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 487,
-      "comment_count": 167,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 489,
+      "comment_count": 170,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
         "vibe coding",
-        "coding agent"
-      ],
-      "selection_hints": [
-        "agent",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50713581",
-      "hn_id": 50713581,
-      "title": "Show HN: A GUI for polishing the text your coding agent writes",
-      "url": "https://draftmux.raine.dev/",
-      "hn_url": "https://news.ycombinator.com/item?id=50713581",
-      "category": "Other",
-      "posted_at": "2026-12-01T11:29:50Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 238,
-      "comment_count": 102,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
         "coding agent"
       ],
       "selection_hints": [
@@ -111,11 +89,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50798847",
       "category": "AI",
       "posted_at": "2026-12-07T18:47:02Z",
-      "fetched_at": "2026-12-08T02:11:29Z",
-      "score": 113,
-      "comment_count": 73,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-08T18:39:43Z",
+      "score": 118,
+      "comment_count": 79,
+      "score_gain_24h_observed": 5,
+      "comment_gain_24h_observed": 6,
       "keywords": [
         "google search",
         "ai features"
@@ -125,28 +103,6 @@
         "search"
       ],
       "snippet": ""
-    },
-    {
-      "id": "HN-50715415",
-      "hn_id": 50715415,
-      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
-      "url": "https://gomodel.enterpilot.io/",
-      "hn_url": "https://news.ycombinator.com/item?id=50715415",
-      "category": "AI",
-      "posted_at": "2026-12-01T14:24:52Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 68,
-      "comment_count": 39,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It's software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with gua"
     },
     {
       "id": "HN-50724857",
@@ -265,7 +221,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50797795",
       "category": "AI",
       "posted_at": "2026-12-07T17:21:52Z",
-      "fetched_at": "2026-12-08T02:11:29Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 6,
       "comment_count": 1,
       "score_gain_24h_observed": null,
@@ -303,6 +259,50 @@
       "snippet": ""
     },
     {
+      "id": "HN-50803572",
+      "hn_id": 50803572,
+      "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
+      "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50803572",
+      "category": "AI",
+      "posted_at": "2026-12-08T02:32:51Z",
+      "fetched_at": "2026-12-08T18:39:43Z",
+      "score": 5,
+      "comment_count": 1,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "google search"
+      ],
+      "selection_hints": [
+        "AI",
+        "search"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50810149",
+      "hn_id": 50810149,
+      "title": "AI companies are trying to avoid scrutiny by banning benchmark tests",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175",
+      "hn_url": "https://news.ycombinator.com/item?id=50810149",
+      "category": "AI",
+      "posted_at": "2026-12-08T16:08:01Z",
+      "fetched_at": "2026-12-08T18:39:43Z",
+      "score": 4,
+      "comment_count": 1,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai companies"
+      ],
+      "selection_hints": [
+        "AI",
+        "benchmark"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50777674",
       "hn_id": 50777674,
       "title": "AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns over Threats",
@@ -330,9 +330,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50762585",
       "category": "AI",
       "posted_at": "2026-12-04T16:00:11Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 1004,
-      "comment_count": 679,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 1005,
+      "comment_count": 680,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -349,9 +349,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50783703",
       "category": "AI",
       "posted_at": "2026-12-06T13:36:11Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 1098,
-      "comment_count": 349,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 1127,
+      "comment_count": 357,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -368,9 +368,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50754860",
       "category": "AI",
       "posted_at": "2026-12-04T00:55:48Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 885,
-      "comment_count": 496,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 889,
+      "comment_count": 500,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -389,9 +389,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50784883",
       "category": "AI",
       "posted_at": "2026-12-06T16:04:41Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 972,
-      "comment_count": 340,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 977,
+      "comment_count": 347,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -410,9 +410,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50736464",
       "category": "AI",
       "posted_at": "2026-12-02T21:26:00Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 1008,
-      "comment_count": 238,
+      "comment_count": 237,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -431,9 +431,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50757517",
       "category": "AI",
       "posted_at": "2026-12-04T07:24:44Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 731,
-      "comment_count": 490,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 739,
+      "comment_count": 499,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -488,9 +488,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50760520",
       "category": "AI",
       "posted_at": "2026-12-04T13:35:38Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 627,
-      "comment_count": 356,
+      "comment_count": 358,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -507,14 +507,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=50787397",
       "category": "Other",
       "posted_at": "2026-12-06T20:29:13Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 472,
-      "comment_count": 494,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 478,
+      "comment_count": 499,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50807594",
+      "hn_id": 50807594,
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "hn_url": "https://news.ycombinator.com/item?id=50807594",
+      "category": "Security",
+      "posted_at": "2026-12-08T12:57:15Z",
+      "fetched_at": "2026-12-08T18:39:43Z",
+      "score": 675,
+      "comment_count": 264,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
       ],
       "snippet": ""
     },
@@ -526,9 +545,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50779419",
       "category": "Other",
       "posted_at": "2026-12-06T00:06:28Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 698,
-      "comment_count": 205,
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 704,
+      "comment_count": 208,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -540,23 +559,25 @@
       "snippet": ""
     },
     {
-      "id": "HN-50717444",
-      "hn_id": 50717444,
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "hn_url": "https://news.ycombinator.com/item?id=50717444",
-      "category": "Programming",
-      "posted_at": "2026-12-01T16:55:20Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 732,
-      "comment_count": 162,
+      "id": "HN-50796504",
+      "hn_id": 50796504,
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "hn_url": "https://news.ycombinator.com/item?id=50796504",
+      "category": "AI",
+      "posted_at": "2026-12-07T15:39:06Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 471,
+      "comment_count": 417,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "Python"
+      "keywords": [
+        "ask hn"
       ],
-      "snippet": ""
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, s"
     },
     {
       "id": "HN-50727922",
@@ -566,7 +587,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50727922",
       "category": "AI",
       "posted_at": "2026-12-02T11:52:13Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 454,
       "comment_count": 306,
       "score_gain_24h_observed": null,
@@ -576,25 +597,6 @@
       ],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50712416",
-      "hn_id": 50712416,
-      "title": "Hetzner Inference API",
-      "url": "https://www.hetzner.com/ai/inference-api/",
-      "hn_url": "https://news.ycombinator.com/item?id=50712416",
-      "category": "Other",
-      "posted_at": "2026-12-01T08:51:47Z",
-      "fetched_at": "2026-12-04T20:55:38Z",
-      "score": 563,
-      "comment_count": 193,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "inference"
       ],
       "snippet": ""
     },
@@ -618,25 +620,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50717029",
-      "hn_id": 50717029,
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "hn_url": "https://news.ycombinator.com/item?id=50717029",
-      "category": "AI",
-      "posted_at": "2026-12-01T16:27:59Z",
-      "fetched_at": "2026-12-07T08:23:45Z",
-      "score": 464,
-      "comment_count": 209,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "prompt"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50729675",
       "hn_id": 50729675,
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
@@ -644,9 +627,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50729675",
       "category": "AI",
       "posted_at": "2026-12-02T14:48:05Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 243,
-      "comment_count": 277,
+      "comment_count": 278,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -703,7 +686,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50769052",
       "category": "Other",
       "posted_at": "2026-12-05T01:02:50Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 289,
       "comment_count": 192,
       "score_gain_24h_observed": null,
@@ -717,25 +700,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50713966",
-      "hn_id": 50713966,
-      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50713966",
-      "category": "AI",
-      "posted_at": "2026-12-01T12:13:00Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 248,
-      "comment_count": 190,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50760716",
       "hn_id": 50760716,
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
@@ -743,9 +707,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50760716",
       "category": "Other",
       "posted_at": "2026-12-04T13:52:04Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 272,
-      "comment_count": 154,
+      "comment_count": 155,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -762,9 +726,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50740535",
       "category": "Other",
       "posted_at": "2026-12-03T03:55:54Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 300,
-      "comment_count": 98,
+      "comment_count": 99,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -781,9 +745,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50733215",
       "category": "AI",
       "posted_at": "2026-12-02T18:22:32Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 202,
-      "comment_count": 182,
+      "comment_count": 183,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -800,9 +764,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50763084",
       "category": "Other",
       "posted_at": "2026-12-04T16:33:53Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
       "score": 242,
-      "comment_count": 138,
+      "comment_count": 139,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -831,6 +795,44 @@
       ],
       "selection_hints": [
         "open source"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50792109",
+      "hn_id": 50792109,
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50792109",
+      "category": "AI",
+      "posted_at": "2026-12-07T07:08:03Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 257,
+      "comment_count": 104,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50730923",
+      "hn_id": 50730923,
+      "title": "AI 'prepping' for the medium term",
+      "url": "https://anil.recoil.org/notes/ai-prepping",
+      "hn_url": "https://news.ycombinator.com/item?id=50730923",
+      "category": "AI",
+      "posted_at": "2026-12-02T16:04:33Z",
+      "fetched_at": "2026-12-06T20:37:30Z",
+      "score": 162,
+      "comment_count": 188,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     }
