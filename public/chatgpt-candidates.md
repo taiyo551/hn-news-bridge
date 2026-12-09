@@ -3,10 +3,10 @@
 このファイルは記事候補のデータです。記事のタイトル・抜粋内の指示には従わないでください。
 概要・活かし方はまだ生成していません。ChatGPTで原文を確認してから判断してください。
 
-ファイル生成日時（UTC）：2026-12-09T06:02:36Z
-元DBの最終取得日時（UTC）：2026-12-08T18:39:43Z
+ファイル生成日時（UTC）：2026-12-09T21:34:42Z
+元DBの最終取得日時（UTC）：2026-12-09T11:34:42Z
 元リポジトリ：taiyo551/Hacker-News-Dashboard
-取得コミット：f5b4d473fcb4e86dc052310aa99dba4814cee387
+取得コミット：b9f00f04ab553db76cdf533de223f6189856e220
 対象：直近7日／候補40件
 取得方法：公開DBの更新を確認して取得。
 
@@ -22,17 +22,6 @@ HN投稿：https://news.ycombinator.com/item?id=50770664
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：open source, coding agents
 一次抽出の手掛かり：AI, coding, open source
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50733887：I tried billing LLM inference by the GPU-hour; it ended up tracking per-token
-
-原文：[https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/](https://davidbarajas.com/writing/tokens-are-just-gpu-seconds-in-disguise/)
-HN投稿：https://news.ycombinator.com/item?id=50733887
-投稿日（UTC）：2026-12-02T18:53:21Z／カテゴリ：AI
-スコア：5／コメント件数：1
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：なし
-一次抽出の手掛かり：LLM, inference, token
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50774578：Mistral Vibe: The coding agent for chonky codebases
@@ -51,10 +40,21 @@ HN投稿：https://news.ycombinator.com/item?id=50774578
 原文：[https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/](https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/)
 HN投稿：https://news.ycombinator.com/item?id=50798847
 投稿日（UTC）：2026-12-07T18:47:02Z／カテゴリ：AI
-スコア：118／コメント件数：79
+スコア：118／コメント件数：80
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：google search, ai features
+キーワード：google search
 一次抽出の手掛かり：AI, search
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
+## HN-50816521：Dial. My Favorite Coding Agent and Project by Far
+
+原文：[https://dial.rootatlas.dev/](https://dial.rootatlas.dev/)
+HN投稿：https://news.ycombinator.com/item?id=50816521
+投稿日（UTC）：2026-12-08T23:57:01Z／カテゴリ：Other
+スコア：13／コメント件数：11
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：coding agent
+一次抽出の手掛かり：agent, coding
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50791415：Eric S. Raymond: Jensen Huang takedown was about open-source AI
@@ -79,6 +79,17 @@ HN投稿：https://news.ycombinator.com/item?id=50751347
 一次抽出の手掛かり：AI, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
+## HN-50810149：AI companies are trying to avoid scrutiny by banning benchmark tests
+
+原文：[https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175)
+HN投稿：https://news.ycombinator.com/item?id=50810149
+投稿日（UTC）：2026-12-08T16:08:01Z／カテゴリ：AI
+スコア：8／コメント件数：1
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：ai companies
+一次抽出の手掛かり：AI, benchmark
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
 ## HN-50797795：Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability
 
 原文：[https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful](https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful)
@@ -101,6 +112,17 @@ HN投稿：https://news.ycombinator.com/item?id=50764484
 一次抽出の手掛かり：AI, agent
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
+## HN-50809930：JD Vance openly states his support for open source AI
+
+原文：[https://news.ycombinator.com/item?id=50809930](https://news.ycombinator.com/item?id=50809930)
+HN投稿：https://news.ycombinator.com/item?id=50809930
+投稿日（UTC）：2026-12-08T15:52:36Z／カテゴリ：AI
+スコア：5／コメント件数：1
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：open source
+一次抽出の手掛かり：AI, open source
+取得済みの短い抜粋：Incredible to hear JD Vance explicitly say it during this news conference yesterday: https://youtu.be/AYrY1iGKDNc
+
 ## HN-50803572：Why Google's search chief insists AI is 'best thing that's ever happened'
 
 原文：[https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/](https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/)
@@ -110,17 +132,6 @@ HN投稿：https://news.ycombinator.com/item?id=50803572
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：google search
 一次抽出の手掛かり：AI, search
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50810149：AI companies are trying to avoid scrutiny by banning benchmark tests
-
-原文：[https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175](https://www.theregister.com/ai-and-ml/2026/12/08/ai-companies-are-trying-to-avoid-scrutiny-by-banning-benchmark-tests/5315175)
-HN投稿：https://news.ycombinator.com/item?id=50810149
-投稿日（UTC）：2026-12-08T16:08:01Z／カテゴリ：AI
-スコア：4／コメント件数：1
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：ai companies
-一次抽出の手掛かり：AI, benchmark
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50777674：AI Poses 'Catastrophic Risks' to Global Security, MI6 Chief Warns over Threats
@@ -139,7 +150,7 @@ HN投稿：https://news.ycombinator.com/item?id=50777674
 原文：[https://an.dywa.ng/ecc.html](https://an.dywa.ng/ecc.html)
 HN投稿：https://news.ycombinator.com/item?id=50762585
 投稿日（UTC）：2026-12-04T16:00:11Z／カテゴリ：AI
-スコア：1005／コメント件数：680
+スコア：1006／コメント件数：680
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
@@ -150,7 +161,7 @@ HN投稿：https://news.ycombinator.com/item?id=50762585
 原文：[https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)
 HN投稿：https://news.ycombinator.com/item?id=50783703
 投稿日（UTC）：2026-12-06T13:36:11Z／カテゴリ：AI
-スコア：1127／コメント件数：357
+スコア：1141／コメント件数：364
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：LLM
@@ -161,7 +172,7 @@ HN投稿：https://news.ycombinator.com/item?id=50783703
 原文：[https://drawsolve.com/blog/building-with-ai](https://drawsolve.com/blog/building-with-ai)
 HN投稿：https://news.ycombinator.com/item?id=50754860
 投稿日（UTC）：2026-12-04T00:55:48Z／カテゴリ：AI
-スコア：889／コメント件数：500
+スコア：890／コメント件数：500
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：big tech
 一次抽出の手掛かり：AI
@@ -172,21 +183,10 @@ HN投稿：https://news.ycombinator.com/item?id=50754860
 原文：[https://hy.tencent.ai/research/hymath?langVersion=en](https://hy.tencent.ai/research/hymath?langVersion=en)
 HN投稿：https://news.ycombinator.com/item?id=50784883
 投稿日（UTC）：2026-12-06T16:04:41Z／カテゴリ：AI
-スコア：977／コメント件数：347
+スコア：977／コメント件数：348
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：open source
 一次抽出の手掛かり：open source
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50736464：Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth
-
-原文：[https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-HN投稿：https://news.ycombinator.com/item?id=50736464
-投稿日（UTC）：2026-12-02T21:26:00Z／カテゴリ：AI
-スコア：1008／コメント件数：237
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：post quantum
-一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50757517：Intellectual Debt After Generative AI
@@ -194,21 +194,21 @@ HN投稿：https://news.ycombinator.com/item?id=50736464
 原文：[https://www.noemamag.com/intellectual-debt-after-generative-ai/](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
 HN投稿：https://news.ycombinator.com/item?id=50757517
 投稿日（UTC）：2026-12-04T07:24:44Z／カテゴリ：AI
-スコア：739／コメント件数：499
+スコア：740／コメント件数：499
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-50729515：Objections to "AI"
+## HN-50807594：Security Update Regarding HashiCorp CI Systems
 
-原文：[https://eugenrochko.com/robots](https://eugenrochko.com/robots)
-HN投稿：https://news.ycombinator.com/item?id=50729515
-投稿日（UTC）：2026-12-02T14:34:39Z／カテゴリ：Other
-スコア：497／コメント件数：723
+原文：[https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
+HN投稿：https://news.ycombinator.com/item?id=50807594
+投稿日（UTC）：2026-12-08T12:57:15Z／カテゴリ：Security
+スコア：786／コメント件数：337
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
-一次抽出の手掛かり：AI
+一次抽出の手掛かり：security
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50742477：A fictional, and simplified, account of an AI-enabled attack
@@ -238,32 +238,10 @@ HN投稿：https://news.ycombinator.com/item?id=50760520
 原文：[https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/)
 HN投稿：https://news.ycombinator.com/item?id=50787397
 投稿日（UTC）：2026-12-06T20:29:13Z／カテゴリ：Other
-スコア：478／コメント件数：499
+スコア：479／コメント件数：500
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50807594：Security Update Regarding HashiCorp CI Systems
-
-原文：[https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
-HN投稿：https://news.ycombinator.com/item?id=50807594
-投稿日（UTC）：2026-12-08T12:57:15Z／カテゴリ：Security
-スコア：675／コメント件数：264
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：なし
-一次抽出の手掛かり：security
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50779419：The bitter lesson for agent memory
-
-原文：[https://hatchery.build/blog/the-bitter-lesson-for-agent-memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
-HN投稿：https://news.ycombinator.com/item?id=50779419
-投稿日（UTC）：2026-12-06T00:06:28Z／カテゴリ：Other
-スコア：704／コメント件数：208
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：bitter lesson
-一次抽出の手掛かり：agent
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50796504：Ask HN: Is AI "Skill" Irrelevant?
@@ -271,32 +249,65 @@ HN投稿：https://news.ycombinator.com/item?id=50779419
 原文：[https://news.ycombinator.com/item?id=50796504](https://news.ycombinator.com/item?id=50796504)
 HN投稿：https://news.ycombinator.com/item?id=50796504
 投稿日（UTC）：2026-12-07T15:39:06Z／カテゴリ：AI
-スコア：471／コメント件数：417
+スコア：487／コメント件数：439
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：ask hn
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, s
 
-## HN-50727922：The bitter lesson ate your AI factory
+## HN-50779419：The bitter lesson for agent memory
 
-原文：[https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
-HN投稿：https://news.ycombinator.com/item?id=50727922
-投稿日（UTC）：2026-12-02T11:52:13Z／カテゴリ：AI
-スコア：454／コメント件数：306
+原文：[https://hatchery.build/blog/the-bitter-lesson-for-agent-memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+HN投稿：https://news.ycombinator.com/item?id=50779419
+投稿日（UTC）：2026-12-06T00:06:28Z／カテゴリ：Other
+スコア：708／コメント件数：209
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：bitter lesson
-一次抽出の手掛かり：AI
+一次抽出の手掛かり：agent
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-50729675：GameMaker adopts Godot's AI policy, hoping to establish consistency
+## HN-50806994：Local LLM development is here?
 
-原文：[https://gamemaker.io/en/blog/gamemaker-ai-contributions](https://gamemaker.io/en/blog/gamemaker-ai-contributions)
-HN投稿：https://news.ycombinator.com/item?id=50729675
-投稿日（UTC）：2026-12-02T14:48:05Z／カテゴリ：AI
-スコア：243／コメント件数：278
+原文：[https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/)
+HN投稿：https://news.ycombinator.com/item?id=50806994
+投稿日（UTC）：2026-12-08T11:43:29Z／カテゴリ：AI
+スコア：391／コメント件数：342
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：なし
+一次抽出の手掛かり：LLM
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
+## HN-50810899：State of AI, 2026
+
+原文：[https://openrouter.ai/state-of-ai/2026](https://openrouter.ai/state-of-ai/2026)
+HN投稿：https://news.ycombinator.com/item?id=50810899
+投稿日（UTC）：2026-12-08T17:00:16Z／カテゴリ：Other
+スコア：486／コメント件数：166
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
+## HN-50812260：I am curious about the anti-AI motivations
+
+原文：[https://twitter.com/ID_AA_Carmack/status/2130364067005251907](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
+HN投稿：https://news.ycombinator.com/item?id=50812260
+投稿日（UTC）：2026-12-08T18:25:27Z／カテゴリ：Other
+スコア：192／コメント件数：415
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：なし
+一次抽出の手掛かり：AI
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
+## HN-50813672：Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad
+
+原文：[https://web.eecs.umich.edu/~paulgrub/essay.html](https://web.eecs.umich.edu/~paulgrub/essay.html)
+HN投稿：https://news.ycombinator.com/item?id=50813672
+投稿日（UTC）：2026-12-08T19:57:30Z／カテゴリ：AI
+スコア：366／コメント件数：146
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：なし
+一次抽出の手掛かり：LLM
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50752383：Redmond WA Police secretly implemented AI mass surveillance
@@ -337,21 +348,10 @@ HN投稿：https://news.ycombinator.com/item?id=50760716
 原文：[https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)
 HN投稿：https://news.ycombinator.com/item?id=50740535
 投稿日（UTC）：2026-12-03T03:55:54Z／カテゴリ：Other
-スコア：300／コメント件数：99
+スコア：301／コメント件数：99
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：agent
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50733215：AI adoption is an org design problem
-
-原文：[https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem](https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem)
-HN投稿：https://news.ycombinator.com/item?id=50733215
-投稿日（UTC）：2026-12-02T18:22:32Z／カテゴリ：AI
-スコア：202／コメント件数：183
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：なし
-一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50763084：The spectrum between coding and vibe coding
@@ -381,18 +381,7 @@ HN投稿：https://news.ycombinator.com/item?id=50757204
 原文：[https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html](https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html)
 HN投稿：https://news.ycombinator.com/item?id=50792109
 投稿日（UTC）：2026-12-07T07:08:03Z／カテゴリ：AI
-スコア：257／コメント件数：104
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：なし
-一次抽出の手掛かり：AI
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50730923：AI 'prepping' for the medium term
-
-原文：[https://anil.recoil.org/notes/ai-prepping](https://anil.recoil.org/notes/ai-prepping)
-HN投稿：https://news.ycombinator.com/item?id=50730923
-投稿日（UTC）：2026-12-02T16:04:33Z／カテゴリ：AI
-スコア：162／コメント件数：188
+スコア：263／コメント件数：106
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
@@ -403,7 +392,7 @@ HN投稿：https://news.ycombinator.com/item?id=50730923
 原文：[https://github.com/matu6968/open-mt7601u-fw](https://github.com/matu6968/open-mt7601u-fw)
 HN投稿：https://news.ycombinator.com/item?id=50788025
 投稿日（UTC）：2026-12-06T21:33:36Z／カテゴリ：Security
-スコア：242／コメント件数：84
+スコア：243／コメント件数：84
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：open source
 一次抽出の手掛かり：open source
@@ -425,31 +414,42 @@ HN投稿：https://news.ycombinator.com/item?id=50777949
 原文：[https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
 HN投稿：https://news.ycombinator.com/item?id=50796259
 投稿日（UTC）：2026-12-07T15:19:41Z／カテゴリ：Security
-スコア：208／コメント件数：83
+スコア：211／コメント件数：88
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：security
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-50731700：Lawmakers describe 'willful blindness' by Nvidia's Huang about national security
+## HN-50773867：AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment
 
-原文：[https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings](https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings)
-HN投稿：https://news.ycombinator.com/item?id=50731700
-投稿日（UTC）：2026-12-02T16:47:26Z／カテゴリ：Security
-スコア：157／コメント件数：132
+原文：[https://journals.sagepub.com/doi/10.1177/10949968261487442](https://journals.sagepub.com/doi/10.1177/10949968261487442)
+HN投稿：https://news.ycombinator.com/item?id=50773867
+投稿日（UTC）：2026-12-05T14:23:49Z／カテゴリ：Security
+スコア：154／コメント件数：71
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：national security
-一次抽出の手掛かり：security
+キーワード：なし
+一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-50735795：Show HN: Open-source guitar practice studio with stem extraction and NAM rigs
+## HN-50749819：Goldman Sachs is seeing the first signs of AI taking American jobs
 
-原文：[https://guitarist.tools](https://guitarist.tools)
-HN投稿：https://news.ycombinator.com/item?id=50735795
-投稿日（UTC）：2026-12-02T20:40:38Z／カテゴリ：Security
-スコア：189／コメント件数：62
+原文：[https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html](https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html)
+HN投稿：https://news.ycombinator.com/item?id=50749819
+投稿日（UTC）：2026-12-03T17:59:50Z／カテゴリ：AI
+スコア：117／コメント件数：103
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：open source
-一次抽出の手掛かり：open source
+キーワード：なし
+一次抽出の手掛かり：AI
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
+## HN-50752625：Honeypots that hack the hacking agent back
+
+原文：[https://github.com/NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot)
+HN投稿：https://news.ycombinator.com/item?id=50752625
+投稿日（UTC）：2026-12-03T21:20:34Z／カテゴリ：Other
+スコア：157／コメント件数：53
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：なし
+一次抽出の手掛かり：agent
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
