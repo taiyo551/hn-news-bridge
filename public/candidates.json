@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T20:46:34Z",
+  "generated_at": "2026-12-09T06:02:36Z",
   "source_data_as_of": "2026-12-08T18:39:43Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-01T20:46:34Z",
-  "eligible_count_before_dedup": 475,
+  "window_start": "2026-12-02T06:02:36Z",
+  "eligible_count_before_dedup": 456,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
@@ -92,8 +92,8 @@
       "fetched_at": "2026-12-08T18:39:43Z",
       "score": 118,
       "comment_count": 79,
-      "score_gain_24h_observed": 5,
-      "comment_gain_24h_observed": 6,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "google search",
         "ai features"
@@ -103,28 +103,6 @@
         "search"
       ],
       "snippet": ""
-    },
-    {
-      "id": "HN-50724857",
-      "hn_id": 50724857,
-      "title": "Show HN: Open-Source Tour of Python",
-      "url": "https://tourofpython.dev",
-      "hn_url": "https://news.ycombinator.com/item?id=50724857",
-      "category": "Security",
-      "posted_at": "2026-12-02T04:05:03Z",
-      "fetched_at": "2026-12-05T20:35:55Z",
-      "score": 17,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "Python",
-        "open source"
-      ],
-      "snippet": "Getting ready for an interview and need to brush up on your python, here is a free alternative to paid python learning platforms"
     },
     {
       "id": "HN-50791415",
@@ -150,28 +128,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50724638",
-      "hn_id": 50724638,
-      "title": "Show HN: Compunity – Windows Search on Steroids (Local AI)",
-      "url": "https://compunity.ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=50724638",
-      "category": "OS",
-      "posted_at": "2026-12-02T03:31:00Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 6,
-      "comment_count": 7,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "local ai"
-      ],
-      "selection_hints": [
-        "AI",
-        "search"
-      ],
-      "snippet": "Hey, you dont like the windows search like i do? Use Compunity. Its small local AI that puts all your files into vectordb and lets you ask in natural language. Where is my file x? What did x do last summer? Is any human reading this or am i lost in the dead internet theory? Cheers, Massi."
-    },
-    {
       "id": "HN-50751347",
       "hn_id": 50751347,
       "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
@@ -190,26 +146,6 @@
       "selection_hints": [
         "AI",
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50720923",
-      "hn_id": 50720923,
-      "title": "Google's plan to turn Search into a 'personal knowledge agent'",
-      "url": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11",
-      "hn_url": "https://news.ycombinator.com/item?id=50720923",
-      "category": "Other",
-      "posted_at": "2026-12-01T20:57:22Z",
-      "fetched_at": "2026-12-03T07:35:28Z",
-      "score": 6,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "search",
-        "agent"
       ],
       "snippet": ""
     },
@@ -601,25 +537,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50724017",
-      "hn_id": 50724017,
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "hn_url": "https://news.ycombinator.com/item?id=50724017",
-      "category": "AI",
-      "posted_at": "2026-12-02T01:56:11Z",
-      "fetched_at": "2026-12-08T02:10:28Z",
-      "score": 474,
-      "comment_count": 201,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50729675",
       "hn_id": 50729675,
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
@@ -654,27 +571,6 @@
       "keywords": [],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50724381",
-      "hn_id": 50724381,
-      "title": "OpenMono: The open-source mono font",
-      "url": "https://openmono.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50724381",
-      "category": "Security",
-      "posted_at": "2026-12-02T02:50:06Z",
-      "fetched_at": "2026-12-07T08:23:45Z",
-      "score": 372,
-      "comment_count": 113,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "open source"
       ],
       "snippet": ""
     },
@@ -833,6 +729,107 @@
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50788025",
+      "hn_id": 50788025,
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "url": "https://github.com/matu6968/open-mt7601u-fw",
+      "hn_url": "https://news.ycombinator.com/item?id=50788025",
+      "category": "Security",
+      "posted_at": "2026-12-06T21:33:36Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 242,
+      "comment_count": 84,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50777949",
+      "hn_id": 50777949,
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "hn_url": "https://news.ycombinator.com/item?id=50777949",
+      "category": "AI",
+      "posted_at": "2026-12-05T21:20:56Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 206,
+      "comment_count": 95,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50796259",
+      "hn_id": 50796259,
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "hn_url": "https://news.ycombinator.com/item?id=50796259",
+      "category": "Security",
+      "posted_at": "2026-12-07T15:19:41Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 208,
+      "comment_count": 83,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50731700",
+      "hn_id": 50731700,
+      "title": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "hn_url": "https://news.ycombinator.com/item?id=50731700",
+      "category": "Security",
+      "posted_at": "2026-12-02T16:47:26Z",
+      "fetched_at": "2026-12-06T20:37:30Z",
+      "score": 157,
+      "comment_count": 132,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "national security"
+      ],
+      "selection_hints": [
+        "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50735795",
+      "hn_id": 50735795,
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "hn_url": "https://news.ycombinator.com/item?id=50735795",
+      "category": "Security",
+      "posted_at": "2026-12-02T20:40:38Z",
+      "fetched_at": "2026-12-08T18:38:44Z",
+      "score": 189,
+      "comment_count": 62,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
       ],
       "snippet": ""
     }
