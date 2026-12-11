@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-10T09:55:58Z",
-  "source_data_as_of": "2026-12-10T03:13:24Z",
+  "generated_at": "2026-12-11T03:45:57Z",
+  "source_data_as_of": "2026-12-10T22:56:46Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-03T09:55:58Z",
-  "eligible_count_before_dedup": 472,
+  "window_start": "2026-12-04T03:45:57Z",
+  "eligible_count_before_dedup": 466,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "a1005fd4baa349e45fe2b10f43529b42342ce230"
+    "commit": "68a347a2a5384b8954c08fe7074dad5ccbe50a94"
   },
   "articles": [
     {
@@ -45,7 +45,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50774578",
       "category": "Other",
       "posted_at": "2026-12-05T15:38:36Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
       "score": 489,
       "comment_count": 170,
       "score_gain_24h_observed": null,
@@ -90,9 +90,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50830140",
       "category": "AI",
       "posted_at": "2026-12-09T22:38:06Z",
-      "fetched_at": "2026-12-10T03:13:24Z",
-      "score": 74,
-      "comment_count": 84,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 94,
+      "comment_count": 102,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -106,6 +106,28 @@
       "snippet": ""
     },
     {
+      "id": "HN-50834079",
+      "hn_id": 50834079,
+      "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
+      "url": "https://twitter.com/esrtweet/status/2130063069682290955",
+      "hn_url": "https://news.ycombinator.com/item?id=50834079",
+      "category": "AI",
+      "posted_at": "2026-12-10T05:53:06Z",
+      "fetched_at": "2026-12-10T22:56:46Z",
+      "score": 20,
+      "comment_count": 8,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50816521",
       "hn_id": 50816521,
       "title": "Dial. My Favorite Coding Agent and Project by Far",
@@ -113,7 +135,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50816521",
       "category": "Other",
       "posted_at": "2026-12-08T23:57:01Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
       "score": 17,
       "comment_count": 11,
       "score_gain_24h_observed": null,
@@ -135,7 +157,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50823045",
       "category": "AI",
       "posted_at": "2026-12-09T14:32:36Z",
-      "fetched_at": "2026-12-10T03:13:24Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
       "score": 11,
       "comment_count": 14,
       "score_gain_24h_observed": null,
@@ -165,29 +187,6 @@
       "keywords": [
         "jensen huang",
         "open source"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50751347",
-      "hn_id": 50751347,
-      "title": "DeepSeek sets limits on open-source models as global AI safety fears mount",
-      "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
-      "hn_url": "https://news.ycombinator.com/item?id=50751347",
-      "category": "AI",
-      "posted_at": "2026-12-03T19:43:11Z",
-      "fetched_at": "2026-12-05T07:56:02Z",
-      "score": 8,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "ai safety"
       ],
       "selection_hints": [
         "AI",
@@ -334,9 +333,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50812260",
       "category": "Other",
       "posted_at": "2026-12-08T18:25:27Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 494,
-      "comment_count": 1263,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 518,
+      "comment_count": 1346,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -353,7 +352,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50762585",
       "category": "AI",
       "posted_at": "2026-12-04T16:00:11Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
       "score": 1007,
       "comment_count": 680,
       "score_gain_24h_observed": null,
@@ -365,25 +364,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50783703",
-      "hn_id": 50783703,
-      "title": "LLM UI smells and how to avoid them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "hn_url": "https://news.ycombinator.com/item?id=50783703",
-      "category": "AI",
-      "posted_at": "2026-12-06T13:36:11Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 1148,
-      "comment_count": 366,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50822944",
       "hn_id": 50822944,
       "title": "Why are we taking AI executives seriously?",
@@ -391,9 +371,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50822944",
       "category": "AI",
       "posted_at": "2026-12-09T14:23:33Z",
-      "fetched_at": "2026-12-10T03:13:24Z",
-      "score": 751,
-      "comment_count": 703,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 838,
+      "comment_count": 777,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -403,25 +383,23 @@
       "snippet": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually"
     },
     {
-      "id": "HN-50754860",
-      "hn_id": 50754860,
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "hn_url": "https://news.ycombinator.com/item?id=50754860",
+      "id": "HN-50783703",
+      "hn_id": 50783703,
+      "title": "LLM UI smells and how to avoid them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "hn_url": "https://news.ycombinator.com/item?id=50783703",
       "category": "AI",
-      "posted_at": "2026-12-04T00:55:48Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 890,
-      "comment_count": 501,
+      "posted_at": "2026-12-06T13:36:11Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 1154,
+      "comment_count": 367,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "big tech"
-      ],
+      "keywords": [],
       "selection_hints": [
-        "AI"
+        "LLM"
       ],
-      "snippet": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsolete"
+      "snippet": ""
     },
     {
       "id": "HN-50784883",
@@ -431,9 +409,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50784883",
       "category": "AI",
       "posted_at": "2026-12-06T16:04:41Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 979,
-      "comment_count": 349,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 980,
+      "comment_count": 348,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -452,9 +430,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50757517",
       "category": "AI",
       "posted_at": "2026-12-04T07:24:44Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 745,
-      "comment_count": 499,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 748,
+      "comment_count": 500,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -471,14 +449,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=50807594",
       "category": "Security",
       "posted_at": "2026-12-08T12:57:15Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 798,
-      "comment_count": 347,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 801,
+      "comment_count": 348,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50787397",
+      "hn_id": 50787397,
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "hn_url": "https://news.ycombinator.com/item?id=50787397",
+      "category": "Other",
+      "posted_at": "2026-12-06T20:29:13Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 480,
+      "comment_count": 505,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -502,25 +499,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50787397",
-      "hn_id": 50787397,
-      "title": "NSA weighing restrictions on AI-powered cryptography work",
-      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-      "hn_url": "https://news.ycombinator.com/item?id=50787397",
-      "category": "Other",
-      "posted_at": "2026-12-06T20:29:13Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 480,
-      "comment_count": 502,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50796504",
       "hn_id": 50796504,
       "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
@@ -528,18 +506,38 @@
       "hn_url": "https://news.ycombinator.com/item?id=50796504",
       "category": "AI",
       "posted_at": "2026-12-07T15:39:06Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 499,
-      "comment_count": 446,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 505,
+      "comment_count": 448,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ask hn"
+        "ask hn",
+        "hn ai"
       ],
       "selection_hints": [
         "AI"
       ],
       "snippet": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, s"
+    },
+    {
+      "id": "HN-50806994",
+      "hn_id": 50806994,
+      "title": "Local LLM development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "hn_url": "https://news.ycombinator.com/item?id=50806994",
+      "category": "AI",
+      "posted_at": "2026-12-08T11:43:29Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 509,
+      "comment_count": 425,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "LLM"
+      ],
+      "snippet": ""
     },
     {
       "id": "HN-50779419",
@@ -549,9 +547,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50779419",
       "category": "Other",
       "posted_at": "2026-12-06T00:06:28Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 711,
-      "comment_count": 209,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 716,
+      "comment_count": 211,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -563,25 +561,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50806994",
-      "hn_id": 50806994,
-      "title": "Local LLM development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "hn_url": "https://news.ycombinator.com/item?id=50806994",
-      "category": "AI",
-      "posted_at": "2026-12-08T11:43:29Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 497,
-      "comment_count": 420,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50810899",
       "hn_id": 50810899,
       "title": "State of AI, 2026",
@@ -589,12 +568,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=50810899",
       "category": "Other",
       "posted_at": "2026-12-08T17:00:16Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 612,
-      "comment_count": 196,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 627,
+      "comment_count": 199,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50833479",
+      "hn_id": 50833479,
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "hn_url": "https://news.ycombinator.com/item?id=50833479",
+      "category": "AI",
+      "posted_at": "2026-12-10T04:24:35Z",
+      "fetched_at": "2026-12-10T22:56:46Z",
+      "score": 420,
+      "comment_count": 327,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "frontier ai"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -608,9 +608,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50813672",
       "category": "AI",
       "posted_at": "2026-12-08T19:57:30Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 496,
-      "comment_count": 200,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 504,
+      "comment_count": 207,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -620,16 +620,16 @@
       "snippet": ""
     },
     {
-      "id": "HN-50752383",
-      "hn_id": 50752383,
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "hn_url": "https://news.ycombinator.com/item?id=50752383",
+      "id": "HN-50828791",
+      "hn_id": 50828791,
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "hn_url": "https://news.ycombinator.com/item?id=50828791",
       "category": "AI",
-      "posted_at": "2026-12-03T20:58:47Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 265,
-      "comment_count": 242,
+      "posted_at": "2026-12-09T21:02:22Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 259,
+      "comment_count": 277,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -646,7 +646,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50769052",
       "category": "Other",
       "posted_at": "2026-12-05T01:02:50Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
       "score": 289,
       "comment_count": 192,
       "score_gain_24h_observed": null,
@@ -660,21 +660,21 @@
       "snippet": ""
     },
     {
-      "id": "HN-50828791",
-      "hn_id": 50828791,
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "hn_url": "https://news.ycombinator.com/item?id=50828791",
+      "id": "HN-50825328",
+      "hn_id": 50825328,
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "hn_url": "https://news.ycombinator.com/item?id=50825328",
       "category": "AI",
-      "posted_at": "2026-12-09T21:02:22Z",
-      "fetched_at": "2026-12-10T03:13:24Z",
-      "score": 193,
-      "comment_count": 235,
+      "posted_at": "2026-12-09T17:06:21Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 235,
+      "comment_count": 204,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
-        "AI"
+        "security"
       ],
       "snippet": ""
     },
@@ -698,21 +698,23 @@
       "snippet": ""
     },
     {
-      "id": "HN-50825328",
-      "hn_id": 50825328,
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "hn_url": "https://news.ycombinator.com/item?id=50825328",
-      "category": "AI",
-      "posted_at": "2026-12-09T17:06:21Z",
-      "fetched_at": "2026-12-10T03:13:24Z",
-      "score": 213,
-      "comment_count": 197,
+      "id": "HN-50843712",
+      "hn_id": 50843712,
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "hn_url": "https://news.ycombinator.com/item?id=50843712",
+      "category": "Other",
+      "posted_at": "2026-12-10T20:13:06Z",
+      "fetched_at": "2026-12-10T22:56:46Z",
+      "score": 269,
+      "comment_count": 134,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "prompt injection"
+      ],
       "selection_hints": [
-        "security"
+        "prompt"
       ],
       "snippet": ""
     },
@@ -766,8 +768,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50792109",
       "category": "AI",
       "posted_at": "2026-12-07T07:08:03Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 264,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 266,
       "comment_count": 106,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -785,7 +787,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50788025",
       "category": "Security",
       "posted_at": "2026-12-06T21:33:36Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
+      "fetched_at": "2026-12-10T22:55:46Z",
       "score": 243,
       "comment_count": 84,
       "score_gain_24h_observed": null,
@@ -799,6 +801,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-50842509",
+      "hn_id": 50842509,
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "hn_url": "https://news.ycombinator.com/item?id=50842509",
+      "category": "AI",
+      "posted_at": "2026-12-10T18:59:11Z",
+      "fetched_at": "2026-12-10T22:56:46Z",
+      "score": 160,
+      "comment_count": 148,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open weight"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50796259",
       "hn_id": 50796259,
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
@@ -806,33 +829,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50796259",
       "category": "Security",
       "posted_at": "2026-12-07T15:19:41Z",
-      "fetched_at": "2026-12-10T03:12:25Z",
-      "score": 215,
+      "fetched_at": "2026-12-10T22:55:46Z",
+      "score": 217,
       "comment_count": 88,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "security"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50777949",
-      "hn_id": 50777949,
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-      "hn_url": "https://news.ycombinator.com/item?id=50777949",
-      "category": "AI",
-      "posted_at": "2026-12-05T21:20:56Z",
-      "fetched_at": "2026-12-09T11:33:47Z",
-      "score": 206,
-      "comment_count": 95,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     }
