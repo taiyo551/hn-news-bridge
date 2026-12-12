@@ -1,42 +1,18 @@
 {
-  "generated_at": "2026-12-11T21:17:49Z",
-  "source_data_as_of": "2026-12-11T15:16:28Z",
+  "generated_at": "2026-12-12T11:25:20Z",
+  "source_data_as_of": "2026-12-12T09:41:43Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-04T21:17:49Z",
-  "eligible_count_before_dedup": 446,
+  "window_start": "2026-12-05T11:25:20Z",
+  "eligible_count_before_dedup": 452,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "ec770f5d6b28260553c1459738426f0c523aed53"
+    "commit": "1cce5223e9538ad9d5d4baa175a94adf48788b26"
   },
   "articles": [
-    {
-      "id": "HN-50770664",
-      "hn_id": 50770664,
-      "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
-      "url": "https://uikits.tech",
-      "hn_url": "https://news.ycombinator.com/item?id=50770664",
-      "category": "AI",
-      "posted_at": "2026-12-05T05:39:49Z",
-      "fetched_at": "2026-12-06T20:37:30Z",
-      "score": 9,
-      "comment_count": 3,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "coding agents"
-      ],
-      "selection_hints": [
-        "AI",
-        "coding",
-        "open source"
-      ],
-      "snippet": ""
-    },
     {
       "id": "HN-50848787",
       "hn_id": 50848787,
@@ -45,9 +21,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50848787",
       "category": "AI",
       "posted_at": "2026-12-11T05:00:21Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 774,
-      "comment_count": 140,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 1118,
+      "comment_count": 196,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -61,6 +37,30 @@
       "snippet": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon..."
     },
     {
+      "id": "HN-50850418",
+      "hn_id": 50850418,
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "hn_url": "https://news.ycombinator.com/item?id=50850418",
+      "category": "AI",
+      "posted_at": "2026-12-11T08:57:01Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 956,
+      "comment_count": 183,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source",
+        "source ai",
+        "ai models"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50774578",
       "hn_id": 50774578,
       "title": "Mistral Vibe: The coding agent for chonky codebases",
@@ -68,7 +68,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50774578",
       "category": "Other",
       "posted_at": "2026-12-05T15:38:36Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
       "score": 489,
       "comment_count": 171,
       "score_gain_24h_observed": null,
@@ -84,30 +84,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50850418",
-      "hn_id": 50850418,
-      "title": "OpenFace – a permanent archive for open-source AI models",
-      "url": "https://openface.co/",
-      "hn_url": "https://news.ycombinator.com/item?id=50850418",
-      "category": "AI",
-      "posted_at": "2026-12-11T08:57:01Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 215,
-      "comment_count": 58,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "source ai",
-        "ai models"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50846892",
       "hn_id": 50846892,
       "title": "Artex: AI autonomous penetration testing system",
@@ -115,15 +91,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50846892",
       "category": "AI",
       "posted_at": "2026-12-11T00:31:36Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 181,
-      "comment_count": 67,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 206,
+      "comment_count": 77,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI",
         "testing"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50855968",
+      "hn_id": 50855968,
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "hn_url": "https://news.ycombinator.com/item?id=50855968",
+      "category": "AI",
+      "posted_at": "2026-12-11T17:12:56Z",
+      "fetched_at": "2026-12-12T09:41:43Z",
+      "score": 206,
+      "comment_count": 39,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "LLM",
+        "fine-tuning"
       ],
       "snippet": ""
     },
@@ -171,6 +167,48 @@
         "search"
       ],
       "snippet": ""
+    },
+    {
+      "id": "HN-50863065",
+      "hn_id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "hn_url": "https://news.ycombinator.com/item?id=50863065",
+      "category": "AI",
+      "posted_at": "2026-12-12T06:09:21Z",
+      "fetched_at": "2026-12-12T09:41:43Z",
+      "score": 78,
+      "comment_count": 24,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI",
+        "search"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50848919",
+      "hn_id": 50848919,
+      "title": "Ask HN: Should companies pay for their developers' AI token costs?",
+      "url": "https://news.ycombinator.com/item?id=50848919",
+      "hn_url": "https://news.ycombinator.com/item?id=50848919",
+      "category": "AI",
+      "posted_at": "2026-12-11T05:18:36Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 9,
+      "comment_count": 19,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ask hn"
+      ],
+      "selection_hints": [
+        "AI",
+        "token"
+      ],
+      "snippet": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it raises the company's value too?"
     },
     {
       "id": "HN-50834079",
@@ -230,36 +268,12 @@
       "comment_count": 14,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "say ai"
-      ],
+      "keywords": [],
       "selection_hints": [
         "AI",
         "search"
       ],
       "snippet": ""
-    },
-    {
-      "id": "HN-50848919",
-      "hn_id": 50848919,
-      "title": "Ask HN: Should companies pay for their developers' AI token costs?",
-      "url": "https://news.ycombinator.com/item?id=50848919",
-      "hn_url": "https://news.ycombinator.com/item?id=50848919",
-      "category": "AI",
-      "posted_at": "2026-12-11T05:18:36Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 5,
-      "comment_count": 16,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "AI",
-        "token"
-      ],
-      "snippet": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it raises the company's value too?"
     },
     {
       "id": "HN-50791415",
@@ -338,7 +352,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50847505",
       "category": "AI",
       "posted_at": "2026-12-11T01:50:53Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
       "score": 5,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -426,9 +440,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50812260",
       "category": "Other",
       "posted_at": "2026-12-08T18:25:27Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 523,
-      "comment_count": 1367,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 525,
+      "comment_count": 1377,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -464,36 +478,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50783703",
       "category": "AI",
       "posted_at": "2026-12-06T13:36:11Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 1158,
-      "comment_count": 367,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 1159,
+      "comment_count": 368,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50784883",
-      "hn_id": 50784883,
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "hn_url": "https://news.ycombinator.com/item?id=50784883",
-      "category": "AI",
-      "posted_at": "2026-12-06T16:04:41Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 980,
-      "comment_count": 348,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "source models"
-      ],
-      "selection_hints": [
-        "open source"
       ],
       "snippet": ""
     },
@@ -505,9 +497,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50847856",
       "category": "AI",
       "posted_at": "2026-12-11T02:39:54Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 813,
-      "comment_count": 418,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 949,
+      "comment_count": 484,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -522,21 +514,24 @@
       "snippet": ""
     },
     {
-      "id": "HN-50807594",
-      "hn_id": 50807594,
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "hn_url": "https://news.ycombinator.com/item?id=50807594",
-      "category": "Security",
-      "posted_at": "2026-12-08T12:57:15Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 801,
-      "comment_count": 349,
+      "id": "HN-50784883",
+      "hn_id": 50784883,
+      "title": "Making open-source models reliable research assistants for mathematicians",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "hn_url": "https://news.ycombinator.com/item?id=50784883",
+      "category": "AI",
+      "posted_at": "2026-12-06T16:04:41Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 980,
+      "comment_count": 348,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "open source",
+        "source models"
+      ],
       "selection_hints": [
-        "security"
+        "open source"
       ],
       "snippet": ""
     },
@@ -548,16 +543,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50843712",
       "category": "Other",
       "posted_at": "2026-12-10T20:13:06Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 713,
-      "comment_count": 385,
-      "score_gain_24h_observed": 444,
-      "comment_gain_24h_observed": 251,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 774,
+      "comment_count": 405,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "prompt injection"
       ],
       "selection_hints": [
         "prompt"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50807594",
+      "hn_id": 50807594,
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "hn_url": "https://news.ycombinator.com/item?id=50807594",
+      "category": "Security",
+      "posted_at": "2026-12-08T12:57:15Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 802,
+      "comment_count": 349,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
       ],
       "snippet": ""
     },
@@ -569,7 +583,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50787397",
       "category": "Other",
       "posted_at": "2026-12-06T20:29:13Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
       "score": 480,
       "comment_count": 506,
       "score_gain_24h_observed": null,
@@ -588,9 +602,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50796504",
       "category": "AI",
       "posted_at": "2026-12-07T15:39:06Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 505,
-      "comment_count": 449,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 507,
+      "comment_count": 451,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -610,9 +624,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50806994",
       "category": "AI",
       "posted_at": "2026-12-08T11:43:29Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 509,
-      "comment_count": 425,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 511,
+      "comment_count": 426,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -629,9 +643,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50779419",
       "category": "Other",
       "posted_at": "2026-12-06T00:06:28Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
       "score": 717,
-      "comment_count": 212,
+      "comment_count": 214,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -650,9 +664,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50810899",
       "category": "Other",
       "posted_at": "2026-12-08T17:00:16Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 630,
-      "comment_count": 201,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 633,
+      "comment_count": 202,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -669,9 +683,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50833479",
       "category": "AI",
       "posted_at": "2026-12-10T04:24:35Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 441,
-      "comment_count": 343,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 446,
+      "comment_count": 353,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -690,9 +704,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50813672",
       "category": "AI",
       "posted_at": "2026-12-08T19:57:30Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
       "score": 507,
-      "comment_count": 207,
+      "comment_count": 210,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -709,35 +723,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50828791",
       "category": "AI",
       "posted_at": "2026-12-09T21:02:22Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 260,
-      "comment_count": 279,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 264,
+      "comment_count": 283,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50769052",
-      "hn_id": 50769052,
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "url": "https://andonlabs.com/evals/mmm-bench",
-      "hn_url": "https://news.ycombinator.com/item?id=50769052",
-      "category": "Other",
-      "posted_at": "2026-12-05T01:02:50Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 289,
-      "comment_count": 192,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "real world"
-      ],
-      "selection_hints": [
-        "benchmark"
       ],
       "snippet": ""
     },
@@ -749,7 +742,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50825328",
       "category": "AI",
       "posted_at": "2026-12-09T17:06:21Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
       "score": 235,
       "comment_count": 204,
       "score_gain_24h_observed": null,
@@ -768,11 +761,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50842509",
       "category": "AI",
       "posted_at": "2026-12-10T18:59:11Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 209,
-      "comment_count": 191,
-      "score_gain_24h_observed": 49,
-      "comment_gain_24h_observed": 43,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 215,
+      "comment_count": 196,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open weight"
       ],
@@ -782,16 +775,16 @@
       "snippet": ""
     },
     {
-      "id": "HN-50792109",
-      "hn_id": 50792109,
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50792109",
+      "id": "HN-50849320",
+      "hn_id": 50849320,
+      "title": "How to make real pixel art games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "hn_url": "https://news.ycombinator.com/item?id=50849320",
       "category": "AI",
-      "posted_at": "2026-12-07T07:08:03Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 267,
-      "comment_count": 106,
+      "posted_at": "2026-12-11T06:19:26Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 242,
+      "comment_count": 165,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -808,11 +801,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50843120",
       "category": "AI",
       "posted_at": "2026-12-10T19:37:37Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 331,
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 350,
       "comment_count": 28,
-      "score_gain_24h_observed": 229,
-      "comment_gain_24h_observed": 21,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open weight",
         "weight models"
@@ -823,16 +816,16 @@
       "snippet": ""
     },
     {
-      "id": "HN-50849320",
-      "hn_id": 50849320,
-      "title": "How to Make Real Pixel Art Games with AI",
-      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "hn_url": "https://news.ycombinator.com/item?id=50849320",
+      "id": "HN-50792109",
+      "hn_id": 50792109,
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "hn_url": "https://news.ycombinator.com/item?id=50792109",
       "category": "AI",
-      "posted_at": "2026-12-11T06:19:26Z",
-      "fetched_at": "2026-12-11T15:16:28Z",
-      "score": 217,
-      "comment_count": 121,
+      "posted_at": "2026-12-07T07:08:03Z",
+      "fetched_at": "2026-12-12T09:40:48Z",
+      "score": 267,
+      "comment_count": 106,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
