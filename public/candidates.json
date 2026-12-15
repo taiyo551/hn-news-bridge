@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-14T08:11:08Z",
-  "source_data_as_of": "2026-12-13T21:48:52Z",
+  "generated_at": "2026-12-15T05:33:40Z",
+  "source_data_as_of": "2026-12-14T14:20:05Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-07T08:11:08Z",
-  "eligible_count_before_dedup": 403,
+  "window_start": "2026-12-08T05:33:40Z",
+  "eligible_count_before_dedup": 389,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "4af4f23bab1487db7e58347d950b38dc968eacfb"
+    "commit": "6ecbf5ade1533ed8412e0057e809d3d5f58e7c88"
   },
   "articles": [
     {
@@ -21,7 +21,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50871497",
       "category": "AI",
       "posted_at": "2026-12-13T00:33:44Z",
-      "fetched_at": "2026-12-13T21:48:52Z",
+      "fetched_at": "2026-12-14T14:18:54Z",
       "score": 9,
       "comment_count": 1,
       "score_gain_24h_observed": null,
@@ -44,9 +44,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50848787",
       "category": "AI",
       "posted_at": "2026-12-11T05:00:21Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 1158,
-      "comment_count": 201,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 1162,
+      "comment_count": 203,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -67,9 +67,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50850418",
       "category": "AI",
       "posted_at": "2026-12-11T08:57:01Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 998,
-      "comment_count": 183,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 1004,
+      "comment_count": 184,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -91,15 +91,37 @@
       "hn_url": "https://news.ycombinator.com/item?id=50863065",
       "category": "AI",
       "posted_at": "2026-12-12T06:09:21Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 758,
-      "comment_count": 212,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 777,
+      "comment_count": 217,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI",
         "search"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50869724",
+      "hn_id": 50869724,
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "hn_url": "https://news.ycombinator.com/item?id=50869724",
+      "category": "AI",
+      "posted_at": "2026-12-12T21:18:38Z",
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 667,
+      "comment_count": 218,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai agent"
+      ],
+      "selection_hints": [
+        "AI",
+        "agent"
       ],
       "snippet": ""
     },
@@ -111,9 +133,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50846892",
       "category": "AI",
       "posted_at": "2026-12-11T00:31:36Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 212,
-      "comment_count": 79,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 214,
+      "comment_count": 80,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -131,8 +153,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50855968",
       "category": "AI",
       "posted_at": "2026-12-11T17:12:56Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 224,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 229,
       "comment_count": 43,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -140,28 +162,6 @@
       "selection_hints": [
         "LLM",
         "fine-tuning"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50869724",
-      "hn_id": 50869724,
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "hn_url": "https://news.ycombinator.com/item?id=50869724",
-      "category": "AI",
-      "posted_at": "2026-12-12T21:18:38Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 191,
-      "comment_count": 43,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai agent"
-      ],
-      "selection_hints": [
-        "AI",
-        "agent"
       ],
       "snippet": ""
     },
@@ -185,28 +185,6 @@
       "selection_hints": [
         "AI",
         "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50798847",
-      "hn_id": 50798847,
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-      "hn_url": "https://news.ycombinator.com/item?id=50798847",
-      "category": "AI",
-      "posted_at": "2026-12-07T18:47:02Z",
-      "fetched_at": "2026-12-09T11:33:47Z",
-      "score": 118,
-      "comment_count": 80,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "google search"
-      ],
-      "selection_hints": [
-        "AI",
-        "search"
       ],
       "snippet": ""
     },
@@ -325,7 +303,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50873599",
       "category": "AI",
       "posted_at": "2026-12-13T07:24:56Z",
-      "fetched_at": "2026-12-13T21:48:52Z",
+      "fetched_at": "2026-12-14T14:18:54Z",
       "score": 11,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -347,7 +325,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50872368",
       "category": "AI",
       "posted_at": "2026-12-13T02:51:49Z",
-      "fetched_at": "2026-12-13T21:48:52Z",
+      "fetched_at": "2026-12-14T14:18:54Z",
       "score": 10,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -429,46 +407,24 @@
       "snippet": ""
     },
     {
-      "id": "HN-50797795",
-      "hn_id": 50797795,
-      "title": "Nvidia, OpenAI, Microsoft Form Consortium to Boost AI Agent Interoperability",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
-      "hn_url": "https://news.ycombinator.com/item?id=50797795",
+      "id": "HN-50879591",
+      "hn_id": 50879591,
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Agent Systems",
+      "url": "https://arxiv.org/abs/2612.06455",
+      "hn_url": "https://news.ycombinator.com/item?id=50879591",
       "category": "AI",
-      "posted_at": "2026-12-07T17:21:52Z",
-      "fetched_at": "2026-12-09T11:33:47Z",
-      "score": 6,
-      "comment_count": 1,
+      "posted_at": "2026-12-13T18:39:10Z",
+      "fetched_at": "2026-12-14T14:20:05Z",
+      "score": 4,
+      "comment_count": 0,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai agent"
+        "large scale"
       ],
       "selection_hints": [
-        "AI",
+        "LLM",
         "agent"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50803572",
-      "hn_id": 50803572,
-      "title": "Why Google's search chief insists AI is 'best thing that's ever happened'",
-      "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=50803572",
-      "category": "AI",
-      "posted_at": "2026-12-08T02:32:51Z",
-      "fetched_at": "2026-12-09T11:33:47Z",
-      "score": 5,
-      "comment_count": 1,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "google search"
-      ],
-      "selection_hints": [
-        "AI",
-        "search"
       ],
       "snippet": ""
     },
@@ -480,9 +436,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50812260",
       "category": "Other",
       "posted_at": "2026-12-08T18:25:27Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 527,
-      "comment_count": 1387,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 528,
+      "comment_count": 1389,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -518,9 +474,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50847856",
       "category": "AI",
       "posted_at": "2026-12-11T02:39:54Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 979,
-      "comment_count": 506,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 982,
+      "comment_count": 507,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -535,6 +491,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-50883914",
+      "hn_id": 50883914,
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "hn_url": "https://news.ycombinator.com/item?id=50883914",
+      "category": "Other",
+      "posted_at": "2026-12-14T01:37:28Z",
+      "fetched_at": "2026-12-14T14:20:05Z",
+      "score": 538,
+      "comment_count": 682,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50843712",
       "hn_id": 50843712,
       "title": "GitLab pushes a prompt injection to every instance",
@@ -542,9 +517,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50843712",
       "category": "Other",
       "posted_at": "2026-12-10T20:13:06Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 779,
-      "comment_count": 416,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 780,
+      "comment_count": 417,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -575,28 +550,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50796504",
-      "hn_id": 50796504,
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "hn_url": "https://news.ycombinator.com/item?id=50796504",
-      "category": "AI",
-      "posted_at": "2026-12-07T15:39:06Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 511,
-      "comment_count": 451,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn",
-        "hn ai"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I think the user's domain knowledge and the model's ability almost fully determine the quality of the work. With the caveat of it being possible to be totally incompetent with AI tools (failing to provide basic context for example). But wikis, graph dbs, project management frameworks, s"
-    },
-    {
       "id": "HN-50806994",
       "hn_id": 50806994,
       "title": "Local LLM development is here?",
@@ -604,7 +557,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50806994",
       "category": "AI",
       "posted_at": "2026-12-08T11:43:29Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
+      "fetched_at": "2026-12-14T14:18:54Z",
       "score": 512,
       "comment_count": 430,
       "score_gain_24h_observed": null,
@@ -623,8 +576,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50810899",
       "category": "Other",
       "posted_at": "2026-12-08T17:00:16Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 637,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 639,
       "comment_count": 202,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -656,6 +609,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-50888574",
+      "hn_id": 50888574,
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "hn_url": "https://news.ycombinator.com/item?id=50888574",
+      "category": "Security",
+      "posted_at": "2026-12-14T11:52:31Z",
+      "fetched_at": "2026-12-14T14:20:05Z",
+      "score": 660,
+      "comment_count": 97,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50813672",
       "hn_id": 50813672,
       "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
@@ -663,7 +637,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50813672",
       "category": "AI",
       "posted_at": "2026-12-08T19:57:30Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
+      "fetched_at": "2026-12-14T14:18:54Z",
       "score": 507,
       "comment_count": 212,
       "score_gain_24h_observed": null,
@@ -671,6 +645,47 @@
       "keywords": [],
       "selection_hints": [
         "LLM"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50879862",
+      "hn_id": 50879862,
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "hn_url": "https://news.ycombinator.com/item?id=50879862",
+      "category": "AI",
+      "posted_at": "2026-12-13T19:06:06Z",
+      "fetched_at": "2026-12-14T14:20:05Z",
+      "score": 423,
+      "comment_count": 277,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50882876",
+      "hn_id": 50882876,
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "hn_url": "https://news.ycombinator.com/item?id=50882876",
+      "category": "Security",
+      "posted_at": "2026-12-13T23:31:19Z",
+      "fetched_at": "2026-12-14T14:20:05Z",
+      "score": 544,
+      "comment_count": 143,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source",
+        "source software"
+      ],
+      "selection_hints": [
+        "open source"
       ],
       "snippet": ""
     },
@@ -687,7 +702,9 @@
       "comment_count": 283,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "ai use"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -701,9 +718,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50854831",
       "category": "Other",
       "posted_at": "2026-12-11T15:57:15Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 364,
-      "comment_count": 154,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 369,
+      "comment_count": 156,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -722,9 +739,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50867211",
       "category": "Security",
       "posted_at": "2026-12-12T17:04:55Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 272,
-      "comment_count": 178,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 284,
+      "comment_count": 182,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -795,25 +812,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50879862",
-      "hn_id": 50879862,
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "hn_url": "https://news.ycombinator.com/item?id=50879862",
-      "category": "AI",
-      "posted_at": "2026-12-13T19:06:06Z",
-      "fetched_at": "2026-12-13T21:48:52Z",
-      "score": 214,
-      "comment_count": 172,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50843120",
       "hn_id": 50843120,
       "title": "Grafana introduces open-weight models for Observability",
@@ -821,8 +819,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50843120",
       "category": "AI",
       "posted_at": "2026-12-10T19:37:37Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 353,
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 354,
       "comment_count": 28,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -836,23 +834,23 @@
       "snippet": ""
     },
     {
-      "id": "HN-50796259",
-      "hn_id": 50796259,
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "hn_url": "https://news.ycombinator.com/item?id=50796259",
-      "category": "Security",
-      "posted_at": "2026-12-07T15:19:41Z",
-      "fetched_at": "2026-12-13T21:47:49Z",
-      "score": 218,
-      "comment_count": 89,
+      "id": "HN-50840177",
+      "hn_id": 50840177,
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "hn_url": "https://news.ycombinator.com/item?id=50840177",
+      "category": "Startup",
+      "posted_at": "2026-12-10T16:14:23Z",
+      "fetched_at": "2026-12-14T14:18:54Z",
+      "score": 156,
+      "comment_count": 149,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
-        "security"
+        "AI"
       ],
-      "snippet": ""
+      "snippet": "I wanted to apply again for YC as my startup is not an AI-based project but a pure physical-world problem of workplace hospitality. When I follow YC news or the X handle, everything I hear about AI and even the RFS lists, is mostly AI and even more complex ideas."
     }
   ],
   "candidate_count": 40
