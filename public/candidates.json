@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17T02:43:59Z",
-  "source_data_as_of": "2026-12-16T21:10:19Z",
+  "generated_at": "2026-12-17T10:24:41Z",
+  "source_data_as_of": "2026-12-17T06:00:17Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-10T02:43:59Z",
-  "eligible_count_before_dedup": 440,
+  "window_start": "2026-12-10T10:24:41Z",
+  "eligible_count_before_dedup": 446,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "c4289ae54e7066b7df1b54675ea17d07238e5974"
+    "commit": "9fd70d861db47f0b9ea081ca87159a5e74e14cab"
   },
   "articles": [
     {
@@ -69,8 +69,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50848787",
       "category": "AI",
       "posted_at": "2026-12-11T05:00:21Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 1166,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 1168,
       "comment_count": 203,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -92,7 +92,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50850418",
       "category": "AI",
       "posted_at": "2026-12-11T08:57:01Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 1011,
       "comment_count": 185,
       "score_gain_24h_observed": null,
@@ -116,8 +116,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50863065",
       "category": "AI",
       "posted_at": "2026-12-12T06:09:21Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 789,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 790,
       "comment_count": 220,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -136,7 +136,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50869724",
       "category": "AI",
       "posted_at": "2026-12-12T21:18:38Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 704,
       "comment_count": 269,
       "score_gain_24h_observed": null,
@@ -151,6 +151,29 @@
       "snippet": ""
     },
     {
+      "id": "HN-50922254",
+      "hn_id": 50922254,
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "hn_url": "https://news.ycombinator.com/item?id=50922254",
+      "category": "AI",
+      "posted_at": "2026-12-16T16:53:55Z",
+      "fetched_at": "2026-12-17T06:00:17Z",
+      "score": 217,
+      "comment_count": 88,
+      "score_gain_24h_observed": 36,
+      "comment_gain_24h_observed": 28,
+      "keywords": [
+        "gpt astra",
+        "deepseek flash"
+      ],
+      "selection_hints": [
+        "benchmark",
+        "coding"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50846892",
       "hn_id": 50846892,
       "title": "Artex: AI autonomous penetration testing system",
@@ -158,7 +181,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50846892",
       "category": "AI",
       "posted_at": "2026-12-11T00:31:36Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 217,
       "comment_count": 80,
       "score_gain_24h_observed": null,
@@ -178,8 +201,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50855968",
       "category": "AI",
       "posted_at": "2026-12-11T17:12:56Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 231,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 232,
       "comment_count": 43,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -191,29 +214,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50922254",
-      "hn_id": 50922254,
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "hn_url": "https://news.ycombinator.com/item?id=50922254",
-      "category": "AI",
-      "posted_at": "2026-12-16T16:53:55Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 181,
-      "comment_count": 60,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "gpt astra",
-        "deepseek flash"
-      ],
-      "selection_hints": [
-        "benchmark",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50899739",
       "hn_id": 50899739,
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
@@ -221,8 +221,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50899739",
       "category": "AI",
       "posted_at": "2026-12-15T01:24:02Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 131,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 132,
       "comment_count": 64,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -244,11 +244,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50916885",
       "category": "AI",
       "posted_at": "2026-12-16T09:15:56Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 113,
-      "comment_count": 60,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-17T06:00:17Z",
+      "score": 115,
+      "comment_count": 63,
+      "score_gain_24h_observed": 2,
+      "comment_gain_24h_observed": 3,
       "keywords": [
         "coding agent",
         "deepseek flash"
@@ -267,7 +267,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50865383",
       "category": "AI",
       "posted_at": "2026-12-12T13:23:07Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 75,
       "comment_count": 58,
       "score_gain_24h_observed": null,
@@ -311,7 +311,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50890109",
       "category": "AI",
       "posted_at": "2026-12-14T14:02:47Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 36,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -346,29 +346,6 @@
       "snippet": "Do you think individuals should pay, since using AI as a tool to boost productivity raises their own value? Or should the company cover at least part of it, since it raises the company's value too?"
     },
     {
-      "id": "HN-50834079",
-      "hn_id": 50834079,
-      "title": "Why Nvidia's Business Interests Align with Open-Source AI (Eric S. Raymond)",
-      "url": "https://twitter.com/esrtweet/status/2130063069682290955",
-      "hn_url": "https://news.ycombinator.com/item?id=50834079",
-      "category": "AI",
-      "posted_at": "2026-12-10T05:53:06Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 20,
-      "comment_count": 8,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "source ai"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50873599",
       "hn_id": 50873599,
       "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
@@ -389,6 +366,28 @@
         "agent"
       ],
       "snippet": ""
+    },
+    {
+      "id": "HN-50927116",
+      "hn_id": 50927116,
+      "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+      "url": "https://github.com/arden-hq/arden",
+      "hn_url": "https://news.ycombinator.com/item?id=50927116",
+      "category": "Security",
+      "posted_at": "2026-12-16T22:18:39Z",
+      "fetched_at": "2026-12-17T06:00:17Z",
+      "score": 11,
+      "comment_count": 1,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "agent",
+        "open source"
+      ],
+      "snippet": "hey hn, i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for. so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc you can think of it as free (no subscription for the app itself), opensource alternative to grok bot / dots / claude duet / muse apple silicon only for now, unfortunately architecture "
     },
     {
       "id": "HN-50872368",
@@ -418,11 +417,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50911093",
       "category": "AI",
       "posted_at": "2026-12-15T21:34:41Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 6,
       "comment_count": 1,
-      "score_gain_24h_observed": 1,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open source"
       ],
@@ -506,9 +505,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50888574",
       "category": "Security",
       "posted_at": "2026-12-14T11:52:31Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 1775,
-      "comment_count": 280,
+      "comment_count": 281,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -527,11 +526,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50913048",
       "category": "Security",
       "posted_at": "2026-12-16T00:36:57Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 1140,
-      "comment_count": 388,
-      "score_gain_24h_observed": 397,
-      "comment_gain_24h_observed": 131,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 1180,
+      "comment_count": 398,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open source",
         "open weight"
@@ -549,7 +548,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50847856",
       "category": "AI",
       "posted_at": "2026-12-11T02:39:54Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 987,
       "comment_count": 510,
       "score_gain_24h_observed": null,
@@ -573,9 +572,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50890747",
       "category": "AI",
       "posted_at": "2026-12-14T14:50:12Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 676,
-      "comment_count": 764,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 679,
+      "comment_count": 767,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -594,8 +593,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50883914",
       "category": "Other",
       "posted_at": "2026-12-14T01:37:28Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 585,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 587,
       "comment_count": 814,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -613,11 +612,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50912948",
       "category": "Other",
       "posted_at": "2026-12-16T00:26:59Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 981,
-      "comment_count": 311,
-      "score_gain_24h_observed": 391,
-      "comment_gain_24h_observed": 183,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 1005,
+      "comment_count": 321,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "testing"
@@ -632,14 +631,12 @@
       "hn_url": "https://news.ycombinator.com/item?id=50843712",
       "category": "Other",
       "posted_at": "2026-12-10T20:13:06Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 784,
       "comment_count": 418,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "prompt injection"
-      ],
+      "keywords": [],
       "selection_hints": [
         "prompt"
       ],
@@ -653,8 +650,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50893169",
       "category": "Other",
       "posted_at": "2026-12-14T17:12:31Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 632,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 634,
       "comment_count": 324,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -672,33 +669,12 @@
       "hn_url": "https://news.ycombinator.com/item?id=50894420",
       "category": "AI",
       "posted_at": "2026-12-14T18:25:33Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 334,
-      "comment_count": 575,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 337,
+      "comment_count": 588,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50833479",
-      "hn_id": 50833479,
-      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "hn_url": "https://news.ycombinator.com/item?id=50833479",
-      "category": "AI",
-      "posted_at": "2026-12-10T04:24:35Z",
-      "fetched_at": "2026-12-13T04:33:51Z",
-      "score": 448,
-      "comment_count": 354,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "frontier ai"
-      ],
       "selection_hints": [
         "AI"
       ],
@@ -712,11 +688,70 @@
       "hn_url": "https://news.ycombinator.com/item?id=50911359",
       "category": "AI",
       "posted_at": "2026-12-15T21:57:34Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 372,
-      "comment_count": 425,
-      "score_gain_24h_observed": 157,
-      "comment_gain_24h_observed": 164,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 392,
+      "comment_count": 441,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50921788",
+      "hn_id": 50921788,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "hn_url": "https://news.ycombinator.com/item?id=50921788",
+      "category": "AI",
+      "posted_at": "2026-12-16T16:22:03Z",
+      "fetched_at": "2026-12-17T06:00:17Z",
+      "score": 471,
+      "comment_count": 351,
+      "score_gain_24h_observed": 144,
+      "comment_gain_24h_observed": 98,
+      "keywords": [
+        "ai tools"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50921426",
+      "hn_id": 50921426,
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921426",
+      "category": "AI",
+      "posted_at": "2026-12-16T15:54:59Z",
+      "fetched_at": "2026-12-17T06:00:17Z",
+      "score": 583,
+      "comment_count": 227,
+      "score_gain_24h_observed": 118,
+      "comment_gain_24h_observed": 37,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50914441",
+      "hn_id": 50914441,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn_url": "https://news.ycombinator.com/item?id=50914441",
+      "category": "AI",
+      "posted_at": "2026-12-16T03:26:39Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 504,
+      "comment_count": 289,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -731,35 +766,17 @@
       "hn_url": "https://news.ycombinator.com/item?id=50882876",
       "category": "Security",
       "posted_at": "2026-12-13T23:31:19Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 622,
       "comment_count": 170,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "open source"
+        "open source",
+        "source software"
       ],
       "selection_hints": [
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50914441",
-      "hn_id": 50914441,
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "hn_url": "https://news.ycombinator.com/item?id=50914441",
-      "category": "AI",
-      "posted_at": "2026-12-16T03:26:39Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 488,
-      "comment_count": 277,
-      "score_gain_24h_observed": 305,
-      "comment_gain_24h_observed": 166,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     },
@@ -771,13 +788,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50879862",
       "category": "AI",
       "posted_at": "2026-12-13T19:06:06Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
+      "fetched_at": "2026-12-17T05:59:31Z",
       "score": 452,
-      "comment_count": 296,
+      "comment_count": 297,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai writing"
+        "ai writing",
+        "public internet"
       ],
       "selection_hints": [
         "AI"
@@ -792,33 +810,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50905666",
       "category": "AI",
       "posted_at": "2026-12-15T14:53:47Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 507,
-      "comment_count": 193,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 521,
+      "comment_count": 198,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50921426",
-      "hn_id": 50921426,
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "hn_url": "https://news.ycombinator.com/item?id=50921426",
-      "category": "AI",
-      "posted_at": "2026-12-16T15:54:59Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 465,
-      "comment_count": 190,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     },
@@ -830,9 +829,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50895210",
       "category": "Security",
       "posted_at": "2026-12-14T19:14:50Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 430,
-      "comment_count": 221,
+      "fetched_at": "2026-12-17T05:59:31Z",
+      "score": 432,
+      "comment_count": 222,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -842,21 +841,19 @@
       "snippet": ""
     },
     {
-      "id": "HN-50921788",
-      "hn_id": 50921788,
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "hn_url": "https://news.ycombinator.com/item?id=50921788",
+      "id": "HN-50921804",
+      "hn_id": 50921804,
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921804",
       "category": "AI",
-      "posted_at": "2026-12-16T16:22:03Z",
-      "fetched_at": "2026-12-16T21:10:19Z",
-      "score": 327,
-      "comment_count": 253,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai tools"
-      ],
+      "posted_at": "2026-12-16T16:23:17Z",
+      "fetched_at": "2026-12-17T06:00:17Z",
+      "score": 436,
+      "comment_count": 193,
+      "score_gain_24h_observed": 211,
+      "comment_gain_24h_observed": 96,
+      "keywords": [],
       "selection_hints": [
         "AI"
       ],
