@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-16T12:50:25Z",
-  "source_data_as_of": "2026-12-16T08:39:42Z",
+  "generated_at": "2026-12-17T02:43:59Z",
+  "source_data_as_of": "2026-12-16T21:10:19Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-09T12:50:25Z",
-  "eligible_count_before_dedup": 446,
+  "window_start": "2026-12-10T02:43:59Z",
+  "eligible_count_before_dedup": 440,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "a4b136fc2260729ae0af960a61adc56e37d3cc56"
+    "commit": "c4289ae54e7066b7df1b54675ea17d07238e5974"
   },
   "articles": [
     {
@@ -45,7 +45,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50899547",
       "category": "Security",
       "posted_at": "2026-12-15T00:58:23Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
       "score": 7,
       "comment_count": 0,
       "score_gain_24h_observed": null,
@@ -69,8 +69,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50848787",
       "category": "AI",
       "posted_at": "2026-12-11T05:00:21Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 1165,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 1166,
       "comment_count": 203,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -92,8 +92,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50850418",
       "category": "AI",
       "posted_at": "2026-12-11T08:57:01Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 1010,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 1011,
       "comment_count": 185,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -116,7 +116,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50863065",
       "category": "AI",
       "posted_at": "2026-12-12T06:09:21Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
       "score": 789,
       "comment_count": 220,
       "score_gain_24h_observed": null,
@@ -136,9 +136,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50869724",
       "category": "AI",
       "posted_at": "2026-12-12T21:18:38Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 703,
-      "comment_count": 268,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 704,
+      "comment_count": 269,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -158,7 +158,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50846892",
       "category": "AI",
       "posted_at": "2026-12-11T00:31:36Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
       "score": 217,
       "comment_count": 80,
       "score_gain_24h_observed": null,
@@ -178,8 +178,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50855968",
       "category": "AI",
       "posted_at": "2026-12-11T17:12:56Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 230,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 231,
       "comment_count": 43,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -191,23 +191,24 @@
       "snippet": ""
     },
     {
-      "id": "HN-50830140",
-      "hn_id": 50830140,
-      "title": "Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "hn_url": "https://news.ycombinator.com/item?id=50830140",
+      "id": "HN-50922254",
+      "hn_id": 50922254,
+      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "hn_url": "https://news.ycombinator.com/item?id=50922254",
       "category": "AI",
-      "posted_at": "2026-12-09T22:38:06Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 94,
-      "comment_count": 104,
+      "posted_at": "2026-12-16T16:53:55Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 181,
+      "comment_count": 60,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "coding agents"
+        "gpt astra",
+        "deepseek flash"
       ],
       "selection_hints": [
-        "AI",
+        "benchmark",
         "coding"
       ],
       "snippet": ""
@@ -220,17 +221,41 @@
       "hn_url": "https://news.ycombinator.com/item?id=50899739",
       "category": "AI",
       "posted_at": "2026-12-15T01:24:02Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 128,
-      "comment_count": 63,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 131,
+      "comment_count": 64,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai agents"
+        "ai agents",
+        "mcp server"
       ],
       "selection_hints": [
         "AI",
         "MCP"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50916885",
+      "hn_id": 50916885,
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "hn_url": "https://news.ycombinator.com/item?id=50916885",
+      "category": "AI",
+      "posted_at": "2026-12-16T09:15:56Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 113,
+      "comment_count": 60,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "coding agent",
+        "deepseek flash"
+      ],
+      "selection_hints": [
+        "agent",
+        "coding"
       ],
       "snippet": ""
     },
@@ -242,9 +267,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50865383",
       "category": "AI",
       "posted_at": "2026-12-12T13:23:07Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 70,
-      "comment_count": 51,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 75,
+      "comment_count": 58,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -286,8 +311,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50890109",
       "category": "AI",
       "posted_at": "2026-12-14T14:02:47Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 34,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 36,
       "comment_count": 2,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -344,26 +369,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50823045",
-      "hn_id": 50823045,
-      "title": "Americans Increasingly Say They See AI Summaries in Search Results",
-      "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
-      "hn_url": "https://news.ycombinator.com/item?id=50823045",
-      "category": "AI",
-      "posted_at": "2026-12-09T14:32:36Z",
-      "fetched_at": "2026-12-10T22:55:46Z",
-      "score": 11,
-      "comment_count": 14,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "search"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50873599",
       "hn_id": 50873599,
       "title": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
@@ -406,6 +411,28 @@
       "snippet": ""
     },
     {
+      "id": "HN-50911093",
+      "hn_id": 50911093,
+      "title": "Tell Congress: Don't Help Big AI Kill Open Source, Stop the Trace Act",
+      "url": "https://www.fightforthefuture.org/actions/trace-act",
+      "hn_url": "https://news.ycombinator.com/item?id=50911093",
+      "category": "AI",
+      "posted_at": "2026-12-15T21:34:41Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 6,
+      "comment_count": 1,
+      "score_gain_24h_observed": 1,
+      "comment_gain_24h_observed": 0,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50847505",
       "hn_id": 50847505,
       "title": "KYC for Open-Source AI Models: Trace Act in US Congress",
@@ -422,28 +449,6 @@
         "open source",
         "source ai",
         "ai models"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50911093",
-      "hn_id": 50911093,
-      "title": "Tell Congress: Don't Help Big AI Kill Open Source, Stop the Trace Act",
-      "url": "https://www.fightforthefuture.org/actions/trace-act",
-      "hn_url": "https://news.ycombinator.com/item?id=50911093",
-      "category": "AI",
-      "posted_at": "2026-12-15T21:34:41Z",
-      "fetched_at": "2026-12-16T08:39:42Z",
-      "score": 5,
-      "comment_count": 1,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
       ],
       "selection_hints": [
         "AI",
@@ -501,9 +506,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50888574",
       "category": "Security",
       "posted_at": "2026-12-14T11:52:31Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 1765,
-      "comment_count": 279,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 1775,
+      "comment_count": 280,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -515,23 +520,26 @@
       "snippet": ""
     },
     {
-      "id": "HN-50822944",
-      "hn_id": 50822944,
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "hn_url": "https://news.ycombinator.com/item?id=50822944",
-      "category": "AI",
-      "posted_at": "2026-12-09T14:23:33Z",
-      "fetched_at": "2026-12-11T15:15:37Z",
-      "score": 846,
-      "comment_count": 785,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
+      "id": "HN-50913048",
+      "hn_id": 50913048,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "hn_url": "https://news.ycombinator.com/item?id=50913048",
+      "category": "Security",
+      "posted_at": "2026-12-16T00:36:57Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 1140,
+      "comment_count": 388,
+      "score_gain_24h_observed": 397,
+      "comment_gain_24h_observed": 131,
+      "keywords": [
+        "open source",
+        "open weight"
       ],
-      "snippet": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually"
+      "selection_hints": [
+        "open source"
+      ],
+      "snippet": "https://web.archive.org/web/20261216004833/https://openintel..."
     },
     {
       "id": "HN-50847856",
@@ -541,7 +549,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50847856",
       "category": "AI",
       "posted_at": "2026-12-11T02:39:54Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
       "score": 987,
       "comment_count": 510,
       "score_gain_24h_observed": null,
@@ -565,9 +573,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50890747",
       "category": "AI",
       "posted_at": "2026-12-14T14:50:12Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 670,
-      "comment_count": 752,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 676,
+      "comment_count": 764,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -586,7 +594,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50883914",
       "category": "Other",
       "posted_at": "2026-12-14T01:37:28Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
       "score": 585,
       "comment_count": 814,
       "score_gain_24h_observed": null,
@@ -598,6 +606,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-50912948",
+      "hn_id": 50912948,
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "hn_url": "https://news.ycombinator.com/item?id=50912948",
+      "category": "Other",
+      "posted_at": "2026-12-16T00:26:59Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 981,
+      "comment_count": 311,
+      "score_gain_24h_observed": 391,
+      "comment_gain_24h_observed": 183,
+      "keywords": [],
+      "selection_hints": [
+        "testing"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50843712",
       "hn_id": 50843712,
       "title": "GitLab pushes a prompt injection to every instance",
@@ -605,7 +632,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50843712",
       "category": "Other",
       "posted_at": "2026-12-10T20:13:06Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
       "score": 784,
       "comment_count": 418,
       "score_gain_24h_observed": null,
@@ -619,28 +646,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50913048",
-      "hn_id": 50913048,
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "hn_url": "https://news.ycombinator.com/item?id=50913048",
-      "category": "Security",
-      "posted_at": "2026-12-16T00:36:57Z",
-      "fetched_at": "2026-12-16T08:39:42Z",
-      "score": 743,
-      "comment_count": 257,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "open weight"
-      ],
-      "selection_hints": [
-        "open source"
-      ],
-      "snippet": "https://web.archive.org/web/20261216004833/https://openintel..."
-    },
-    {
       "id": "HN-50893169",
       "hn_id": 50893169,
       "title": "Gemini Agent",
@@ -648,9 +653,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50893169",
       "category": "Other",
       "posted_at": "2026-12-14T17:12:31Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 625,
-      "comment_count": 320,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 632,
+      "comment_count": 324,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -667,9 +672,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50894420",
       "category": "AI",
       "posted_at": "2026-12-14T18:25:33Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 328,
-      "comment_count": 555,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 334,
+      "comment_count": 575,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -700,6 +705,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-50911359",
+      "hn_id": 50911359,
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "hn_url": "https://news.ycombinator.com/item?id=50911359",
+      "category": "AI",
+      "posted_at": "2026-12-15T21:57:34Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 372,
+      "comment_count": 425,
+      "score_gain_24h_observed": 157,
+      "comment_gain_24h_observed": 164,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50882876",
       "hn_id": 50882876,
       "title": "I’m leaving Canonical and planning to support open source software in Namibia",
@@ -707,17 +731,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50882876",
       "category": "Security",
       "posted_at": "2026-12-13T23:31:19Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 620,
-      "comment_count": 167,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 622,
+      "comment_count": 170,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "open source",
-        "source software"
+        "open source"
       ],
       "selection_hints": [
         "open source"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50914441",
+      "hn_id": 50914441,
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "hn_url": "https://news.ycombinator.com/item?id=50914441",
+      "category": "AI",
+      "posted_at": "2026-12-16T03:26:39Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 488,
+      "comment_count": 277,
+      "score_gain_24h_observed": 305,
+      "comment_gain_24h_observed": 166,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -729,7 +771,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50879862",
       "category": "AI",
       "posted_at": "2026-12-13T19:06:06Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
       "score": 452,
       "comment_count": 296,
       "score_gain_24h_observed": null,
@@ -743,21 +785,40 @@
       "snippet": ""
     },
     {
-      "id": "HN-50912948",
-      "hn_id": 50912948,
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "hn_url": "https://news.ycombinator.com/item?id=50912948",
-      "category": "Other",
-      "posted_at": "2026-12-16T00:26:59Z",
-      "fetched_at": "2026-12-16T08:39:42Z",
-      "score": 590,
-      "comment_count": 128,
+      "id": "HN-50905666",
+      "hn_id": 50905666,
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "hn_url": "https://news.ycombinator.com/item?id=50905666",
+      "category": "AI",
+      "posted_at": "2026-12-15T14:53:47Z",
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 507,
+      "comment_count": 193,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
-        "testing"
+        "LLM"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50921426",
+      "hn_id": 50921426,
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "hn_url": "https://news.ycombinator.com/item?id=50921426",
+      "category": "AI",
+      "posted_at": "2026-12-16T15:54:59Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 465,
+      "comment_count": 190,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -769,9 +830,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50895210",
       "category": "Security",
       "posted_at": "2026-12-14T19:14:50Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 423,
-      "comment_count": 214,
+      "fetched_at": "2026-12-16T21:09:07Z",
+      "score": 430,
+      "comment_count": 221,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -781,80 +842,21 @@
       "snippet": ""
     },
     {
-      "id": "HN-50905666",
-      "hn_id": 50905666,
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "hn_url": "https://news.ycombinator.com/item?id=50905666",
+      "id": "HN-50921788",
+      "hn_id": 50921788,
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "hn_url": "https://news.ycombinator.com/item?id=50921788",
       "category": "AI",
-      "posted_at": "2026-12-15T14:53:47Z",
-      "fetched_at": "2026-12-16T08:39:42Z",
-      "score": 417,
-      "comment_count": 147,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50828791",
-      "hn_id": 50828791,
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-      "hn_url": "https://news.ycombinator.com/item?id=50828791",
-      "category": "AI",
-      "posted_at": "2026-12-09T21:02:22Z",
-      "fetched_at": "2026-12-13T04:33:51Z",
-      "score": 265,
-      "comment_count": 283,
+      "posted_at": "2026-12-16T16:22:03Z",
+      "fetched_at": "2026-12-16T21:10:19Z",
+      "score": 327,
+      "comment_count": 253,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai use"
+        "ai tools"
       ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50854831",
-      "hn_id": 50854831,
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "hn_url": "https://news.ycombinator.com/item?id=50854831",
-      "category": "Other",
-      "posted_at": "2026-12-11T15:57:15Z",
-      "fetched_at": "2026-12-16T08:38:57Z",
-      "score": 373,
-      "comment_count": 160,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!"
-    },
-    {
-      "id": "HN-50911359",
-      "hn_id": 50911359,
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "hn_url": "https://news.ycombinator.com/item?id=50911359",
-      "category": "AI",
-      "posted_at": "2026-12-15T21:57:34Z",
-      "fetched_at": "2026-12-16T08:39:42Z",
-      "score": 215,
-      "comment_count": 261,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
       "selection_hints": [
         "AI"
       ],
