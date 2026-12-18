@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T19:12:12Z",
-  "source_data_as_of": "2026-12-18T12:55:10Z",
+  "generated_at": "2026-12-18T23:00:07Z",
+  "source_data_as_of": "2026-12-18T22:06:39Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-11T19:12:12Z",
-  "eligible_count_before_dedup": 450,
+  "window_start": "2026-12-11T23:00:07Z",
+  "eligible_count_before_dedup": 466,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "0b20ec5f4f697503c23ba8056fb7013e2d88ecb8"
+    "commit": "efc305b366d75b35ed7f3e9265ca94d4f0db5b10"
   },
   "articles": [
     {
@@ -111,9 +111,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50922254",
       "category": "AI",
       "posted_at": "2026-12-16T16:53:55Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 236,
-      "comment_count": 99,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 238,
+      "comment_count": 100,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -134,13 +134,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50899739",
       "category": "AI",
       "posted_at": "2026-12-15T01:24:02Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
+      "fetched_at": "2026-12-18T22:05:48Z",
       "score": 133,
-      "comment_count": 65,
+      "comment_count": 66,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai agents"
+        "ai agents",
+        "mcp server"
       ],
       "selection_hints": [
         "AI",
@@ -156,7 +157,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50916885",
       "category": "AI",
       "posted_at": "2026-12-16T09:15:56Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
+      "fetched_at": "2026-12-18T22:05:48Z",
       "score": 115,
       "comment_count": 66,
       "score_gain_24h_observed": null,
@@ -186,8 +187,7 @@
       "comment_gain_24h_observed": null,
       "keywords": [
         "open source",
-        "source ai",
-        "ai writing"
+        "source ai"
       ],
       "selection_hints": [
         "AI",
@@ -223,8 +223,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50890109",
       "category": "AI",
       "posted_at": "2026-12-14T14:02:47Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 36,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 37,
       "comment_count": 2,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -243,17 +243,38 @@
       "hn_url": "https://news.ycombinator.com/item?id=50947294",
       "category": "AI",
       "posted_at": "2026-12-18T05:19:07Z",
-      "fetched_at": "2026-12-18T12:55:10Z",
-      "score": 15,
+      "fetched_at": "2026-12-18T22:06:39Z",
+      "score": 16,
       "comment_count": 6,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "score_gain_24h_observed": 1,
+      "comment_gain_24h_observed": 0,
       "keywords": [
-        "open source"
+        "open source",
+        "source projects"
       ],
       "selection_hints": [
         "AI",
         "open source"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50945211",
+      "hn_id": 50945211,
+      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+      "url": "https://github.com/12123124/0prompt",
+      "hn_url": "https://news.ycombinator.com/item?id=50945211",
+      "category": "AI",
+      "posted_at": "2026-12-18T00:26:19Z",
+      "fetched_at": "2026-12-18T22:06:39Z",
+      "score": 15,
+      "comment_count": 2,
+      "score_gain_24h_observed": 8,
+      "comment_gain_24h_observed": 1,
+      "keywords": [],
+      "selection_hints": [
+        "LLM",
+        "prompt"
       ],
       "snippet": ""
     },
@@ -265,7 +286,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50927116",
       "category": "Security",
       "posted_at": "2026-12-16T22:18:39Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
+      "fetched_at": "2026-12-18T22:05:48Z",
       "score": 14,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -278,26 +299,6 @@
         "open source"
       ],
       "snippet": "hey hn, i wanted a personal agent, but i didn't want to spend a whole day setting one up. i also don't think an agent harness alone is something i should be paying a subscription for. so i built my own and open-sourced the entire stack: desktop app, agent harness, iOS app, relay between devices, memory system, etc you can think of it as free (no subscription for the app itself), opensource alternative to grok bot / dots / claude duet / muse apple silicon only for now, unfortunately architecture "
-    },
-    {
-      "id": "HN-50945211",
-      "hn_id": 50945211,
-      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-      "url": "https://github.com/12123124/0prompt",
-      "hn_url": "https://news.ycombinator.com/item?id=50945211",
-      "category": "AI",
-      "posted_at": "2026-12-18T00:26:19Z",
-      "fetched_at": "2026-12-18T12:55:10Z",
-      "score": 12,
-      "comment_count": 1,
-      "score_gain_24h_observed": 5,
-      "comment_gain_24h_observed": 0,
-      "keywords": [],
-      "selection_hints": [
-        "LLM",
-        "prompt"
-      ],
-      "snippet": ""
     },
     {
       "id": "HN-50873599",
@@ -349,7 +350,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50944851",
       "category": "AI",
       "posted_at": "2026-12-17T23:51:32Z",
-      "fetched_at": "2026-12-18T12:55:10Z",
+      "fetched_at": "2026-12-18T22:06:39Z",
       "score": 11,
       "comment_count": 0,
       "score_gain_24h_observed": 4,
@@ -369,11 +370,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50932128",
       "category": "AI",
       "posted_at": "2026-12-17T07:19:19Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
+      "fetched_at": "2026-12-18T22:05:48Z",
       "score": 9,
       "comment_count": 1,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI",
@@ -431,7 +432,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50943616",
       "category": "AI",
       "posted_at": "2026-12-17T22:12:06Z",
-      "fetched_at": "2026-12-18T12:55:10Z",
+      "fetched_at": "2026-12-18T22:06:39Z",
       "score": 4,
       "comment_count": 0,
       "score_gain_24h_observed": 1,
@@ -496,8 +497,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50913048",
       "category": "Security",
       "posted_at": "2026-12-16T00:36:57Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 1233,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 1237,
       "comment_count": 409,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -518,8 +519,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50890747",
       "category": "AI",
       "posted_at": "2026-12-14T14:50:12Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 683,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 687,
       "comment_count": 770,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -558,33 +559,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50912948",
       "category": "Other",
       "posted_at": "2026-12-16T00:26:59Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
+      "fetched_at": "2026-12-18T22:05:48Z",
       "score": 1027,
-      "comment_count": 336,
+      "comment_count": 337,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "testing"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50893169",
-      "hn_id": 50893169,
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "hn_url": "https://news.ycombinator.com/item?id=50893169",
-      "category": "Other",
-      "posted_at": "2026-12-14T17:12:31Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 635,
-      "comment_count": 325,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "agent"
       ],
       "snippet": ""
     },
@@ -596,9 +578,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921788",
       "category": "AI",
       "posted_at": "2026-12-16T16:22:03Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 550,
-      "comment_count": 406,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 555,
+      "comment_count": 408,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -610,6 +592,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-50893169",
+      "hn_id": 50893169,
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "hn_url": "https://news.ycombinator.com/item?id=50893169",
+      "category": "Other",
+      "posted_at": "2026-12-14T17:12:31Z",
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 635,
+      "comment_count": 326,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50894420",
       "hn_id": 50894420,
       "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
@@ -617,8 +618,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50894420",
       "category": "AI",
       "posted_at": "2026-12-14T18:25:33Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 337,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 338,
       "comment_count": 594,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -636,14 +637,12 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921804",
       "category": "AI",
       "posted_at": "2026-12-16T16:23:17Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 621,
-      "comment_count": 263,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 629,
+      "comment_count": 272,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "problem solving"
-      ],
+      "keywords": [],
       "selection_hints": [
         "AI"
       ],
@@ -657,9 +656,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921426",
       "category": "AI",
       "posted_at": "2026-12-16T15:54:59Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 621,
-      "comment_count": 262,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 624,
+      "comment_count": 264,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -676,9 +675,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50911359",
       "category": "AI",
       "posted_at": "2026-12-15T21:57:34Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 405,
-      "comment_count": 462,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 410,
+      "comment_count": 464,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -695,9 +694,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50928360",
       "category": "Other",
       "posted_at": "2026-12-17T00:17:40Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 521,
-      "comment_count": 295,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 556,
+      "comment_count": 311,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -716,8 +715,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50914441",
       "category": "AI",
       "posted_at": "2026-12-16T03:26:39Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 518,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 523,
       "comment_count": 298,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -757,9 +756,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50920909",
       "category": "Security",
       "posted_at": "2026-12-16T15:19:06Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 600,
-      "comment_count": 156,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 603,
+      "comment_count": 157,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -783,10 +782,7 @@
       "comment_count": 297,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai writing",
-        "public internet"
-      ],
+      "keywords": [],
       "selection_hints": [
         "AI"
       ],
@@ -800,33 +796,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50905666",
       "category": "AI",
       "posted_at": "2026-12-15T14:53:47Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 529,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 533,
       "comment_count": 199,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50895210",
-      "hn_id": 50895210,
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "hn_url": "https://news.ycombinator.com/item?id=50895210",
-      "category": "Security",
-      "posted_at": "2026-12-14T19:14:50Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 433,
-      "comment_count": 220,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "security"
       ],
       "snippet": ""
     },
@@ -838,9 +815,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50927560",
       "category": "AI",
       "posted_at": "2026-12-16T23:02:25Z",
-      "fetched_at": "2026-12-18T12:54:18Z",
-      "score": 493,
-      "comment_count": 148,
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 502,
+      "comment_count": 152,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -848,6 +825,25 @@
         "AI"
       ],
       "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite,"
+    },
+    {
+      "id": "HN-50895210",
+      "hn_id": 50895210,
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+      "hn_url": "https://news.ycombinator.com/item?id=50895210",
+      "category": "Security",
+      "posted_at": "2026-12-14T19:14:50Z",
+      "fetched_at": "2026-12-18T22:05:48Z",
+      "score": 433,
+      "comment_count": 221,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
+      ],
+      "snippet": ""
     }
   ],
   "candidate_count": 40
