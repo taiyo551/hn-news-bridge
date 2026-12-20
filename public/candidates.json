@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T22:29:08Z",
-  "source_data_as_of": "2026-12-19T21:26:23Z",
+  "generated_at": "2026-12-20T06:58:48Z",
+  "source_data_as_of": "2026-12-20T05:12:20Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-12T22:29:08Z",
-  "eligible_count_before_dedup": 480,
+  "window_start": "2026-12-13T06:58:48Z",
+  "eligible_count_before_dedup": 486,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "788ed3f5d20f55b38d344e45114a9836373af04c"
+    "commit": "acaa492676000f99b6f0b7f2ef50d407c71a105d"
   },
   "articles": [
     {
@@ -21,11 +21,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50967147",
       "category": "Security",
       "posted_at": "2026-12-19T16:58:16Z",
-      "fetched_at": "2026-12-19T21:26:23Z",
-      "score": 81,
-      "comment_count": 22,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-20T05:12:20Z",
+      "score": 102,
+      "comment_count": 29,
+      "score_gain_24h_observed": 21,
+      "comment_gain_24h_observed": 7,
       "keywords": [
         "open source",
         "coding agent"
@@ -35,30 +35,6 @@
         "token",
         "coding",
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50871497",
-      "hn_id": 50871497,
-      "title": "The Superpowers plugin is probably making your AI coding agent worse",
-      "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
-      "hn_url": "https://news.ycombinator.com/item?id=50871497",
-      "category": "AI",
-      "posted_at": "2026-12-13T00:33:44Z",
-      "fetched_at": "2026-12-14T14:18:54Z",
-      "score": 9,
-      "comment_count": 1,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai coding",
-        "coding agent"
-      ],
-      "selection_hints": [
-        "AI",
-        "agent",
-        "coding"
       ],
       "snippet": ""
     },
@@ -94,7 +70,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50922254",
       "category": "AI",
       "posted_at": "2026-12-16T16:53:55Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 238,
       "comment_count": 100,
       "score_gain_24h_observed": null,
@@ -139,7 +115,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50916885",
       "category": "AI",
       "posted_at": "2026-12-16T09:15:56Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 115,
       "comment_count": 66,
       "score_gain_24h_observed": null,
@@ -182,8 +158,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50947294",
       "category": "AI",
       "posted_at": "2026-12-18T05:19:07Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 16,
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 17,
       "comment_count": 6,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -205,10 +181,10 @@
       "hn_url": "https://news.ycombinator.com/item?id=50963749",
       "category": "Other",
       "posted_at": "2026-12-19T10:41:46Z",
-      "fetched_at": "2026-12-19T21:26:23Z",
-      "score": 14,
+      "fetched_at": "2026-12-20T05:12:20Z",
+      "score": 15,
       "comment_count": 5,
-      "score_gain_24h_observed": 6,
+      "score_gain_24h_observed": 7,
       "comment_gain_24h_observed": 2,
       "keywords": [
         "ai agent"
@@ -227,7 +203,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50945211",
       "category": "AI",
       "posted_at": "2026-12-18T00:26:19Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 15,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -247,7 +223,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50927116",
       "category": "Security",
       "posted_at": "2026-12-16T22:18:39Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 14,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -284,26 +260,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50872368",
-      "hn_id": 50872368,
-      "title": "An AI Firm Found Chinese Code in 22 Security-Vetted US Military SW Packages",
-      "url": "https://www.ibtimes.com/air-force-restricts-platform-one-over-code-dependencies-3810786",
-      "hn_url": "https://news.ycombinator.com/item?id=50872368",
-      "category": "AI",
-      "posted_at": "2026-12-13T02:51:49Z",
-      "fetched_at": "2026-12-14T14:18:54Z",
-      "score": 10,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "security"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50944851",
       "hn_id": 50944851,
       "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
@@ -331,11 +287,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50955089",
       "category": "Other",
       "posted_at": "2026-12-18T18:11:44Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 7,
       "comment_count": 3,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "benchmark",
@@ -402,6 +358,28 @@
       "selection_hints": [
         "AI",
         "automation"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50963568",
+      "hn_id": 50963568,
+      "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "hn_url": "https://news.ycombinator.com/item?id=50963568",
+      "category": "Security",
+      "posted_at": "2026-12-19T10:12:16Z",
+      "fetched_at": "2026-12-20T05:12:20Z",
+      "score": 4,
+      "comment_count": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "agent",
+        "open source"
       ],
       "snippet": ""
     },
@@ -478,20 +456,40 @@
       "hn_url": "https://news.ycombinator.com/item?id=50913048",
       "category": "Security",
       "posted_at": "2026-12-16T00:36:57Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 1239,
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 1241,
       "comment_count": 409,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
         "open source",
-        "open weight",
-        "source open"
+        "open weight"
       ],
       "selection_hints": [
         "open source"
       ],
       "snippet": "https://web.archive.org/web/20261216004833/https://openintel..."
+    },
+    {
+      "id": "HN-50960304",
+      "hn_id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "category": "AI",
+      "posted_at": "2026-12-19T01:45:19Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 769,
+      "comment_count": 790,
+      "score_gain_24h_observed": 156,
+      "comment_gain_24h_observed": 153,
+      "keywords": [
+        "ai research"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
     },
     {
       "id": "HN-50890747",
@@ -513,25 +511,6 @@
         "AI"
       ],
       "snippet": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it. White"
-    },
-    {
-      "id": "HN-50960304",
-      "hn_id": 50960304,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
-      "category": "AI",
-      "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-19T21:26:23Z",
-      "score": 715,
-      "comment_count": 743,
-      "score_gain_24h_observed": 476,
-      "comment_gain_24h_observed": 557,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
     },
     {
       "id": "HN-50883914",
@@ -560,8 +539,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50912948",
       "category": "Other",
       "posted_at": "2026-12-16T00:26:59Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 1028,
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 1030,
       "comment_count": 335,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -579,7 +558,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921788",
       "category": "AI",
       "posted_at": "2026-12-16T16:22:03Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 556,
       "comment_count": 408,
       "score_gain_24h_observed": null,
@@ -638,8 +617,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921804",
       "category": "AI",
       "posted_at": "2026-12-16T16:23:17Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 629,
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 630,
       "comment_count": 271,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -657,7 +636,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921426",
       "category": "AI",
       "posted_at": "2026-12-16T15:54:59Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 626,
       "comment_count": 264,
       "score_gain_24h_observed": null,
@@ -676,9 +655,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50928360",
       "category": "Other",
       "posted_at": "2026-12-17T00:17:40Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 575,
-      "comment_count": 306,
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 577,
+      "comment_count": 308,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -697,7 +676,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50911359",
       "category": "AI",
       "posted_at": "2026-12-15T21:57:34Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
       "score": 411,
       "comment_count": 465,
       "score_gain_24h_observed": null,
@@ -716,8 +695,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50914441",
       "category": "AI",
       "posted_at": "2026-12-16T03:26:39Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 524,
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 525,
       "comment_count": 298,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -756,8 +735,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50920909",
       "category": "Security",
       "posted_at": "2026-12-16T15:19:06Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 607,
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 609,
       "comment_count": 158,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -783,8 +762,27 @@
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai writing"
+        "public internet"
       ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50948647",
+      "hn_id": 50948647,
+      "title": "Lies, damned lies, and AI benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "hn_url": "https://news.ycombinator.com/item?id=50948647",
+      "category": "AI",
+      "posted_at": "2026-12-18T08:44:07Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 545,
+      "comment_count": 191,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
       "selection_hints": [
         "AI"
       ],
@@ -810,16 +808,16 @@
       "snippet": ""
     },
     {
-      "id": "HN-50948647",
-      "hn_id": 50948647,
-      "title": "Lies, damned lies, and AI benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "hn_url": "https://news.ycombinator.com/item?id=50948647",
+      "id": "HN-50935626",
+      "hn_id": 50935626,
+      "title": "If AI takes all the jobs, what will people do all day?",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "hn_url": "https://news.ycombinator.com/item?id=50935626",
       "category": "AI",
-      "posted_at": "2026-12-18T08:44:07Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 542,
-      "comment_count": 189,
+      "posted_at": "2026-12-17T13:40:46Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 181,
+      "comment_count": 515,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -829,23 +827,23 @@
       "snippet": ""
     },
     {
-      "id": "HN-50935626",
-      "hn_id": 50935626,
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "hn_url": "https://news.ycombinator.com/item?id=50935626",
+      "id": "HN-50927560",
+      "hn_id": 50927560,
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=50927560",
       "category": "AI",
-      "posted_at": "2026-12-17T13:40:46Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 180,
-      "comment_count": 514,
+      "posted_at": "2026-12-16T23:02:25Z",
+      "fetched_at": "2026-12-20T05:11:31Z",
+      "score": 508,
+      "comment_count": 153,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
       ],
-      "snippet": ""
+      "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite,"
     }
   ],
   "candidate_count": 40
