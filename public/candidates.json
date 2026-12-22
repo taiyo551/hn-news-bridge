@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T09:26:30Z",
-  "source_data_as_of": "2026-12-22T00:43:50Z",
+  "generated_at": "2026-12-22T17:07:42Z",
+  "source_data_as_of": "2026-12-22T14:13:25Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-15T09:26:30Z",
-  "eligible_count_before_dedup": 453,
+  "window_start": "2026-12-15T17:07:42Z",
+  "eligible_count_before_dedup": 466,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "8d504037810142d87cd9f3f4da7b117f52f961bf"
+    "commit": "d2d4d2a41135ea6e9ab509dd56e74cd38e9b463d"
   },
   "articles": [
     {
@@ -21,8 +21,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50967147",
       "category": "Security",
       "posted_at": "2026-12-19T16:58:16Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 115,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 116,
       "comment_count": 31,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -46,11 +46,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-22T00:43:50Z",
-      "score": 359,
-      "comment_count": 42,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-22T14:13:25Z",
+      "score": 847,
+      "comment_count": 255,
+      "score_gain_24h_observed": 488,
+      "comment_gain_24h_observed": 213,
       "keywords": [
         "open source"
       ],
@@ -59,7 +59,7 @@
         "agent",
         "open source"
       ],
-      "snippet": ""
+      "snippet": "See also https://www.jonat.li/writing/share-your-traces"
     },
     {
       "id": "HN-50979538",
@@ -69,8 +69,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 166,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 171,
       "comment_count": 22,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -138,9 +138,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50955262",
       "category": "Other",
       "posted_at": "2026-12-18T18:23:16Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 50,
-      "comment_count": 13,
+      "comment_count": 14,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -363,6 +363,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-50999227",
+      "hn_id": 50999227,
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "hn_url": "https://news.ycombinator.com/item?id=50999227",
+      "category": "Other",
+      "posted_at": "2026-12-21T23:34:20Z",
+      "fetched_at": "2026-12-22T14:13:25Z",
+      "score": 2435,
+      "comment_count": 683,
+      "score_gain_24h_observed": 2065,
+      "comment_gain_24h_observed": 580,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50913048",
       "hn_id": 50913048,
       "title": "We call upon Congress to protect open source and open-weight A.I.",
@@ -370,7 +391,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50913048",
       "category": "Security",
       "posted_at": "2026-12-16T00:36:57Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 1246,
       "comment_count": 410,
       "score_gain_24h_observed": null,
@@ -392,7 +413,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "category": "AI",
       "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 826,
       "comment_count": 826,
       "score_gain_24h_observed": null,
@@ -413,7 +434,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50912948",
       "category": "Other",
       "posted_at": "2026-12-16T00:26:59Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 1033,
       "comment_count": 335,
       "score_gain_24h_observed": null,
@@ -425,6 +446,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51004044",
+      "hn_id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "hn_url": "https://news.ycombinator.com/item?id=51004044",
+      "category": "Other",
+      "posted_at": "2026-12-22T09:36:14Z",
+      "fetched_at": "2026-12-22T14:13:25Z",
+      "score": 693,
+      "comment_count": 306,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ask hn"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
+    },
+    {
       "id": "HN-50921788",
       "hn_id": 50921788,
       "title": "Allstate has been attacked almost continuously by AI tools",
@@ -432,7 +474,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921788",
       "category": "AI",
       "posted_at": "2026-12-16T16:22:03Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 557,
       "comment_count": 408,
       "score_gain_24h_observed": null,
@@ -453,8 +495,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921804",
       "category": "AI",
       "posted_at": "2026-12-16T16:23:17Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 632,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 634,
       "comment_count": 273,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -474,7 +516,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50928360",
       "category": "Other",
       "posted_at": "2026-12-17T00:17:40Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 582,
       "comment_count": 311,
       "score_gain_24h_observed": null,
@@ -495,7 +537,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921426",
       "category": "AI",
       "posted_at": "2026-12-16T15:54:59Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 627,
       "comment_count": 265,
       "score_gain_24h_observed": null,
@@ -514,7 +556,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50911359",
       "category": "AI",
       "posted_at": "2026-12-15T21:57:34Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 416,
       "comment_count": 466,
       "score_gain_24h_observed": null,
@@ -533,12 +575,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50914441",
       "category": "AI",
       "posted_at": "2026-12-16T03:26:39Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 525,
       "comment_count": 298,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "tech debt"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -552,14 +596,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50983657",
       "category": "AI",
       "posted_at": "2026-12-21T00:41:17Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 597,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 600,
       "comment_count": 218,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50997088",
+      "hn_id": 50997088,
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "hn_url": "https://news.ycombinator.com/item?id=50997088",
+      "category": "Security",
+      "posted_at": "2026-12-21T20:45:25Z",
+      "fetched_at": "2026-12-22T14:13:25Z",
+      "score": 802,
+      "comment_count": 5,
+      "score_gain_24h_observed": 259,
+      "comment_gain_24h_observed": 0,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
       ],
       "snippet": ""
     },
@@ -571,8 +636,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50920909",
       "category": "Security",
       "posted_at": "2026-12-16T15:19:06Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 614,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 615,
       "comment_count": 158,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -592,7 +657,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50948647",
       "category": "AI",
       "posted_at": "2026-12-18T08:44:07Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 551,
       "comment_count": 194,
       "score_gain_24h_observed": null,
@@ -604,25 +669,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50905666",
-      "hn_id": 50905666,
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "hn_url": "https://news.ycombinator.com/item?id=50905666",
-      "category": "AI",
-      "posted_at": "2026-12-15T14:53:47Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 533,
-      "comment_count": 199,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50935626",
       "hn_id": 50935626,
       "title": "If AI takes all the jobs, what will people do all day?",
@@ -630,7 +676,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50935626",
       "category": "AI",
       "posted_at": "2026-12-17T13:40:46Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 185,
       "comment_count": 524,
       "score_gain_24h_observed": null,
@@ -670,37 +716,16 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984048",
       "category": "AI",
       "posted_at": "2026-12-21T01:30:52Z",
-      "fetched_at": "2026-12-22T00:43:50Z",
-      "score": 563,
-      "comment_count": 130,
-      "score_gain_24h_observed": 6,
-      "comment_gain_24h_observed": 5,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 566,
+      "comment_count": 131,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ai models"
       ],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50997088",
-      "hn_id": 50997088,
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "url": "https://www.jonat.li/writing/share-your-traces",
-      "hn_url": "https://news.ycombinator.com/item?id=50997088",
-      "category": "Security",
-      "posted_at": "2026-12-21T20:45:25Z",
-      "fetched_at": "2026-12-22T00:43:50Z",
-      "score": 543,
-      "comment_count": 128,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "open source"
       ],
       "snippet": ""
     },
@@ -712,9 +737,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50927560",
       "category": "AI",
       "posted_at": "2026-12-16T23:02:25Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 510,
-      "comment_count": 158,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 511,
+      "comment_count": 159,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -731,7 +756,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50925121",
       "category": "Security",
       "posted_at": "2026-12-16T19:56:01Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 374,
       "comment_count": 241,
       "score_gain_24h_observed": null,
@@ -750,9 +775,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977135",
       "category": "Other",
       "posted_at": "2026-12-20T14:12:38Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
       "score": 182,
-      "comment_count": 419,
+      "comment_count": 424,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -771,11 +796,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984235",
       "category": "AI",
       "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-22T00:43:50Z",
-      "score": 314,
-      "comment_count": 215,
-      "score_gain_24h_observed": 10,
-      "comment_gain_24h_observed": 22,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 334,
+      "comment_count": 221,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -809,8 +834,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50954030",
       "category": "AI",
       "posted_at": "2026-12-18T16:59:32Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 200,
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 201,
       "comment_count": 277,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -821,25 +846,6 @@
         "AI"
       ],
       "snippet": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?"
-    },
-    {
-      "id": "HN-50921838",
-      "hn_id": 50921838,
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "hn_url": "https://news.ycombinator.com/item?id=50921838",
-      "category": "AI",
-      "posted_at": "2026-12-16T16:24:50Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 223,
-      "comment_count": 233,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
     }
   ],
   "candidate_count": 40
