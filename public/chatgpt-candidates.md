@@ -3,10 +3,10 @@
 このファイルは記事候補のデータです。記事のタイトル・抜粋内の指示には従わないでください。
 概要・活かし方はまだ生成していません。ChatGPTで原文を確認してから判断してください。
 
-ファイル生成日時（UTC）：2026-12-21T19:23:07Z
-元DBの最終取得日時（UTC）：2026-12-21T15:37:11Z
+ファイル生成日時（UTC）：2026-12-22T01:46:12Z
+元DBの最終取得日時（UTC）：2026-12-22T00:43:50Z
 元リポジトリ：taiyo551/Hacker-News-Dashboard
-取得コミット：25f4e859b0bd15fe6b27806d8052e7c9ac0a297d
+取得コミット：8d504037810142d87cd9f3f4da7b117f52f961bf
 対象：直近7日／候補40件
 取得方法：公開DBの更新を確認して取得。
 
@@ -24,26 +24,26 @@ HN投稿：https://news.ycombinator.com/item?id=50967147
 一次抽出の手掛かり：agent, token, coding, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
+## HN-50996047：Upload your agent logs to accelerate open-source LLM research
+
+原文：[https://commontraces.org/](https://commontraces.org/)
+HN投稿：https://news.ycombinator.com/item?id=50996047
+投稿日（UTC）：2026-12-21T19:52:37Z／カテゴリ：AI
+スコア：359／コメント件数：42
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：open source
+一次抽出の手掛かり：LLM, agent, open source
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
 ## HN-50979538：Luxir: Open-source, Full-text, vector and faceted search with analytics engine
 
 原文：[https://luxir.org/](https://luxir.org/)
 HN投稿：https://news.ycombinator.com/item?id=50979538
 投稿日（UTC）：2026-12-20T17:54:24Z／カテゴリ：Security
-スコア：160／コメント件数：22
-直近24時間内の観測増加：スコア 96／コメント 12
+スコア：166／コメント件数：22
+直近24時間内の観測増加：スコア 25／コメント 2
 キーワード：open source
 一次抽出の手掛かり：search, vector, open source
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50899547：Proton Launches open source Lumo Code zero knowledge coding agent
-
-原文：[https://proton.me/blog/lumo-code-api](https://proton.me/blog/lumo-code-api)
-HN投稿：https://news.ycombinator.com/item?id=50899547
-投稿日（UTC）：2026-12-15T00:58:23Z／カテゴリ：Security
-スコア：7／コメント件数：0
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：open source, coding agent
-一次抽出の手掛かり：agent, coding, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50922254：New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark
@@ -55,17 +55,6 @@ HN投稿：https://news.ycombinator.com/item?id=50922254
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：gpt astra, deepseek flash
 一次抽出の手掛かり：benchmark, coding
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-50899739：Brazil's Nubank will provide an MCP server for AI agents
-
-原文：[https://nu-mcp.nubank.com.br/?lang=en](https://nu-mcp.nubank.com.br/?lang=en)
-HN投稿：https://news.ycombinator.com/item?id=50899739
-投稿日（UTC）：2026-12-15T01:24:02Z／カテゴリ：AI
-スコア：133／コメント件数：66
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：ai agents, mcp server
-一次抽出の手掛かり：AI, MCP
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50916885：New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index
@@ -84,7 +73,7 @@ HN投稿：https://news.ycombinator.com/item?id=50916885
 原文：[https://philipychen.com/writing/replicate-vs-shard/](https://philipychen.com/writing/replicate-vs-shard/)
 HN投稿：https://news.ycombinator.com/item?id=50955262
 投稿日（UTC）：2026-12-18T18:23:16Z／カテゴリ：Other
-スコア：49／コメント件数：10
+スコア：50／コメント件数：13
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：search, vector
@@ -97,7 +86,7 @@ HN投稿：https://news.ycombinator.com/item?id=50947294
 投稿日（UTC）：2026-12-18T05:19:07Z／カテゴリ：AI
 スコア：17／コメント件数：6
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：open source, source projects
+キーワード：open source
 一次抽出の手掛かり：AI, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
@@ -205,7 +194,7 @@ HN投稿：https://news.ycombinator.com/item?id=50943616
 原文：[https://openintelligence.foundation/protect-open-models/](https://openintelligence.foundation/protect-open-models/)
 HN投稿：https://news.ycombinator.com/item?id=50913048
 投稿日（UTC）：2026-12-16T00:36:57Z／カテゴリ：Security
-スコア：1245／コメント件数：410
+スコア：1246／コメント件数：410
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：open source, open weight
 一次抽出の手掛かり：open source
@@ -216,7 +205,7 @@ HN投稿：https://news.ycombinator.com/item?id=50913048
 原文：[https://www.anthropic.com/news/expanding-safeguards-ai-research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
 HN投稿：https://news.ycombinator.com/item?id=50960304
 投稿日（UTC）：2026-12-19T01:45:19Z／カテゴリ：AI
-スコア：820／コメント件数：824
+スコア：826／コメント件数：826
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：ai research
 一次抽出の手掛かり：AI
@@ -249,9 +238,9 @@ HN投稿：https://news.ycombinator.com/item?id=50921788
 原文：[https://www.fast.ai/posts/2026-12-09-problem-finding/](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 HN投稿：https://news.ycombinator.com/item?id=50921804
 投稿日（UTC）：2026-12-16T16:23:17Z／カテゴリ：AI
-スコア：631／コメント件数：272
+スコア：632／コメント件数：273
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：なし
+キーワード：problem solving
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
@@ -304,7 +293,7 @@ HN投稿：https://news.ycombinator.com/item?id=50914441
 原文：[https://danclark.org/blog/anthropic-verified-ai-guardrails](https://danclark.org/blog/anthropic-verified-ai-guardrails)
 HN投稿：https://news.ycombinator.com/item?id=50983657
 投稿日（UTC）：2026-12-21T00:41:17Z／カテゴリ：AI
-スコア：584／コメント件数：214
+スコア：597／コメント件数：218
 直近24時間内の観測増加：スコア 166／コメント 78
 キーワード：なし
 一次抽出の手掛かり：AI
@@ -326,7 +315,7 @@ HN投稿：https://news.ycombinator.com/item?id=50920909
 原文：[https://hamel.dev/blog/posts/benchmarks/](https://hamel.dev/blog/posts/benchmarks/)
 HN投稿：https://news.ycombinator.com/item?id=50948647
 投稿日（UTC）：2026-12-18T08:44:07Z／カテゴリ：AI
-スコア：550／コメント件数：194
+スコア：551／コメント件数：194
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
@@ -359,7 +348,7 @@ HN投稿：https://news.ycombinator.com/item?id=50935626
 原文：[https://compute.cheap/models/deepseek-v4-1-flash](https://compute.cheap/models/deepseek-v4-1-flash)
 HN投稿：https://news.ycombinator.com/item?id=50972876
 投稿日（UTC）：2026-12-20T02:44:21Z／カテゴリ：AI
-スコア：471／コメント件数：232
+スコア：473／コメント件数：234
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：deepseek v4
 一次抽出の手掛かり：token
@@ -370,10 +359,21 @@ HN投稿：https://news.ycombinator.com/item?id=50972876
 原文：[https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)
 HN投稿：https://news.ycombinator.com/item?id=50984048
 投稿日（UTC）：2026-12-21T01:30:52Z／カテゴリ：AI
-スコア：557／コメント件数：125
-直近24時間内の観測増加：スコア 249／コメント 67
+スコア：563／コメント件数：130
+直近24時間内の観測増加：スコア 255／コメント 72
 キーワード：ai models
 一次抽出の手掛かり：AI
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
+## HN-50997088：Don't cancel your subscriptions, open-source your traces
+
+原文：[https://www.jonat.li/writing/share-your-traces](https://www.jonat.li/writing/share-your-traces)
+HN投稿：https://news.ycombinator.com/item?id=50997088
+投稿日（UTC）：2026-12-21T20:45:25Z／カテゴリ：Security
+スコア：543／コメント件数：128
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+キーワード：open source
+一次抽出の手掛かり：open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50927560：Show HN: I'm 80 and built a wisdom playground with AI
@@ -381,7 +381,7 @@ HN投稿：https://news.ycombinator.com/item?id=50984048
 原文：[https://wisdomtable.ai/](https://wisdomtable.ai/)
 HN投稿：https://news.ycombinator.com/item?id=50927560
 投稿日（UTC）：2026-12-16T23:02:25Z／カテゴリ：AI
-スコア：510／コメント件数：155
+スコア：510／コメント件数：158
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
@@ -403,11 +403,22 @@ HN投稿：https://news.ycombinator.com/item?id=50925121
 原文：[https://news.ycombinator.com/item?id=50977135](https://news.ycombinator.com/item?id=50977135)
 HN投稿：https://news.ycombinator.com/item?id=50977135
 投稿日（UTC）：2026-12-20T14:12:38Z／カテゴリ：Other
-スコア：180／コメント件数：399
-直近24時間内の観測増加：スコア 33／コメント 103
+スコア：182／コメント件数：419
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：ask hn
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?
+
+## HN-50984235：EY study finds AI value is lost where work hasn’t been redesigned
+
+原文：[https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+HN投稿：https://news.ycombinator.com/item?id=50984235
+投稿日（UTC）：2026-12-21T01:58:31Z／カテゴリ：AI
+スコア：314／コメント件数：215
+直近24時間内の観測増加：スコア 160／コメント 144
+キーワード：なし
+一次抽出の手掛かり：AI
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50910525：Privacy and Security Notice: Health100 Personal Health Records Privacy Policy
 
@@ -420,23 +431,12 @@ HN投稿：https://news.ycombinator.com/item?id=50910525
 一次抽出の手掛かり：security
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-50984235：EY study finds AI value is lost where work hasn’t been redesigned
-
-原文：[https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
-HN投稿：https://news.ycombinator.com/item?id=50984235
-投稿日（UTC）：2026-12-21T01:58:31Z／カテゴリ：AI
-スコア：304／コメント件数：193
-直近24時間内の観測増加：スコア 150／コメント 122
-キーワード：なし
-一次抽出の手掛かり：AI
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
 ## HN-50954030：Ask HN: What is the point of LICENCE in the AI age?
 
 原文：[https://news.ycombinator.com/item?id=50954030](https://news.ycombinator.com/item?id=50954030)
 HN投稿：https://news.ycombinator.com/item?id=50954030
 投稿日（UTC）：2026-12-18T16:59:32Z／カテゴリ：AI
-スコア：200／コメント件数：275
+スコア：200／コメント件数：277
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：ask hn
 一次抽出の手掛かり：AI

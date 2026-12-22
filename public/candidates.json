@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-21T19:23:07Z",
-  "source_data_as_of": "2026-12-21T15:37:11Z",
+  "generated_at": "2026-12-22T01:46:12Z",
+  "source_data_as_of": "2026-12-22T00:43:50Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-14T19:23:07Z",
-  "eligible_count_before_dedup": 446,
+  "window_start": "2026-12-15T01:46:12Z",
+  "eligible_count_before_dedup": 465,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "25f4e859b0bd15fe6b27806d8052e7c9ac0a297d"
+    "commit": "8d504037810142d87cd9f3f4da7b117f52f961bf"
   },
   "articles": [
     {
@@ -21,7 +21,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50967147",
       "category": "Security",
       "posted_at": "2026-12-19T16:58:16Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 115,
       "comment_count": 31,
       "score_gain_24h_observed": null,
@@ -39,6 +39,29 @@
       "snippet": ""
     },
     {
+      "id": "HN-50996047",
+      "hn_id": 50996047,
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "hn_url": "https://news.ycombinator.com/item?id=50996047",
+      "category": "AI",
+      "posted_at": "2026-12-21T19:52:37Z",
+      "fetched_at": "2026-12-22T00:43:50Z",
+      "score": 359,
+      "comment_count": 42,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "LLM",
+        "agent",
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50979538",
       "hn_id": 50979538,
       "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
@@ -46,41 +69,17 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-21T15:37:11Z",
-      "score": 160,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 166,
       "comment_count": 22,
-      "score_gain_24h_observed": 96,
-      "comment_gain_24h_observed": 12,
+      "score_gain_24h_observed": 25,
+      "comment_gain_24h_observed": 2,
       "keywords": [
         "open source"
       ],
       "selection_hints": [
         "search",
         "vector",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50899547",
-      "hn_id": 50899547,
-      "title": "Proton Launches open source Lumo Code zero knowledge coding agent",
-      "url": "https://proton.me/blog/lumo-code-api",
-      "hn_url": "https://news.ycombinator.com/item?id=50899547",
-      "category": "Security",
-      "posted_at": "2026-12-15T00:58:23Z",
-      "fetched_at": "2026-12-16T21:09:07Z",
-      "score": 7,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "coding agent"
-      ],
-      "selection_hints": [
-        "agent",
-        "coding",
         "open source"
       ],
       "snippet": ""
@@ -93,7 +92,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50922254",
       "category": "AI",
       "posted_at": "2026-12-16T16:53:55Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 239,
       "comment_count": 100,
       "score_gain_24h_observed": null,
@@ -105,29 +104,6 @@
       "selection_hints": [
         "benchmark",
         "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50899739",
-      "hn_id": 50899739,
-      "title": "Brazil's Nubank will provide an MCP server for AI agents",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "hn_url": "https://news.ycombinator.com/item?id=50899739",
-      "category": "AI",
-      "posted_at": "2026-12-15T01:24:02Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 133,
-      "comment_count": 66,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai agents",
-        "mcp server"
-      ],
-      "selection_hints": [
-        "AI",
-        "MCP"
       ],
       "snippet": ""
     },
@@ -162,9 +138,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50955262",
       "category": "Other",
       "posted_at": "2026-12-18T18:23:16Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 49,
-      "comment_count": 10,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 50,
+      "comment_count": 13,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -188,8 +164,7 @@
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "open source",
-        "source projects"
+        "open source"
       ],
       "selection_hints": [
         "AI",
@@ -395,8 +370,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50913048",
       "category": "Security",
       "posted_at": "2026-12-16T00:36:57Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 1245,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 1246,
       "comment_count": 410,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -417,9 +392,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "category": "AI",
       "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 820,
-      "comment_count": 824,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 826,
+      "comment_count": 826,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -438,7 +413,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50912948",
       "category": "Other",
       "posted_at": "2026-12-16T00:26:59Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 1033,
       "comment_count": 335,
       "score_gain_24h_observed": null,
@@ -457,7 +432,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921788",
       "category": "AI",
       "posted_at": "2026-12-16T16:22:03Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 557,
       "comment_count": 408,
       "score_gain_24h_observed": null,
@@ -478,12 +453,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921804",
       "category": "AI",
       "posted_at": "2026-12-16T16:23:17Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 631,
-      "comment_count": 272,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 632,
+      "comment_count": 273,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "problem solving"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -497,7 +474,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50928360",
       "category": "Other",
       "posted_at": "2026-12-17T00:17:40Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 582,
       "comment_count": 311,
       "score_gain_24h_observed": null,
@@ -518,7 +495,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921426",
       "category": "AI",
       "posted_at": "2026-12-16T15:54:59Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 627,
       "comment_count": 265,
       "score_gain_24h_observed": null,
@@ -537,7 +514,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50911359",
       "category": "AI",
       "posted_at": "2026-12-15T21:57:34Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 416,
       "comment_count": 466,
       "score_gain_24h_observed": null,
@@ -556,7 +533,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50914441",
       "category": "AI",
       "posted_at": "2026-12-16T03:26:39Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 525,
       "comment_count": 298,
       "score_gain_24h_observed": null,
@@ -575,9 +552,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50983657",
       "category": "AI",
       "posted_at": "2026-12-21T00:41:17Z",
-      "fetched_at": "2026-12-21T15:37:11Z",
-      "score": 584,
-      "comment_count": 214,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 597,
+      "comment_count": 218,
       "score_gain_24h_observed": 166,
       "comment_gain_24h_observed": 78,
       "keywords": [],
@@ -594,7 +571,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50920909",
       "category": "Security",
       "posted_at": "2026-12-16T15:19:06Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 614,
       "comment_count": 158,
       "score_gain_24h_observed": null,
@@ -615,8 +592,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50948647",
       "category": "AI",
       "posted_at": "2026-12-18T08:44:07Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 550,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 551,
       "comment_count": 194,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -653,7 +630,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50935626",
       "category": "AI",
       "posted_at": "2026-12-17T13:40:46Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 185,
       "comment_count": 524,
       "score_gain_24h_observed": null,
@@ -672,9 +649,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50972876",
       "category": "AI",
       "posted_at": "2026-12-20T02:44:21Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 471,
-      "comment_count": 232,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 473,
+      "comment_count": 234,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -693,16 +670,37 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984048",
       "category": "AI",
       "posted_at": "2026-12-21T01:30:52Z",
-      "fetched_at": "2026-12-21T15:37:11Z",
-      "score": 557,
-      "comment_count": 125,
-      "score_gain_24h_observed": 249,
-      "comment_gain_24h_observed": 67,
+      "fetched_at": "2026-12-22T00:43:50Z",
+      "score": 563,
+      "comment_count": 130,
+      "score_gain_24h_observed": 255,
+      "comment_gain_24h_observed": 72,
       "keywords": [
         "ai models"
       ],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50997088",
+      "hn_id": 50997088,
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "hn_url": "https://news.ycombinator.com/item?id=50997088",
+      "category": "Security",
+      "posted_at": "2026-12-21T20:45:25Z",
+      "fetched_at": "2026-12-22T00:43:50Z",
+      "score": 543,
+      "comment_count": 128,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
       ],
       "snippet": ""
     },
@@ -714,9 +712,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50927560",
       "category": "AI",
       "posted_at": "2026-12-16T23:02:25Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 510,
-      "comment_count": 155,
+      "comment_count": 158,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -733,7 +731,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50925121",
       "category": "Security",
       "posted_at": "2026-12-16T19:56:01Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 374,
       "comment_count": 241,
       "score_gain_24h_observed": null,
@@ -752,11 +750,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977135",
       "category": "Other",
       "posted_at": "2026-12-20T14:12:38Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 180,
-      "comment_count": 399,
-      "score_gain_24h_observed": 33,
-      "comment_gain_24h_observed": 103,
+      "fetched_at": "2026-12-22T00:43:03Z",
+      "score": 182,
+      "comment_count": 419,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ask hn"
       ],
@@ -764,6 +762,25 @@
         "AI"
       ],
       "snippet": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?"
+    },
+    {
+      "id": "HN-50984235",
+      "hn_id": 50984235,
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "hn_url": "https://news.ycombinator.com/item?id=50984235",
+      "category": "AI",
+      "posted_at": "2026-12-21T01:58:31Z",
+      "fetched_at": "2026-12-22T00:43:50Z",
+      "score": 314,
+      "comment_count": 215,
+      "score_gain_24h_observed": 160,
+      "comment_gain_24h_observed": 144,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
     },
     {
       "id": "HN-50910525",
@@ -785,25 +802,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50984235",
-      "hn_id": 50984235,
-      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "hn_url": "https://news.ycombinator.com/item?id=50984235",
-      "category": "AI",
-      "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-21T15:37:11Z",
-      "score": 304,
-      "comment_count": 193,
-      "score_gain_24h_observed": 150,
-      "comment_gain_24h_observed": 122,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50954030",
       "hn_id": 50954030,
       "title": "Ask HN: What is the point of LICENCE in the AI age?",
@@ -811,9 +809,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50954030",
       "category": "AI",
       "posted_at": "2026-12-18T16:59:32Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 200,
-      "comment_count": 275,
+      "comment_count": 277,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -832,7 +830,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921838",
       "category": "AI",
       "posted_at": "2026-12-16T16:24:50Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
+      "fetched_at": "2026-12-22T00:43:03Z",
       "score": 223,
       "comment_count": 233,
       "score_gain_24h_observed": null,
