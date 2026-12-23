@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-22T22:21:00Z",
-  "source_data_as_of": "2026-12-22T14:13:25Z",
+  "generated_at": "2026-12-23T02:48:53Z",
+  "source_data_as_of": "2026-12-22T23:13:52Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-15T22:21:00Z",
-  "eligible_count_before_dedup": 450,
+  "window_start": "2026-12-16T02:48:53Z",
+  "eligible_count_before_dedup": 500,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "d2d4d2a41135ea6e9ab509dd56e74cd38e9b463d"
+    "commit": "efa7f071d8179350049f331e54872ac00eb8f6da"
   },
   "articles": [
     {
@@ -46,11 +46,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-22T14:13:25Z",
-      "score": 847,
-      "comment_count": 255,
-      "score_gain_24h_observed": 488,
-      "comment_gain_24h_observed": 213,
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 927,
+      "comment_count": 266,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open source"
       ],
@@ -69,8 +69,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 171,
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 172,
       "comment_count": 22,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -297,6 +297,26 @@
       "snippet": ""
     },
     {
+      "id": "HN-51007086",
+      "hn_id": 51007086,
+      "title": "GMAtari: An Atari Benchmark with Standardized Interface and Evaluation",
+      "url": "https://arxiv.org/abs/2612.29626",
+      "hn_url": "https://news.ycombinator.com/item?id=51007086",
+      "category": "Other",
+      "posted_at": "2026-12-22T14:20:21Z",
+      "fetched_at": "2026-12-22T23:13:52Z",
+      "score": 4,
+      "comment_count": 2,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "evaluation",
+        "benchmark"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50963568",
       "hn_id": 50963568,
       "title": "Nvidia NOCA: Open-source sandboxed computer-use agent",
@@ -343,83 +363,21 @@
     {
       "id": "HN-50999227",
       "hn_id": 50999227,
-      "title": "\"I can't give you that tokenizer\"",
+      "title": "“I can't give you that tokenizer”",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-22T14:13:25Z",
-      "score": 2435,
-      "comment_count": 683,
-      "score_gain_24h_observed": 2065,
-      "comment_gain_24h_observed": 580,
+      "fetched_at": "2026-12-22T23:13:52Z",
+      "score": 2812,
+      "comment_count": 769,
+      "score_gain_24h_observed": 377,
+      "comment_gain_24h_observed": 86,
       "keywords": [
         "open source"
       ],
       "selection_hints": [
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50913048",
-      "hn_id": 50913048,
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "hn_url": "https://news.ycombinator.com/item?id=50913048",
-      "category": "Security",
-      "posted_at": "2026-12-16T00:36:57Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 1246,
-      "comment_count": 410,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "open weight"
-      ],
-      "selection_hints": [
-        "open source"
-      ],
-      "snippet": "https://web.archive.org/web/20261216004833/https://openintel..."
-    },
-    {
-      "id": "HN-50960304",
-      "hn_id": 50960304,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
-      "category": "AI",
-      "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 826,
-      "comment_count": 826,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai research"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50912948",
-      "hn_id": 50912948,
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "hn_url": "https://news.ycombinator.com/item?id=50912948",
-      "category": "Other",
-      "posted_at": "2026-12-16T00:26:59Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 1033,
-      "comment_count": 335,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "testing"
       ],
       "snippet": ""
     },
@@ -431,11 +389,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "category": "Other",
       "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-22T14:13:25Z",
-      "score": 693,
-      "comment_count": 306,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-22T23:13:52Z",
+      "score": 1238,
+      "comment_count": 543,
+      "score_gain_24h_observed": 545,
+      "comment_gain_24h_observed": 237,
       "keywords": [
         "ask hn"
       ],
@@ -443,6 +401,48 @@
         "AI"
       ],
       "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
+    },
+    {
+      "id": "HN-50960304",
+      "hn_id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "category": "AI",
+      "posted_at": "2026-12-19T01:45:19Z",
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 827,
+      "comment_count": 828,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai research"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51008586",
+      "hn_id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "category": "AI",
+      "posted_at": "2026-12-22T15:58:09Z",
+      "fetched_at": "2026-12-22T23:13:52Z",
+      "score": 1187,
+      "comment_count": 242,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "frontier ai"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
     },
     {
       "id": "HN-50921788",
@@ -473,14 +473,12 @@
       "hn_url": "https://news.ycombinator.com/item?id=50921804",
       "category": "AI",
       "posted_at": "2026-12-16T16:23:17Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 634,
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 635,
       "comment_count": 273,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "problem solving"
-      ],
+      "keywords": [],
       "selection_hints": [
         "AI"
       ],
@@ -494,7 +492,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50928360",
       "category": "Other",
       "posted_at": "2026-12-17T00:17:40Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
+      "fetched_at": "2026-12-22T23:12:54Z",
       "score": 582,
       "comment_count": 311,
       "score_gain_24h_observed": null,
@@ -527,6 +525,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-50983657",
+      "hn_id": 50983657,
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "hn_url": "https://news.ycombinator.com/item?id=50983657",
+      "category": "AI",
+      "posted_at": "2026-12-21T00:41:17Z",
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 605,
+      "comment_count": 221,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50914441",
       "hn_id": 50914441,
       "title": "AI attack tools are making margin calls on tech debt",
@@ -548,25 +565,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50983657",
-      "hn_id": 50983657,
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "hn_url": "https://news.ycombinator.com/item?id=50983657",
-      "category": "AI",
-      "posted_at": "2026-12-21T00:41:17Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 600,
-      "comment_count": 218,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50997088",
       "hn_id": 50997088,
       "title": "Don't cancel your subscriptions, open-source your traces",
@@ -574,11 +572,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=50997088",
       "category": "Security",
       "posted_at": "2026-12-21T20:45:25Z",
-      "fetched_at": "2026-12-22T14:13:25Z",
-      "score": 802,
-      "comment_count": 5,
-      "score_gain_24h_observed": 259,
-      "comment_gain_24h_observed": 0,
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 812,
+      "comment_count": 6,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open source"
       ],
@@ -616,7 +614,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50948647",
       "category": "AI",
       "posted_at": "2026-12-18T08:44:07Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
+      "fetched_at": "2026-12-22T23:12:54Z",
       "score": 551,
       "comment_count": 194,
       "score_gain_24h_observed": null,
@@ -635,7 +633,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50935626",
       "category": "AI",
       "posted_at": "2026-12-17T13:40:46Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
+      "fetched_at": "2026-12-22T23:12:54Z",
       "score": 185,
       "comment_count": 524,
       "score_gain_24h_observed": null,
@@ -675,9 +673,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984048",
       "category": "AI",
       "posted_at": "2026-12-21T01:30:52Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 566,
-      "comment_count": 131,
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 568,
+      "comment_count": 134,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -734,9 +732,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977135",
       "category": "Other",
       "posted_at": "2026-12-20T14:12:38Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 182,
-      "comment_count": 424,
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 184,
+      "comment_count": 425,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -755,9 +753,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984235",
       "category": "AI",
       "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 334,
-      "comment_count": 221,
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 342,
+      "comment_count": 223,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -774,9 +772,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50954030",
       "category": "AI",
       "posted_at": "2026-12-18T16:59:32Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
+      "fetched_at": "2026-12-22T23:12:54Z",
       "score": 201,
-      "comment_count": 277,
+      "comment_count": 278,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -828,23 +826,21 @@
       "snippet": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI"
     },
     {
-      "id": "HN-50947359",
-      "hn_id": 50947359,
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "hn_url": "https://news.ycombinator.com/item?id=50947359",
-      "category": "Security",
-      "posted_at": "2026-12-18T05:30:04Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 302,
-      "comment_count": 129,
+      "id": "HN-50992330",
+      "hn_id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn_url": "https://news.ycombinator.com/item?id=50992330",
+      "category": "OS",
+      "posted_at": "2026-12-21T15:50:02Z",
+      "fetched_at": "2026-12-22T23:12:54Z",
+      "score": 331,
+      "comment_count": 101,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
+      "keywords": [],
       "selection_hints": [
-        "open source"
+        "agent"
       ],
       "snippet": ""
     }
