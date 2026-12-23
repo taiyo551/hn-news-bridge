@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T02:48:53Z",
-  "source_data_as_of": "2026-12-22T23:13:52Z",
+  "generated_at": "2026-12-23T10:44:47Z",
+  "source_data_as_of": "2026-12-23T06:09:24Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-16T02:48:53Z",
-  "eligible_count_before_dedup": 500,
+  "window_start": "2026-12-16T10:44:47Z",
+  "eligible_count_before_dedup": 527,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "efa7f071d8179350049f331e54872ac00eb8f6da"
+    "commit": "b8a9e3377b0d3d450cb3d4d7472b1d9c8a561210"
   },
   "articles": [
     {
@@ -46,9 +46,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 927,
-      "comment_count": 266,
+      "fetched_at": "2026-12-23T06:08:29Z",
+      "score": 932,
+      "comment_count": 267,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -69,8 +69,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 172,
+      "fetched_at": "2026-12-23T06:08:29Z",
+      "score": 173,
       "comment_count": 22,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -103,29 +103,6 @@
       ],
       "selection_hints": [
         "benchmark",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50916885",
-      "hn_id": 50916885,
-      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "hn_url": "https://news.ycombinator.com/item?id=50916885",
-      "category": "AI",
-      "posted_at": "2026-12-16T09:15:56Z",
-      "fetched_at": "2026-12-21T05:47:57Z",
-      "score": 116,
-      "comment_count": 66,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "coding agent",
-        "deepseek flash"
-      ],
-      "selection_hints": [
-        "agent",
         "coding"
       ],
       "snippet": ""
@@ -297,6 +274,68 @@
       "snippet": ""
     },
     {
+      "id": "HN-51017954",
+      "hn_id": 51017954,
+      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
+      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
+      "hn_url": "https://news.ycombinator.com/item?id=51017954",
+      "category": "Security",
+      "posted_at": "2026-12-23T03:24:35Z",
+      "fetched_at": "2026-12-23T06:09:24Z",
+      "score": 8,
+      "comment_count": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "agent",
+        "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51016956",
+      "hn_id": 51016956,
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "hn_url": "https://news.ycombinator.com/item?id=51016956",
+      "category": "AI",
+      "posted_at": "2026-12-23T01:25:08Z",
+      "fetched_at": "2026-12-23T06:09:24Z",
+      "score": 5,
+      "comment_count": 2,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI",
+        "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51017738",
+      "hn_id": 51017738,
+      "title": "CharAI: 2D character animation engine and AI agent skill",
+      "url": "https://github.com/riponcm/CharAI",
+      "hn_url": "https://news.ycombinator.com/item?id=51017738",
+      "category": "AI",
+      "posted_at": "2026-12-23T02:55:10Z",
+      "fetched_at": "2026-12-23T06:09:24Z",
+      "score": 6,
+      "comment_count": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai agent"
+      ],
+      "selection_hints": [
+        "AI",
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51007086",
       "hn_id": 51007086,
       "title": "GMAtari: An Atari Benchmark with Standardized Interface and Evaluation",
@@ -304,11 +343,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51007086",
       "category": "Other",
       "posted_at": "2026-12-22T14:20:21Z",
-      "fetched_at": "2026-12-22T23:13:52Z",
+      "fetched_at": "2026-12-23T06:09:24Z",
       "score": 4,
       "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "score_gain_24h_observed": 0,
+      "comment_gain_24h_observed": 0,
       "keywords": [],
       "selection_hints": [
         "evaluation",
@@ -368,9 +407,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-22T23:13:52Z",
-      "score": 2812,
-      "comment_count": 769,
+      "fetched_at": "2026-12-23T06:08:29Z",
+      "score": 2841,
+      "comment_count": 783,
       "score_gain_24h_observed": 377,
       "comment_gain_24h_observed": 86,
       "keywords": [
@@ -389,11 +428,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "category": "Other",
       "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-22T23:13:52Z",
-      "score": 1238,
-      "comment_count": 543,
-      "score_gain_24h_observed": 545,
-      "comment_gain_24h_observed": 237,
+      "fetched_at": "2026-12-23T06:09:24Z",
+      "score": 1269,
+      "comment_count": 567,
+      "score_gain_24h_observed": 576,
+      "comment_gain_24h_observed": 261,
       "keywords": [
         "ask hn"
       ],
@@ -403,27 +442,6 @@
       "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
     },
     {
-      "id": "HN-50960304",
-      "hn_id": 50960304,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
-      "category": "AI",
-      "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 827,
-      "comment_count": 828,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai research"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51008586",
       "hn_id": 51008586,
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -431,13 +449,34 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "category": "AI",
       "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-22T23:13:52Z",
-      "score": 1187,
-      "comment_count": 242,
+      "fetched_at": "2026-12-23T06:09:24Z",
+      "score": 1421,
+      "comment_count": 278,
+      "score_gain_24h_observed": 234,
+      "comment_gain_24h_observed": 36,
+      "keywords": [
+        "frontier ai"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50960304",
+      "hn_id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "category": "AI",
+      "posted_at": "2026-12-19T01:45:19Z",
+      "fetched_at": "2026-12-23T06:08:29Z",
+      "score": 827,
+      "comment_count": 829,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "frontier ai"
+        "ai research"
       ],
       "selection_hints": [
         "AI"
@@ -478,7 +517,9 @@
       "comment_count": 273,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "problem solving"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -492,8 +533,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50928360",
       "category": "Other",
       "posted_at": "2026-12-17T00:17:40Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 582,
+      "fetched_at": "2026-12-23T06:08:29Z",
+      "score": 583,
       "comment_count": 311,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -544,27 +585,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50914441",
-      "hn_id": 50914441,
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "hn_url": "https://news.ycombinator.com/item?id=50914441",
-      "category": "AI",
-      "posted_at": "2026-12-16T03:26:39Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 525,
-      "comment_count": 298,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "tech debt"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50997088",
       "hn_id": 50997088,
       "title": "Don't cancel your subscriptions, open-source your traces",
@@ -572,8 +592,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50997088",
       "category": "Security",
       "posted_at": "2026-12-21T20:45:25Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 812,
+      "fetched_at": "2026-12-23T06:08:29Z",
+      "score": 816,
       "comment_count": 6,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -706,6 +726,25 @@
       "snippet": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite,"
     },
     {
+      "id": "HN-51011848",
+      "hn_id": 51011848,
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "hn_url": "https://news.ycombinator.com/item?id=51011848",
+      "category": "AI",
+      "posted_at": "2026-12-22T19:28:08Z",
+      "fetched_at": "2026-12-23T06:09:24Z",
+      "score": 434,
+      "comment_count": 207,
+      "score_gain_24h_observed": 226,
+      "comment_gain_24h_observed": 160,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50925121",
       "hn_id": 50925121,
       "title": "Upcoming Critical PHP Security Release",
@@ -732,13 +771,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977135",
       "category": "Other",
       "posted_at": "2026-12-20T14:12:38Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
+      "fetched_at": "2026-12-23T06:08:29Z",
       "score": 184,
-      "comment_count": 425,
+      "comment_count": 427,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ask hn"
+        "ask hn",
+        "future ai"
       ],
       "selection_hints": [
         "AI"
@@ -753,9 +793,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984235",
       "category": "AI",
       "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 342,
-      "comment_count": 223,
+      "fetched_at": "2026-12-23T06:08:29Z",
+      "score": 343,
+      "comment_count": 224,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -801,46 +841,6 @@
       "keywords": [],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50922488",
-      "hn_id": 50922488,
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "hn_url": "https://news.ycombinator.com/item?id=50922488",
-      "category": "AI",
-      "posted_at": "2026-12-16T17:10:35Z",
-      "fetched_at": "2026-12-20T12:28:08Z",
-      "score": 170,
-      "comment_count": 281,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic techniques to force us into a state of shared vendor lock in - maybe we can finally break their grip - I just want to control my own devices. But I feel no glee at AI"
-    },
-    {
-      "id": "HN-50992330",
-      "hn_id": 50992330,
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "hn_url": "https://news.ycombinator.com/item?id=50992330",
-      "category": "OS",
-      "posted_at": "2026-12-21T15:50:02Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 331,
-      "comment_count": 101,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "agent"
       ],
       "snippet": ""
     }
