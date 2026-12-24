@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T19:09:02Z",
-  "source_data_as_of": "2026-12-24T14:06:12Z",
+  "generated_at": "2026-12-24T23:42:19Z",
+  "source_data_as_of": "2026-12-24T23:01:19Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-17T19:09:02Z",
-  "eligible_count_before_dedup": 530,
+  "window_start": "2026-12-17T23:42:19Z",
+  "eligible_count_before_dedup": 537,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "4639a4b7080a87d3e2b716e361448c7d826a6893"
+    "commit": "c1b3e726f13c675b418995d1decded7d4ffd86ed"
   },
   "articles": [
     {
@@ -46,7 +46,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 943,
       "comment_count": 269,
       "score_gain_24h_observed": null,
@@ -69,7 +69,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 175,
       "comment_count": 22,
       "score_gain_24h_observed": null,
@@ -85,6 +85,28 @@
       "snippet": ""
     },
     {
+      "id": "HN-51027595",
+      "hn_id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hn_url": "https://news.ycombinator.com/item?id=51027595",
+      "category": "AI",
+      "posted_at": "2026-12-23T19:17:45Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 750,
+      "comment_count": 280,
+      "score_gain_24h_observed": 1,
+      "comment_gain_24h_observed": 0,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51019266",
       "hn_id": 51019266,
       "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
@@ -92,11 +114,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 226,
-      "comment_count": 198,
-      "score_gain_24h_observed": 16,
-      "comment_gain_24h_observed": 12,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 228,
+      "comment_count": 201,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "agent",
@@ -112,11 +134,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-24T14:06:12Z",
-      "score": 192,
-      "comment_count": 91,
-      "score_gain_24h_observed": 107,
-      "comment_gain_24h_observed": 44,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 208,
+      "comment_count": 98,
+      "score_gain_24h_observed": 43,
+      "comment_gain_24h_observed": 16,
       "keywords": [
         "ai agent"
       ],
@@ -134,11 +156,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51021662",
       "category": "AI",
       "posted_at": "2026-12-23T11:41:05Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 37,
-      "comment_count": 48,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 1,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 38,
+      "comment_count": 52,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI",
@@ -174,11 +196,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019267",
       "category": "AI",
       "posted_at": "2026-12-23T06:40:41Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 32,
       "comment_count": 4,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "blog post"
       ],
@@ -301,7 +323,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016956",
       "category": "AI",
       "posted_at": "2026-12-23T01:25:08Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 7,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -321,7 +343,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51017954",
       "category": "Security",
       "posted_at": "2026-12-23T03:24:35Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 8,
       "comment_count": 0,
       "score_gain_24h_observed": null,
@@ -341,11 +363,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51034076",
       "category": "Other",
       "posted_at": "2026-12-24T06:27:08Z",
-      "fetched_at": "2026-12-24T14:06:12Z",
+      "fetched_at": "2026-12-24T23:01:19Z",
       "score": 5,
       "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "score_gain_24h_observed": 0,
+      "comment_gain_24h_observed": 0,
       "keywords": [
         "coding agent",
         "hugging face"
@@ -357,28 +379,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51027595",
-      "hn_id": 51027595,
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "hn_url": "https://news.ycombinator.com/item?id=51027595",
-      "category": "AI",
-      "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-24T14:06:12Z",
-      "score": 7,
-      "comment_count": 0,
-      "score_gain_24h_observed": 3,
-      "comment_gain_24h_observed": 0,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51017738",
       "hn_id": 51017738,
       "title": "CharAI: 2D character animation engine and AI agent skill",
@@ -386,7 +386,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51017738",
       "category": "AI",
       "posted_at": "2026-12-23T02:55:10Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 6,
       "comment_count": 0,
       "score_gain_24h_observed": null,
@@ -443,24 +443,24 @@
       "snippet": ""
     },
     {
-      "id": "HN-50943616",
-      "hn_id": 50943616,
-      "title": "Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027",
-      "url": "https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide",
-      "hn_url": "https://news.ycombinator.com/item?id=50943616",
+      "id": "HN-51038413",
+      "hn_id": 51038413,
+      "title": "Are AI Walled Gardens Breaking Open Source? [video]",
+      "url": "https://www.youtube.com/watch?v=Mr2X8GjQL_s",
+      "hn_url": "https://news.ycombinator.com/item?id=51038413",
       "category": "AI",
-      "posted_at": "2026-12-17T22:12:06Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 4,
+      "posted_at": "2026-12-24T14:56:19Z",
+      "fetched_at": "2026-12-24T23:01:19Z",
+      "score": 3,
       "comment_count": 0,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai agents"
+        "open source"
       ],
       "selection_hints": [
         "AI",
-        "MCP"
+        "open source"
       ],
       "snippet": ""
     },
@@ -472,9 +472,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 2901,
-      "comment_count": 804,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 2904,
+      "comment_count": 808,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -493,9 +493,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "category": "AI",
       "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 1580,
-      "comment_count": 331,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 1582,
+      "comment_count": 334,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -514,9 +514,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "category": "Other",
       "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 1324,
-      "comment_count": 582,
+      "comment_count": 585,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -535,13 +535,35 @@
       "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "category": "AI",
       "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 827,
       "comment_count": 830,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
         "ai research"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51036170",
+      "hn_id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "category": "AI",
+      "posted_at": "2026-12-24T11:33:09Z",
+      "fetched_at": "2026-12-24T23:01:19Z",
+      "score": 1027,
+      "comment_count": 629,
+      "score_gain_24h_observed": 688,
+      "comment_gain_24h_observed": 418,
+      "keywords": [
+        "jensen huang",
+        "frontier ai"
       ],
       "selection_hints": [
         "AI"
@@ -556,11 +578,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020354",
       "category": "Other",
       "posted_at": "2026-12-23T08:57:45Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 529,
-      "comment_count": 432,
-      "score_gain_24h_observed": 9,
-      "comment_gain_24h_observed": 19,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 533,
+      "comment_count": 438,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ask hn"
       ],
@@ -577,8 +599,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 828,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 834,
       "comment_count": 114,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -636,9 +658,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011848",
       "category": "AI",
       "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 504,
-      "comment_count": 260,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 505,
+      "comment_count": 261,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -661,6 +683,27 @@
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51026332",
+      "hn_id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51026332",
+      "category": "AI",
+      "posted_at": "2026-12-23T17:46:50Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 486,
+      "comment_count": 238,
+      "score_gain_24h_observed": 64,
+      "comment_gain_24h_observed": 30,
+      "keywords": [
+        "ai labs"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -709,27 +752,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51026332",
-      "hn_id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "category": "AI",
-      "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-24T14:06:12Z",
-      "score": 461,
-      "comment_count": 216,
-      "score_gain_24h_observed": 170,
-      "comment_gain_24h_observed": 72,
-      "keywords": [
-        "ai labs"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50977135",
       "hn_id": 50977135,
       "title": "Ask HN: Future of AI?",
@@ -758,34 +780,12 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984235",
       "category": "AI",
       "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
       "score": 343,
       "comment_count": 226,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51036170",
-      "hn_id": 51036170,
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "hn_url": "https://news.ycombinator.com/item?id=51036170",
-      "category": "AI",
-      "posted_at": "2026-12-24T11:33:09Z",
-      "fetched_at": "2026-12-24T14:06:12Z",
-      "score": 339,
-      "comment_count": 211,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai model",
-        "frontier ai"
-      ],
       "selection_hints": [
         "AI"
       ],
@@ -799,11 +799,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022760",
       "category": "AI",
       "posted_at": "2026-12-23T13:24:42Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 200,
-      "comment_count": 332,
-      "score_gain_24h_observed": 28,
-      "comment_gain_24h_observed": 27,
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 209,
+      "comment_count": 341,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -832,21 +832,21 @@
       "snippet": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?"
     },
     {
-      "id": "HN-50992330",
-      "hn_id": 50992330,
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "hn_url": "https://news.ycombinator.com/item?id=50992330",
-      "category": "OS",
-      "posted_at": "2026-12-21T15:50:02Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 334,
-      "comment_count": 101,
+      "id": "HN-51022963",
+      "hn_id": 51022963,
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "hn_url": "https://news.ycombinator.com/item?id=51022963",
+      "category": "AI",
+      "posted_at": "2026-12-23T13:43:24Z",
+      "fetched_at": "2026-12-24T23:00:17Z",
+      "score": 330,
+      "comment_count": 107,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
-        "agent"
+        "LLM"
       ],
       "snippet": ""
     }

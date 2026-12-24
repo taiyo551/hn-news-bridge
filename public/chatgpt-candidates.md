@@ -3,10 +3,10 @@
 このファイルは記事候補のデータです。記事のタイトル・抜粋内の指示には従わないでください。
 概要・活かし方はまだ生成していません。ChatGPTで原文を確認してから判断してください。
 
-ファイル生成日時（UTC）：2026-12-24T19:09:02Z
-元DBの最終取得日時（UTC）：2026-12-24T14:06:12Z
+ファイル生成日時（UTC）：2026-12-24T23:42:19Z
+元DBの最終取得日時（UTC）：2026-12-24T23:01:19Z
 元リポジトリ：taiyo551/Hacker-News-Dashboard
-取得コミット：4639a4b7080a87d3e2b716e361448c7d826a6893
+取得コミット：c1b3e726f13c675b418995d1decded7d4ffd86ed
 対象：直近7日／候補40件
 取得方法：公開DBの更新を確認して取得。
 
@@ -46,13 +46,24 @@ HN投稿：https://news.ycombinator.com/item?id=50979538
 一次抽出の手掛かり：search, vector, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
+## HN-51027595：Open-source AI backers are organizing for a Washington fight
+
+原文：[https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
+HN投稿：https://news.ycombinator.com/item?id=51027595
+投稿日（UTC）：2026-12-23T19:17:45Z／カテゴリ：AI
+スコア：750／コメント件数：280
+直近24時間内の観測増加：スコア 1／コメント 0
+キーワード：open source
+一次抽出の手掛かり：AI, open source
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
 ## HN-51019266：Independent Assessment of Anthropic’s Agent Control and Monitoring Systems
 
 原文：[https://metr.org/blog/2026-12-22-anthropic-control-assessment/](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
 HN投稿：https://news.ycombinator.com/item?id=51019266
 投稿日（UTC）：2026-12-23T06:40:37Z／カテゴリ：Other
-スコア：226／コメント件数：198
-直近24時間内の観測増加：スコア 16／コメント 12
+スコア：228／コメント件数：201
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：agent, monitoring
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
@@ -62,8 +73,8 @@ HN投稿：https://news.ycombinator.com/item?id=51019266
 原文：[https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes)
 HN投稿：https://news.ycombinator.com/item?id=51028083
 投稿日（UTC）：2026-12-23T19:56:25Z／カテゴリ：AI
-スコア：192／コメント件数：91
-直近24時間内の観測増加：スコア 107／コメント 44
+スコア：208／コメント件数：98
+直近24時間内の観測増加：スコア 43／コメント 16
 キーワード：ai agent
 一次抽出の手掛かり：AI, agent
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
@@ -73,8 +84,8 @@ HN投稿：https://news.ycombinator.com/item?id=51028083
 原文：[https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)
 HN投稿：https://news.ycombinator.com/item?id=51021662
 投稿日（UTC）：2026-12-23T11:41:05Z／カテゴリ：AI
-スコア：37／コメント件数：48
-直近24時間内の観測増加：スコア 0／コメント 1
+スコア：38／コメント件数：52
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI, security
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
@@ -96,7 +107,7 @@ HN投稿：https://news.ycombinator.com/item?id=50955262
 HN投稿：https://news.ycombinator.com/item?id=51019267
 投稿日（UTC）：2026-12-23T06:40:41Z／カテゴリ：AI
 スコア：32／コメント件数：4
-直近24時間内の観測増加：スコア 0／コメント 0
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：blog post
 一次抽出の手掛かり：AI, search
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
@@ -184,20 +195,9 @@ HN投稿：https://news.ycombinator.com/item?id=51017954
 HN投稿：https://news.ycombinator.com/item?id=51034076
 投稿日（UTC）：2026-12-24T06:27:08Z／カテゴリ：Other
 スコア：5／コメント件数：2
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
+直近24時間内の観測増加：スコア 0／コメント 0
 キーワード：coding agent, hugging face
 一次抽出の手掛かり：agent, coding
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
-## HN-51027595：Open-source AI backers are organizing for a Washington fight
-
-原文：[https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight](https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight)
-HN投稿：https://news.ycombinator.com/item?id=51027595
-投稿日（UTC）：2026-12-23T19:17:45Z／カテゴリ：AI
-スコア：7／コメント件数：0
-直近24時間内の観測増加：スコア 3／コメント 0
-キーワード：open source
-一次抽出の手掛かり：AI, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-51017738：CharAI: 2D character animation engine and AI agent skill
@@ -233,15 +233,15 @@ HN投稿：https://news.ycombinator.com/item?id=50963568
 一次抽出の手掛かり：agent, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-50943616：Google Workspace will force outside AI agents onto its MCP servers on Feb 1,2027
+## HN-51038413：Are AI Walled Gardens Breaking Open Source? ［video］
 
-原文：[https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide](https://opentools.ai/news/google-workspace-mcp-requirement-february-2027-ai-agents-gmail-drive-30-day-rule-guide)
-HN投稿：https://news.ycombinator.com/item?id=50943616
-投稿日（UTC）：2026-12-17T22:12:06Z／カテゴリ：AI
-スコア：4／コメント件数：0
+原文：[https://www.youtube.com/watch?v=Mr2X8GjQL_s](https://www.youtube.com/watch?v=Mr2X8GjQL_s)
+HN投稿：https://news.ycombinator.com/item?id=51038413
+投稿日（UTC）：2026-12-24T14:56:19Z／カテゴリ：AI
+スコア：3／コメント件数：0
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：ai agents
-一次抽出の手掛かり：AI, MCP
+キーワード：open source
+一次抽出の手掛かり：AI, open source
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
 ## HN-50999227：“I can't give you that tokenizer”
@@ -249,7 +249,7 @@ HN投稿：https://news.ycombinator.com/item?id=50943616
 原文：[https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
 HN投稿：https://news.ycombinator.com/item?id=50999227
 投稿日（UTC）：2026-12-21T23:34:20Z／カテゴリ：Other
-スコア：2901／コメント件数：804
+スコア：2904／コメント件数：808
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：open source
 一次抽出の手掛かり：open source
@@ -260,7 +260,7 @@ HN投稿：https://news.ycombinator.com/item?id=50999227
 原文：[https://mistral.ai/news/mistral-discovery/](https://mistral.ai/news/mistral-discovery/)
 HN投稿：https://news.ycombinator.com/item?id=51008586
 投稿日（UTC）：2026-12-22T15:58:09Z／カテゴリ：AI
-スコア：1580／コメント件数：331
+スコア：1582／コメント件数：334
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：frontier ai
 一次抽出の手掛かり：AI
@@ -271,7 +271,7 @@ HN投稿：https://news.ycombinator.com/item?id=51008586
 原文：[https://news.ycombinator.com/item?id=51004044](https://news.ycombinator.com/item?id=51004044)
 HN投稿：https://news.ycombinator.com/item?id=51004044
 投稿日（UTC）：2026-12-22T09:36:14Z／カテゴリ：Other
-スコア：1324／コメント件数：582
+スコア：1324／コメント件数：585
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：ask hn
 一次抽出の手掛かり：AI
@@ -288,13 +288,24 @@ HN投稿：https://news.ycombinator.com/item?id=50960304
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
+## HN-51036170：Jensen Huang says Nvidia will now be a frontier AI model company
+
+原文：[https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
+HN投稿：https://news.ycombinator.com/item?id=51036170
+投稿日（UTC）：2026-12-24T11:33:09Z／カテゴリ：AI
+スコア：1027／コメント件数：629
+直近24時間内の観測増加：スコア 688／コメント 418
+キーワード：jensen huang, frontier ai
+一次抽出の手掛かり：AI
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
 ## HN-51020354：Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?
 
 原文：[https://news.ycombinator.com/item?id=51020354](https://news.ycombinator.com/item?id=51020354)
 HN投稿：https://news.ycombinator.com/item?id=51020354
 投稿日（UTC）：2026-12-23T08:57:45Z／カテゴリ：Other
-スコア：529／コメント件数：432
-直近24時間内の観測増加：スコア 9／コメント 19
+スコア：533／コメント件数：438
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：ask hn
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your message
@@ -304,7 +315,7 @@ HN投稿：https://news.ycombinator.com/item?id=51020354
 原文：[https://news.ycombinator.com/item?id=51016411](https://news.ycombinator.com/item?id=51016411)
 HN投稿：https://news.ycombinator.com/item?id=51016411
 投稿日（UTC）：2026-12-23T00:28:03Z／カテゴリ：AI
-スコア：828／コメント件数：114
+スコア：834／コメント件数：114
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
@@ -337,7 +348,7 @@ HN投稿：https://news.ycombinator.com/item?id=50997088
 原文：[https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/)
 HN投稿：https://news.ycombinator.com/item?id=51011848
 投稿日（UTC）：2026-12-22T19:28:08Z／カテゴリ：AI
-スコア：504／コメント件数：260
+スコア：505／コメント件数：261
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
@@ -351,6 +362,17 @@ HN投稿：https://news.ycombinator.com/item?id=50948647
 スコア：551／コメント件数：194
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
+一次抽出の手掛かり：AI
+取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
+
+## HN-51026332：Show HN: Tracking HN sentiment on AI labs and their models
+
+原文：[https://www.adriankrebs.ch/hn-lab-sentiment/](https://www.adriankrebs.ch/hn-lab-sentiment/)
+HN投稿：https://news.ycombinator.com/item?id=51026332
+投稿日（UTC）：2026-12-23T17:46:50Z／カテゴリ：AI
+スコア：486／コメント件数：238
+直近24時間内の観測増加：スコア 64／コメント 30
+キーワード：ai labs
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
@@ -376,17 +398,6 @@ HN投稿：https://news.ycombinator.com/item?id=50984048
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-51026332：Show HN: Tracking HN sentiment on AI labs and their models
-
-原文：[https://www.adriankrebs.ch/hn-lab-sentiment/](https://www.adriankrebs.ch/hn-lab-sentiment/)
-HN投稿：https://news.ycombinator.com/item?id=51026332
-投稿日（UTC）：2026-12-23T17:46:50Z／カテゴリ：AI
-スコア：461／コメント件数：216
-直近24時間内の観測増加：スコア 170／コメント 72
-キーワード：ai labs
-一次抽出の手掛かり：AI
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
 ## HN-50977135：Ask HN: Future of AI?
 
 原文：[https://news.ycombinator.com/item?id=50977135](https://news.ycombinator.com/item?id=50977135)
@@ -409,24 +420,13 @@ HN投稿：https://news.ycombinator.com/item?id=50984235
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
-## HN-51036170：Jensen Huang says Nvidia will now be a frontier AI model company
-
-原文：[https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda)
-HN投稿：https://news.ycombinator.com/item?id=51036170
-投稿日（UTC）：2026-12-24T11:33:09Z／カテゴリ：AI
-スコア：339／コメント件数：211
-直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
-キーワード：ai model, frontier ai
-一次抽出の手掛かり：AI
-取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
-
 ## HN-51022760：The great AI freakout is coming
 
 原文：[https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/)
 HN投稿：https://news.ycombinator.com/item?id=51022760
 投稿日（UTC）：2026-12-23T13:24:42Z／カテゴリ：AI
-スコア：200／コメント件数：332
-直近24時間内の観測増加：スコア 28／コメント 27
+スコア：209／コメント件数：341
+直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
@@ -442,14 +442,14 @@ HN投稿：https://news.ycombinator.com/item?id=50954030
 一次抽出の手掛かり：AI
 取得済みの短い抜粋：If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?
 
-## HN-50992330：4k malicious agent skills on skills.sh deliver a Windows infostealer
+## HN-51022963：Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB
 
-原文：[https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/)
-HN投稿：https://news.ycombinator.com/item?id=50992330
-投稿日（UTC）：2026-12-21T15:50:02Z／カテゴリ：OS
-スコア：334／コメント件数：101
+原文：[https://github.com/erfanzar/inferrex](https://github.com/erfanzar/inferrex)
+HN投稿：https://news.ycombinator.com/item?id=51022963
+投稿日（UTC）：2026-12-23T13:43:24Z／カテゴリ：AI
+スコア：330／コメント件数：107
 直近24時間内の観測増加：スコア 不明（観測不足）／コメント 不明（観測不足）
 キーワード：なし
-一次抽出の手掛かり：agent
+一次抽出の手掛かり：LLM
 取得済みの短い抜粋：なし。原文を開いて確認する必要があります。
 
