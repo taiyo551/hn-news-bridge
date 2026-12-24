@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T03:38:15Z",
-  "source_data_as_of": "2026-12-23T23:06:09Z",
+  "generated_at": "2026-12-24T11:52:11Z",
+  "source_data_as_of": "2026-12-24T06:16:31Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-17T03:38:15Z",
+  "window_start": "2026-12-17T11:52:11Z",
   "eligible_count_before_dedup": 535,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "e38be3bbc91217909590406d8a3a2b0a46e5c4d3"
+    "commit": "d9ceeb4502a70c12327d647b9a8e2dbe28879562"
   },
   "articles": [
     {
@@ -46,8 +46,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
-      "score": 941,
+      "fetched_at": "2026-12-24T06:15:32Z",
+      "score": 943,
       "comment_count": 267,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -69,7 +69,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 175,
       "comment_count": 22,
       "score_gain_24h_observed": null,
@@ -92,11 +92,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
-      "score": 199,
-      "comment_count": 170,
-      "score_gain_24h_observed": 37,
-      "comment_gain_24h_observed": 42,
+      "fetched_at": "2026-12-24T06:16:31Z",
+      "score": 215,
+      "comment_count": 182,
+      "score_gain_24h_observed": 53,
+      "comment_gain_24h_observed": 54,
       "keywords": [],
       "selection_hints": [
         "agent",
@@ -112,11 +112,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
-      "score": 85,
-      "comment_count": 47,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-24T06:16:31Z",
+      "score": 149,
+      "comment_count": 75,
+      "score_gain_24h_observed": 64,
+      "comment_gain_24h_observed": 28,
       "keywords": [
         "ai agent"
       ],
@@ -134,11 +134,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51021662",
       "category": "AI",
       "posted_at": "2026-12-23T11:41:05Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
+      "fetched_at": "2026-12-24T06:16:31Z",
       "score": 37,
-      "comment_count": 47,
+      "comment_count": 48,
       "score_gain_24h_observed": 2,
-      "comment_gain_24h_observed": 10,
+      "comment_gain_24h_observed": 11,
       "keywords": [],
       "selection_hints": [
         "AI",
@@ -174,7 +174,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019267",
       "category": "AI",
       "posted_at": "2026-12-23T06:40:41Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
+      "fetched_at": "2026-12-24T06:16:31Z",
       "score": 31,
       "comment_count": 4,
       "score_gain_24h_observed": 1,
@@ -202,8 +202,7 @@
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "open source",
-        "source projects"
+        "open source"
       ],
       "selection_hints": [
         "AI",
@@ -294,26 +293,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-50932128",
-      "hn_id": 50932128,
-      "title": "Meta bringing AI token budgets in January to rein in costs",
-      "url": "https://www.reuters.com/technology/meta-bringing-ai-token-budgets-january-rein-costs-information-reports-2026-12-16/",
-      "hn_url": "https://news.ycombinator.com/item?id=50932128",
-      "category": "AI",
-      "posted_at": "2026-12-17T07:19:19Z",
-      "fetched_at": "2026-12-19T05:21:28Z",
-      "score": 9,
-      "comment_count": 1,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "token"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51016956",
       "hn_id": 51016956,
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
@@ -321,10 +300,10 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016956",
       "category": "AI",
       "posted_at": "2026-12-23T01:25:08Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 7,
       "comment_count": 2,
-      "score_gain_24h_observed": 2,
+      "score_gain_24h_observed": 0,
       "comment_gain_24h_observed": 0,
       "keywords": [],
       "selection_hints": [
@@ -341,7 +320,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51017954",
       "category": "Security",
       "posted_at": "2026-12-23T03:24:35Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 8,
       "comment_count": 0,
       "score_gain_24h_observed": 0,
@@ -354,6 +333,28 @@
       "snippet": ""
     },
     {
+      "id": "HN-51027595",
+      "hn_id": 51027595,
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "hn_url": "https://news.ycombinator.com/item?id=51027595",
+      "category": "AI",
+      "posted_at": "2026-12-23T19:17:45Z",
+      "fetched_at": "2026-12-24T06:16:31Z",
+      "score": 6,
+      "comment_count": 0,
+      "score_gain_24h_observed": 2,
+      "comment_gain_24h_observed": 0,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51017738",
       "hn_id": 51017738,
       "title": "CharAI: 2D character animation engine and AI agent skill",
@@ -361,7 +362,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51017738",
       "category": "AI",
       "posted_at": "2026-12-23T02:55:10Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 6,
       "comment_count": 0,
       "score_gain_24h_observed": 0,
@@ -383,11 +384,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51007086",
       "category": "Other",
       "posted_at": "2026-12-22T14:20:21Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 4,
       "comment_count": 2,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "evaluation",
@@ -413,28 +414,6 @@
       ],
       "selection_hints": [
         "agent",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51027595",
-      "hn_id": 51027595,
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "hn_url": "https://news.ycombinator.com/item?id=51027595",
-      "category": "AI",
-      "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
-      "score": 4,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "AI",
         "open source"
       ],
       "snippet": ""
@@ -469,8 +448,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
-      "score": 2892,
+      "fetched_at": "2026-12-24T06:15:32Z",
+      "score": 2898,
       "comment_count": 801,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -483,27 +462,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51008586",
-      "hn_id": 51008586,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "hn_url": "https://news.ycombinator.com/item?id=51008586",
-      "category": "AI",
-      "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
-      "score": 1562,
-      "comment_count": 327,
-      "score_gain_24h_observed": 106,
-      "comment_gain_24h_observed": 37,
-      "keywords": [
-        "frontier ai"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51004044",
       "hn_id": 51004044,
       "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
@@ -511,9 +469,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "category": "Other",
       "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
-      "score": 1310,
-      "comment_count": 577,
+      "fetched_at": "2026-12-24T06:15:32Z",
+      "score": 1317,
+      "comment_count": 579,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -525,6 +483,27 @@
       "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
     },
     {
+      "id": "HN-51008586",
+      "hn_id": 51008586,
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "hn_url": "https://news.ycombinator.com/item?id=51008586",
+      "category": "AI",
+      "posted_at": "2026-12-22T15:58:09Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
+      "score": 1566,
+      "comment_count": 328,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "frontier ai"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50960304",
       "hn_id": 50960304,
       "title": "Expanding our safeguards on AI research",
@@ -532,9 +511,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "category": "AI",
       "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 827,
-      "comment_count": 829,
+      "comment_count": 830,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -553,14 +532,13 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020354",
       "category": "Other",
       "posted_at": "2026-12-23T08:57:45Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
-      "score": 512,
-      "comment_count": 410,
-      "score_gain_24h_observed": 267,
-      "comment_gain_24h_observed": 253,
+      "fetched_at": "2026-12-24T06:16:31Z",
+      "score": 521,
+      "comment_count": 429,
+      "score_gain_24h_observed": 276,
+      "comment_gain_24h_observed": 272,
       "keywords": [
-        "ask hn",
-        "hn ai"
+        "ask hn"
       ],
       "selection_hints": [
         "AI"
@@ -575,11 +553,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
-      "score": 806,
-      "comment_count": 105,
-      "score_gain_24h_observed": 465,
-      "comment_gain_24h_observed": 73,
+      "fetched_at": "2026-12-24T06:15:32Z",
+      "score": 819,
+      "comment_count": 108,
+      "score_gain_24h_observed": 166,
+      "comment_gain_24h_observed": 34,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -627,6 +605,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-51011848",
+      "hn_id": 51011848,
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "hn_url": "https://news.ycombinator.com/item?id=51011848",
+      "category": "AI",
+      "posted_at": "2026-12-22T19:28:08Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
+      "score": 498,
+      "comment_count": 259,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50948647",
       "hn_id": 50948647,
       "title": "Lies, damned lies, and AI benchmarks",
@@ -639,25 +636,6 @@
       "comment_count": 194,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51011848",
-      "hn_id": 51011848,
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "hn_url": "https://news.ycombinator.com/item?id=51011848",
-      "category": "AI",
-      "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
-      "score": 488,
-      "comment_count": 256,
-      "score_gain_24h_observed": 28,
-      "comment_gain_24h_observed": 21,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -733,7 +711,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977135",
       "category": "Other",
       "posted_at": "2026-12-20T14:12:38Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 185,
       "comment_count": 427,
       "score_gain_24h_observed": null,
@@ -747,6 +725,27 @@
       "snippet": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?"
     },
     {
+      "id": "HN-51026332",
+      "hn_id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51026332",
+      "category": "AI",
+      "posted_at": "2026-12-23T17:46:50Z",
+      "fetched_at": "2026-12-24T06:16:31Z",
+      "score": 397,
+      "comment_count": 186,
+      "score_gain_24h_observed": 106,
+      "comment_gain_24h_observed": 42,
+      "keywords": [
+        "ai labs"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50984235",
       "hn_id": 50984235,
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
@@ -754,11 +753,30 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984235",
       "category": "AI",
       "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 343,
       "comment_count": 226,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51022760",
+      "hn_id": 51022760,
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "hn_url": "https://news.ycombinator.com/item?id=51022760",
+      "category": "AI",
+      "posted_at": "2026-12-23T13:24:42Z",
+      "fetched_at": "2026-12-24T06:16:31Z",
+      "score": 194,
+      "comment_count": 322,
+      "score_gain_24h_observed": 28,
+      "comment_gain_24h_observed": 27,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -787,46 +805,6 @@
       "snippet": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?"
     },
     {
-      "id": "HN-51022760",
-      "hn_id": 51022760,
-      "title": "The great AI freakout is coming",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "hn_url": "https://news.ycombinator.com/item?id=51022760",
-      "category": "AI",
-      "posted_at": "2026-12-23T13:24:42Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
-      "score": 166,
-      "comment_count": 295,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51026332",
-      "hn_id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "category": "AI",
-      "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-23T23:06:09Z",
-      "score": 291,
-      "comment_count": 144,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai labs"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50992330",
       "hn_id": 50992330,
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
@@ -834,7 +812,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50992330",
       "category": "OS",
       "posted_at": "2026-12-21T15:50:02Z",
-      "fetched_at": "2026-12-23T23:05:14Z",
+      "fetched_at": "2026-12-24T06:15:32Z",
       "score": 334,
       "comment_count": 101,
       "score_gain_24h_observed": null,
@@ -842,6 +820,27 @@
       "keywords": [],
       "selection_hints": [
         "agent"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50947359",
+      "hn_id": 50947359,
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "hn_url": "https://news.ycombinator.com/item?id=50947359",
+      "category": "Security",
+      "posted_at": "2026-12-18T05:30:04Z",
+      "fetched_at": "2026-12-22T14:12:31Z",
+      "score": 302,
+      "comment_count": 129,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
       ],
       "snippet": ""
     }
