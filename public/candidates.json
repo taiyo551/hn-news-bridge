@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T11:52:11Z",
-  "source_data_as_of": "2026-12-24T06:16:31Z",
+  "generated_at": "2026-12-24T19:09:02Z",
+  "source_data_as_of": "2026-12-24T14:06:12Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-17T11:52:11Z",
-  "eligible_count_before_dedup": 535,
+  "window_start": "2026-12-17T19:09:02Z",
+  "eligible_count_before_dedup": 530,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "d9ceeb4502a70c12327d647b9a8e2dbe28879562"
+    "commit": "4639a4b7080a87d3e2b716e361448c7d826a6893"
   },
   "articles": [
     {
@@ -46,9 +46,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 943,
-      "comment_count": 267,
+      "comment_count": 269,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -69,7 +69,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 175,
       "comment_count": 22,
       "score_gain_24h_observed": null,
@@ -92,11 +92,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
-      "score": 215,
-      "comment_count": 182,
-      "score_gain_24h_observed": 53,
-      "comment_gain_24h_observed": 54,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 226,
+      "comment_count": 198,
+      "score_gain_24h_observed": 16,
+      "comment_gain_24h_observed": 12,
       "keywords": [],
       "selection_hints": [
         "agent",
@@ -112,11 +112,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
-      "score": 149,
-      "comment_count": 75,
-      "score_gain_24h_observed": 64,
-      "comment_gain_24h_observed": 28,
+      "fetched_at": "2026-12-24T14:06:12Z",
+      "score": 192,
+      "comment_count": 91,
+      "score_gain_24h_observed": 107,
+      "comment_gain_24h_observed": 44,
       "keywords": [
         "ai agent"
       ],
@@ -134,11 +134,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51021662",
       "category": "AI",
       "posted_at": "2026-12-23T11:41:05Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 37,
       "comment_count": 48,
-      "score_gain_24h_observed": 2,
-      "comment_gain_24h_observed": 11,
+      "score_gain_24h_observed": 0,
+      "comment_gain_24h_observed": 1,
       "keywords": [],
       "selection_hints": [
         "AI",
@@ -174,10 +174,10 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019267",
       "category": "AI",
       "posted_at": "2026-12-23T06:40:41Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
-      "score": 31,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 32,
       "comment_count": 4,
-      "score_gain_24h_observed": 1,
+      "score_gain_24h_observed": 0,
       "comment_gain_24h_observed": 0,
       "keywords": [
         "blog post"
@@ -202,7 +202,8 @@
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "open source"
+        "open source",
+        "source projects"
       ],
       "selection_hints": [
         "AI",
@@ -300,11 +301,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016956",
       "category": "AI",
       "posted_at": "2026-12-23T01:25:08Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 7,
       "comment_count": 2,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI",
@@ -320,15 +321,38 @@
       "hn_url": "https://news.ycombinator.com/item?id=51017954",
       "category": "Security",
       "posted_at": "2026-12-23T03:24:35Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 8,
       "comment_count": 0,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "agent",
         "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51034076",
+      "hn_id": 51034076,
+      "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
+      "url": "https://quesma.com/blog/gguf-backdoor/",
+      "hn_url": "https://news.ycombinator.com/item?id=51034076",
+      "category": "Other",
+      "posted_at": "2026-12-24T06:27:08Z",
+      "fetched_at": "2026-12-24T14:06:12Z",
+      "score": 5,
+      "comment_count": 2,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "coding agent",
+        "hugging face"
+      ],
+      "selection_hints": [
+        "agent",
+        "coding"
       ],
       "snippet": ""
     },
@@ -340,10 +364,10 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "category": "AI",
       "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
-      "score": 6,
+      "fetched_at": "2026-12-24T14:06:12Z",
+      "score": 7,
       "comment_count": 0,
-      "score_gain_24h_observed": 2,
+      "score_gain_24h_observed": 3,
       "comment_gain_24h_observed": 0,
       "keywords": [
         "open source"
@@ -362,11 +386,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51017738",
       "category": "AI",
       "posted_at": "2026-12-23T02:55:10Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 6,
       "comment_count": 0,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ai agent"
       ],
@@ -384,7 +408,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51007086",
       "category": "Other",
       "posted_at": "2026-12-22T14:20:21Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 4,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -448,9 +472,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
-      "score": 2898,
-      "comment_count": 801,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 2901,
+      "comment_count": 804,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -462,27 +486,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51004044",
-      "hn_id": 51004044,
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "hn_url": "https://news.ycombinator.com/item?id=51004044",
-      "category": "Other",
-      "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
-      "score": 1317,
-      "comment_count": 579,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
-    },
-    {
       "id": "HN-51008586",
       "hn_id": 51008586,
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -490,9 +493,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "category": "AI",
       "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
-      "score": 1566,
-      "comment_count": 328,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 1580,
+      "comment_count": 331,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -504,6 +507,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51004044",
+      "hn_id": 51004044,
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "hn_url": "https://news.ycombinator.com/item?id=51004044",
+      "category": "Other",
+      "posted_at": "2026-12-22T09:36:14Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 1324,
+      "comment_count": 582,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ask hn"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
+    },
+    {
       "id": "HN-50960304",
       "hn_id": 50960304,
       "title": "Expanding our safeguards on AI research",
@@ -511,7 +535,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50960304",
       "category": "AI",
       "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 827,
       "comment_count": 830,
       "score_gain_24h_observed": null,
@@ -532,11 +556,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020354",
       "category": "Other",
       "posted_at": "2026-12-23T08:57:45Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
-      "score": 521,
-      "comment_count": 429,
-      "score_gain_24h_observed": 276,
-      "comment_gain_24h_observed": 272,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 529,
+      "comment_count": 432,
+      "score_gain_24h_observed": 9,
+      "comment_gain_24h_observed": 19,
       "keywords": [
         "ask hn"
       ],
@@ -553,11 +577,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
-      "score": 819,
-      "comment_count": 108,
-      "score_gain_24h_observed": 166,
-      "comment_gain_24h_observed": 34,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 828,
+      "comment_count": 114,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -612,9 +636,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011848",
       "category": "AI",
       "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
-      "score": 498,
-      "comment_count": 259,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 504,
+      "comment_count": 260,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -634,25 +658,6 @@
       "fetched_at": "2026-12-22T23:12:54Z",
       "score": 551,
       "comment_count": 194,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50935626",
-      "hn_id": 50935626,
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "hn_url": "https://news.ycombinator.com/item?id=50935626",
-      "category": "AI",
-      "posted_at": "2026-12-17T13:40:46Z",
-      "fetched_at": "2026-12-22T23:12:54Z",
-      "score": 185,
-      "comment_count": 524,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -704,6 +709,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51026332",
+      "hn_id": 51026332,
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51026332",
+      "category": "AI",
+      "posted_at": "2026-12-23T17:46:50Z",
+      "fetched_at": "2026-12-24T14:06:12Z",
+      "score": 461,
+      "comment_count": 216,
+      "score_gain_24h_observed": 170,
+      "comment_gain_24h_observed": 72,
+      "keywords": [
+        "ai labs"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-50977135",
       "hn_id": 50977135,
       "title": "Ask HN: Future of AI?",
@@ -711,7 +737,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50977135",
       "category": "Other",
       "posted_at": "2026-12-20T14:12:38Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 185,
       "comment_count": 427,
       "score_gain_24h_observed": null,
@@ -725,27 +751,6 @@
       "snippet": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?"
     },
     {
-      "id": "HN-51026332",
-      "hn_id": 51026332,
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51026332",
-      "category": "AI",
-      "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
-      "score": 397,
-      "comment_count": 186,
-      "score_gain_24h_observed": 106,
-      "comment_gain_24h_observed": 42,
-      "keywords": [
-        "ai labs"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-50984235",
       "hn_id": 50984235,
       "title": "EY study finds AI value is lost where work hasn’t been redesigned",
@@ -753,12 +758,34 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984235",
       "category": "AI",
       "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 343,
       "comment_count": 226,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51036170",
+      "hn_id": 51036170,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "hn_url": "https://news.ycombinator.com/item?id=51036170",
+      "category": "AI",
+      "posted_at": "2026-12-24T11:33:09Z",
+      "fetched_at": "2026-12-24T14:06:12Z",
+      "score": 339,
+      "comment_count": 211,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai model",
+        "frontier ai"
+      ],
       "selection_hints": [
         "AI"
       ],
@@ -772,9 +799,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022760",
       "category": "AI",
       "posted_at": "2026-12-23T13:24:42Z",
-      "fetched_at": "2026-12-24T06:16:31Z",
-      "score": 194,
-      "comment_count": 322,
+      "fetched_at": "2026-12-24T14:05:00Z",
+      "score": 200,
+      "comment_count": 332,
       "score_gain_24h_observed": 28,
       "comment_gain_24h_observed": 27,
       "keywords": [],
@@ -812,7 +839,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50992330",
       "category": "OS",
       "posted_at": "2026-12-21T15:50:02Z",
-      "fetched_at": "2026-12-24T06:15:32Z",
+      "fetched_at": "2026-12-24T14:05:00Z",
       "score": 334,
       "comment_count": 101,
       "score_gain_24h_observed": null,
@@ -820,27 +847,6 @@
       "keywords": [],
       "selection_hints": [
         "agent"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50947359",
-      "hn_id": 50947359,
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "hn_url": "https://news.ycombinator.com/item?id=50947359",
-      "category": "Security",
-      "posted_at": "2026-12-18T05:30:04Z",
-      "fetched_at": "2026-12-22T14:12:31Z",
-      "score": 302,
-      "comment_count": 129,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "open source"
       ],
       "snippet": ""
     }
