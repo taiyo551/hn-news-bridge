@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T23:42:19Z",
-  "source_data_as_of": "2026-12-24T23:01:19Z",
+  "generated_at": "2026-12-25T06:51:00Z",
+  "source_data_as_of": "2026-12-25T06:15:17Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-17T23:42:19Z",
-  "eligible_count_before_dedup": 537,
+  "window_start": "2026-12-18T06:51:00Z",
+  "eligible_count_before_dedup": 531,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "c1b3e726f13c675b418995d1decded7d4ffd86ed"
+    "commit": "b423e385b617e1acf0782d98d80dfe6389202376"
   },
   "articles": [
     {
@@ -46,8 +46,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 943,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 944,
       "comment_count": 269,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -69,7 +69,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50979538",
       "category": "Security",
       "posted_at": "2026-12-20T17:54:24Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
       "score": 175,
       "comment_count": 22,
       "score_gain_24h_observed": null,
@@ -92,11 +92,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "category": "AI",
       "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 750,
-      "comment_count": 280,
-      "score_gain_24h_observed": 1,
-      "comment_gain_24h_observed": 0,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 1335,
+      "comment_count": 457,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open source"
       ],
@@ -114,7 +114,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
       "score": 228,
       "comment_count": 201,
       "score_gain_24h_observed": null,
@@ -134,11 +134,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 208,
-      "comment_count": 98,
-      "score_gain_24h_observed": 43,
-      "comment_gain_24h_observed": 16,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 213,
+      "comment_count": 107,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ai agent"
       ],
@@ -156,7 +156,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51021662",
       "category": "AI",
       "posted_at": "2026-12-23T11:41:05Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
       "score": 38,
       "comment_count": 52,
       "score_gain_24h_observed": null,
@@ -196,7 +196,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019267",
       "category": "AI",
       "posted_at": "2026-12-23T06:40:41Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
       "score": 32,
       "comment_count": 4,
       "score_gain_24h_observed": null,
@@ -207,29 +207,6 @@
       "selection_hints": [
         "AI",
         "search"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50947294",
-      "hn_id": 50947294,
-      "title": "Eric Raymond on Using AI in Open Source Projects",
-      "url": "https://twitter.com/esrtweet/status/2133715280073244967",
-      "hn_url": "https://news.ycombinator.com/item?id=50947294",
-      "category": "AI",
-      "posted_at": "2026-12-18T05:19:07Z",
-      "fetched_at": "2026-12-20T12:28:08Z",
-      "score": 17,
-      "comment_count": 6,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "source projects"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
       ],
       "snippet": ""
     },
@@ -252,46 +229,6 @@
       "selection_hints": [
         "AI",
         "agent"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50945211",
-      "hn_id": 50945211,
-      "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-      "url": "https://github.com/12123124/0prompt",
-      "hn_url": "https://news.ycombinator.com/item?id=50945211",
-      "category": "AI",
-      "posted_at": "2026-12-18T00:26:19Z",
-      "fetched_at": "2026-12-21T15:36:18Z",
-      "score": 15,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "LLM",
-        "prompt"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50944851",
-      "hn_id": 50944851,
-      "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
-      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
-      "hn_url": "https://news.ycombinator.com/item?id=50944851",
-      "category": "AI",
-      "posted_at": "2026-12-17T23:51:32Z",
-      "fetched_at": "2026-12-19T21:25:30Z",
-      "score": 11,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "search"
       ],
       "snippet": ""
     },
@@ -363,7 +300,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51034076",
       "category": "Other",
       "posted_at": "2026-12-24T06:27:08Z",
-      "fetched_at": "2026-12-24T23:01:19Z",
+      "fetched_at": "2026-12-25T06:15:17Z",
       "score": 5,
       "comment_count": 2,
       "score_gain_24h_observed": 0,
@@ -443,6 +380,26 @@
       "snippet": ""
     },
     {
+      "id": "HN-50991338",
+      "hn_id": 50991338,
+      "title": "Google, Don't Stop with Schools. Give Everyone a Choice over AI in Search",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search",
+      "hn_url": "https://news.ycombinator.com/item?id=50991338",
+      "category": "AI",
+      "posted_at": "2026-12-21T14:47:00Z",
+      "fetched_at": "2026-12-23T13:56:21Z",
+      "score": 4,
+      "comment_count": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI",
+        "search"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51038413",
       "hn_id": 51038413,
       "title": "Are AI Walled Gardens Breaking Open Source? [video]",
@@ -450,11 +407,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51038413",
       "category": "AI",
       "posted_at": "2026-12-24T14:56:19Z",
-      "fetched_at": "2026-12-24T23:01:19Z",
+      "fetched_at": "2026-12-25T06:15:17Z",
       "score": 3,
       "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "score_gain_24h_observed": 0,
+      "comment_gain_24h_observed": 0,
       "keywords": [
         "open source"
       ],
@@ -472,9 +429,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 2904,
-      "comment_count": 808,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 2908,
+      "comment_count": 812,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -493,9 +450,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "category": "AI",
       "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 1582,
-      "comment_count": 334,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 1583,
+      "comment_count": 335,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -514,9 +471,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "category": "Other",
       "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 1324,
-      "comment_count": 585,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 1325,
+      "comment_count": 586,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -528,27 +485,6 @@
       "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
     },
     {
-      "id": "HN-50960304",
-      "hn_id": 50960304,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
-      "category": "AI",
-      "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 827,
-      "comment_count": 830,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai research"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51036170",
       "hn_id": 51036170,
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -556,14 +492,36 @@
       "hn_url": "https://news.ycombinator.com/item?id=51036170",
       "category": "AI",
       "posted_at": "2026-12-24T11:33:09Z",
-      "fetched_at": "2026-12-24T23:01:19Z",
-      "score": 1027,
-      "comment_count": 629,
-      "score_gain_24h_observed": 688,
-      "comment_gain_24h_observed": 418,
+      "fetched_at": "2026-12-25T06:15:17Z",
+      "score": 1157,
+      "comment_count": 711,
+      "score_gain_24h_observed": 818,
+      "comment_gain_24h_observed": 500,
       "keywords": [
         "jensen huang",
+        "ai model",
         "frontier ai"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50960304",
+      "hn_id": 50960304,
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "hn_url": "https://news.ycombinator.com/item?id=50960304",
+      "category": "AI",
+      "posted_at": "2026-12-19T01:45:19Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 827,
+      "comment_count": 830,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai research"
       ],
       "selection_hints": [
         "AI"
@@ -578,9 +536,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020354",
       "category": "Other",
       "posted_at": "2026-12-23T08:57:45Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 533,
-      "comment_count": 438,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 534,
+      "comment_count": 439,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -599,8 +557,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 834,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 837,
       "comment_count": 114,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -658,7 +616,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011848",
       "category": "AI",
       "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
       "score": 505,
       "comment_count": 261,
       "score_gain_24h_observed": null,
@@ -696,11 +654,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "category": "AI",
       "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 486,
-      "comment_count": 238,
-      "score_gain_24h_observed": 64,
-      "comment_gain_24h_observed": 30,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 487,
+      "comment_count": 241,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ai labs"
       ],
@@ -780,7 +738,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50984235",
       "category": "AI",
       "posted_at": "2026-12-21T01:58:31Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
       "score": 343,
       "comment_count": 226,
       "score_gain_24h_observed": null,
@@ -799,7 +757,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022760",
       "category": "AI",
       "posted_at": "2026-12-23T13:24:42Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
       "score": 209,
       "comment_count": 341,
       "score_gain_24h_observed": null,
@@ -839,14 +797,52 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022963",
       "category": "AI",
       "posted_at": "2026-12-23T13:43:24Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 330,
-      "comment_count": 107,
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 334,
+      "comment_count": 108,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50992330",
+      "hn_id": 50992330,
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "hn_url": "https://news.ycombinator.com/item?id=50992330",
+      "category": "OS",
+      "posted_at": "2026-12-21T15:50:02Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 334,
+      "comment_count": 101,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "agent"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-50983461",
+      "hn_id": 50983461,
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "hn_url": "https://news.ycombinator.com/item?id=50983461",
+      "category": "Web",
+      "posted_at": "2026-12-21T00:22:16Z",
+      "fetched_at": "2026-12-25T06:14:24Z",
+      "score": 307,
+      "comment_count": 122,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "search"
       ],
       "snippet": ""
     }
