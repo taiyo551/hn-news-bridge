@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T01:33:19Z",
-  "source_data_as_of": "2026-12-25T23:00:58Z",
+  "generated_at": "2026-12-26T07:46:02Z",
+  "source_data_as_of": "2026-12-26T06:03:23Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-19T01:33:19Z",
-  "eligible_count_before_dedup": 509,
+  "window_start": "2026-12-19T07:46:02Z",
+  "eligible_count_before_dedup": 517,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "3e178fb6a0496f1216d73a9f334661c8f8eab03c"
+    "commit": "515fbfeec1d698f9b43d064aa395a412a0f848e6"
   },
   "articles": [
     {
@@ -46,7 +46,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 944,
       "comment_count": 269,
       "score_gain_24h_observed": null,
@@ -92,9 +92,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "category": "AI",
       "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 1890,
-      "comment_count": 674,
+      "fetched_at": "2026-12-26T06:02:33Z",
+      "score": 1907,
+      "comment_count": 690,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -114,9 +114,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 232,
-      "comment_count": 204,
+      "comment_count": 205,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -134,9 +134,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 217,
-      "comment_count": 108,
+      "fetched_at": "2026-12-26T06:02:33Z",
+      "score": 218,
+      "comment_count": 109,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -145,6 +145,28 @@
       "selection_hints": [
         "AI",
         "agent"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51055600",
+      "hn_id": 51055600,
+      "title": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "hn_url": "https://news.ycombinator.com/item?id=51055600",
+      "category": "Other",
+      "posted_at": "2026-12-26T00:25:10Z",
+      "fetched_at": "2026-12-26T06:03:23Z",
+      "score": 93,
+      "comment_count": 87,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "coding agent"
+      ],
+      "selection_hints": [
+        "agent",
+        "coding"
       ],
       "snippet": ""
     },
@@ -176,15 +198,38 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050198",
       "category": "AI",
       "posted_at": "2026-12-25T14:59:14Z",
-      "fetched_at": "2026-12-25T23:00:58Z",
-      "score": 68,
-      "comment_count": 13,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-26T06:03:23Z",
+      "score": 74,
+      "comment_count": 14,
+      "score_gain_24h_observed": 6,
+      "comment_gain_24h_observed": 1,
       "keywords": [],
       "selection_hints": [
         "AI",
         "LLM"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51051727",
+      "hn_id": 51051727,
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "hn_url": "https://news.ycombinator.com/item?id=51051727",
+      "category": "AI",
+      "posted_at": "2026-12-25T17:35:19Z",
+      "fetched_at": "2026-12-26T06:03:23Z",
+      "score": 62,
+      "comment_count": 3,
+      "score_gain_24h_observed": 30,
+      "comment_gain_24h_observed": 2,
+      "keywords": [
+        "data center",
+        "supply chain"
+      ],
+      "selection_hints": [
+        "AI",
+        "MCP"
       ],
       "snippet": ""
     },
@@ -207,29 +252,6 @@
       "selection_hints": [
         "AI",
         "search"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51051727",
-      "hn_id": 51051727,
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "hn_url": "https://news.ycombinator.com/item?id=51051727",
-      "category": "AI",
-      "posted_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-25T23:00:58Z",
-      "score": 32,
-      "comment_count": 1,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "data center",
-        "supply chain"
-      ],
-      "selection_hints": [
-        "AI",
-        "MCP"
       ],
       "snippet": ""
     },
@@ -303,7 +325,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51034076",
       "category": "Other",
       "posted_at": "2026-12-24T06:27:08Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 5,
       "comment_count": 2,
       "score_gain_24h_observed": null,
@@ -410,11 +432,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51038413",
       "category": "AI",
       "posted_at": "2026-12-24T14:56:19Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 3,
       "comment_count": 0,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open source"
       ],
@@ -432,7 +454,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 2917,
       "comment_count": 814,
       "score_gain_24h_observed": null,
@@ -453,9 +475,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51036170",
       "category": "AI",
       "posted_at": "2026-12-24T11:33:09Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 1268,
-      "comment_count": 748,
+      "fetched_at": "2026-12-26T06:02:33Z",
+      "score": 1271,
+      "comment_count": 750,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -475,8 +497,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "category": "AI",
       "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 1591,
+      "fetched_at": "2026-12-26T06:02:33Z",
+      "score": 1592,
       "comment_count": 335,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -496,8 +518,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "category": "Other",
       "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 1326,
+      "fetched_at": "2026-12-26T06:02:33Z",
+      "score": 1327,
       "comment_count": 586,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -510,27 +532,6 @@
       "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
     },
     {
-      "id": "HN-50960304",
-      "hn_id": 50960304,
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "hn_url": "https://news.ycombinator.com/item?id=50960304",
-      "category": "AI",
-      "posted_at": "2026-12-19T01:45:19Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 827,
-      "comment_count": 830,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai research"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51020354",
       "hn_id": 51020354,
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
@@ -538,7 +539,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020354",
       "category": "Other",
       "posted_at": "2026-12-23T08:57:45Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 537,
       "comment_count": 442,
       "score_gain_24h_observed": null,
@@ -559,9 +560,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 839,
-      "comment_count": 115,
+      "comment_count": 116,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -618,7 +619,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011848",
       "category": "AI",
       "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 506,
       "comment_count": 264,
       "score_gain_24h_observed": null,
@@ -637,9 +638,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "category": "AI",
       "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 491,
-      "comment_count": 243,
+      "fetched_at": "2026-12-26T06:02:33Z",
+      "score": 493,
+      "comment_count": 245,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -740,14 +741,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022760",
       "category": "AI",
       "posted_at": "2026-12-23T13:24:42Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
-      "score": 213,
+      "fetched_at": "2026-12-26T06:02:33Z",
+      "score": 214,
       "comment_count": 345,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51050669",
+      "hn_id": 51050669,
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "hn_url": "https://news.ycombinator.com/item?id=51050669",
+      "category": "Other",
+      "posted_at": "2026-12-25T15:49:54Z",
+      "fetched_at": "2026-12-26T06:03:23Z",
+      "score": 334,
+      "comment_count": 118,
+      "score_gain_24h_observed": 84,
+      "comment_gain_24h_observed": 24,
+      "keywords": [],
+      "selection_hints": [
+        "inference"
       ],
       "snippet": ""
     },
@@ -759,7 +779,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022963",
       "category": "AI",
       "posted_at": "2026-12-23T13:43:24Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 336,
       "comment_count": 109,
       "score_gain_24h_observed": null,
@@ -778,7 +798,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50992330",
       "category": "OS",
       "posted_at": "2026-12-21T15:50:02Z",
-      "fetched_at": "2026-12-25T23:00:06Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 334,
       "comment_count": 101,
       "score_gain_24h_observed": null,
@@ -816,33 +836,12 @@
       "hn_url": "https://news.ycombinator.com/item?id=51013474",
       "category": "AI",
       "posted_at": "2026-12-22T21:02:33Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
+      "fetched_at": "2026-12-26T06:02:33Z",
       "score": 247,
-      "comment_count": 164,
+      "comment_count": 167,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-50970379",
-      "hn_id": 50970379,
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=50970379",
-      "category": "AI",
-      "posted_at": "2026-12-19T21:29:21Z",
-      "fetched_at": "2026-12-22T00:43:03Z",
-      "score": 289,
-      "comment_count": 65,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai research"
-      ],
       "selection_hints": [
         "AI"
       ],
