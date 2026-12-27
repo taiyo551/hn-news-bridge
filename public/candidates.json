@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-27T06:22:42Z",
-  "source_data_as_of": "2026-12-27T05:54:22Z",
+  "generated_at": "2026-12-27T13:51:33Z",
+  "source_data_as_of": "2026-12-27T13:29:10Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-20T06:22:42Z",
-  "eligible_count_before_dedup": 521,
+  "window_start": "2026-12-20T13:51:33Z",
+  "eligible_count_before_dedup": 526,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "f4a75e217e6e822d34f87f9e40fe90d86147c1fb"
+    "commit": "e02297c31b2aee49be541a972bae1430b25ccedf"
   },
   "articles": [
     {
@@ -21,8 +21,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50996047",
       "category": "AI",
       "posted_at": "2026-12-21T19:52:37Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 945,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 946,
       "comment_count": 269,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -67,9 +67,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "category": "AI",
       "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 1999,
-      "comment_count": 731,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 2003,
+      "comment_count": 736,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -89,9 +89,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 234,
-      "comment_count": 208,
+      "comment_count": 209,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -109,7 +109,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 220,
       "comment_count": 109,
       "score_gain_24h_observed": null,
@@ -131,11 +131,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51055600",
       "category": "Other",
       "posted_at": "2026-12-26T00:25:10Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 114,
-      "comment_count": 116,
-      "score_gain_24h_observed": 6,
-      "comment_gain_24h_observed": 5,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 116,
+      "comment_count": 117,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "coding agent"
       ],
@@ -153,7 +153,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051727",
       "category": "AI",
       "posted_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 81,
       "comment_count": 9,
       "score_gain_24h_observed": null,
@@ -176,7 +176,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050198",
       "category": "AI",
       "posted_at": "2026-12-25T14:59:14Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 76,
       "comment_count": 14,
       "score_gain_24h_observed": null,
@@ -238,17 +238,59 @@
       "hn_url": "https://news.ycombinator.com/item?id=51066902",
       "category": "AI",
       "posted_at": "2026-12-26T21:27:34Z",
-      "fetched_at": "2026-12-27T05:54:22Z",
-      "score": 18,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-27T13:29:10Z",
+      "score": 20,
+      "comment_count": 2,
+      "score_gain_24h_observed": 2,
+      "comment_gain_24h_observed": 2,
       "keywords": [
         "software engineer"
       ],
       "selection_hints": [
         "AI",
         "coding"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51069256",
+      "hn_id": 51069256,
+      "title": "Security through obscurity is over: All software must now be open source",
+      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+      "hn_url": "https://news.ycombinator.com/item?id=51069256",
+      "category": "Security",
+      "posted_at": "2026-12-27T01:51:09Z",
+      "fetched_at": "2026-12-27T13:29:10Z",
+      "score": 11,
+      "comment_count": 2,
+      "score_gain_24h_observed": 5,
+      "comment_gain_24h_observed": 1,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "security",
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51069030",
+      "hn_id": 51069030,
+      "title": "Security in the Age of AI – Communications of the ACM",
+      "url": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
+      "hn_url": "https://news.ycombinator.com/item?id=51069030",
+      "category": "AI",
+      "posted_at": "2026-12-27T01:19:49Z",
+      "fetched_at": "2026-12-27T13:29:10Z",
+      "score": 9,
+      "comment_count": 0,
+      "score_gain_24h_observed": 3,
+      "comment_gain_24h_observed": 0,
+      "keywords": [],
+      "selection_hints": [
+        "AI",
+        "security"
       ],
       "snippet": ""
     },
@@ -293,28 +335,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51069256",
-      "hn_id": 51069256,
-      "title": "Security through obscurity is over: All software must now be open source",
-      "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-      "hn_url": "https://news.ycombinator.com/item?id=51069256",
-      "category": "Security",
-      "posted_at": "2026-12-27T01:51:09Z",
-      "fetched_at": "2026-12-27T05:54:22Z",
-      "score": 6,
-      "comment_count": 1,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "security",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51034076",
       "hn_id": 51034076,
       "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
@@ -334,26 +354,6 @@
       "selection_hints": [
         "agent",
         "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51069030",
-      "hn_id": 51069030,
-      "title": "Security in the Age of AI – Communications of the ACM",
-      "url": "https://cacm.acm.org/blogcacm/security-in-the-age-of-ai/",
-      "hn_url": "https://news.ycombinator.com/item?id=51069030",
-      "category": "AI",
-      "posted_at": "2026-12-27T01:19:49Z",
-      "fetched_at": "2026-12-27T05:54:22Z",
-      "score": 6,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "security"
       ],
       "snippet": ""
     },
@@ -449,8 +449,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=50999227",
       "category": "Other",
       "posted_at": "2026-12-21T23:34:20Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 2921,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 2923,
       "comment_count": 815,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -470,8 +470,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51036170",
       "category": "AI",
       "posted_at": "2026-12-24T11:33:09Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 1281,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 1282,
       "comment_count": 756,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -492,9 +492,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "category": "AI",
       "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 1593,
-      "comment_count": 335,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 1594,
+      "comment_count": 337,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -513,8 +513,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51004044",
       "category": "Other",
       "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 1332,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 1333,
       "comment_count": 586,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -534,11 +534,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2026-12-27T05:54:22Z",
-      "score": 915,
-      "comment_count": 371,
-      "score_gain_24h_observed": 323,
-      "comment_gain_24h_observed": 130,
+      "fetched_at": "2026-12-27T13:29:10Z",
+      "score": 1091,
+      "comment_count": 428,
+      "score_gain_24h_observed": 499,
+      "comment_gain_24h_observed": 187,
       "keywords": [
         "open models",
         "frontier ai"
@@ -556,9 +556,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51020354",
       "category": "Other",
       "posted_at": "2026-12-23T08:57:45Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 539,
-      "comment_count": 442,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 540,
+      "comment_count": 441,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -577,8 +577,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 839,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 841,
       "comment_count": 116,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -636,7 +636,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51011848",
       "category": "AI",
       "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 507,
       "comment_count": 264,
       "score_gain_24h_observed": null,
@@ -655,9 +655,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "category": "AI",
       "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 494,
-      "comment_count": 247,
+      "comment_count": 246,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -718,9 +718,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050669",
       "category": "Other",
       "posted_at": "2026-12-25T15:49:54Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
-      "score": 425,
-      "comment_count": 144,
+      "fetched_at": "2026-12-27T13:28:21Z",
+      "score": 426,
+      "comment_count": 145,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -756,7 +756,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022760",
       "category": "AI",
       "posted_at": "2026-12-23T13:24:42Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 216,
       "comment_count": 347,
       "score_gain_24h_observed": null,
@@ -768,6 +768,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51063812",
+      "hn_id": 51063812,
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "hn_url": "https://news.ycombinator.com/item?id=51063812",
+      "category": "AI",
+      "posted_at": "2026-12-26T17:23:59Z",
+      "fetched_at": "2026-12-27T13:29:10Z",
+      "score": 195,
+      "comment_count": 295,
+      "score_gain_24h_observed": 53,
+      "comment_gain_24h_observed": 133,
+      "keywords": [
+        "ask hn"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?"
+    },
+    {
       "id": "HN-51022963",
       "hn_id": 51022963,
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -775,7 +796,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022963",
       "category": "AI",
       "posted_at": "2026-12-23T13:43:24Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 338,
       "comment_count": 109,
       "score_gain_24h_observed": null,
@@ -794,7 +815,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=50992330",
       "category": "OS",
       "posted_at": "2026-12-21T15:50:02Z",
-      "fetched_at": "2026-12-27T05:53:40Z",
+      "fetched_at": "2026-12-27T13:28:21Z",
       "score": 334,
       "comment_count": 101,
       "score_gain_24h_observed": null,
@@ -821,25 +842,6 @@
       "keywords": [],
       "selection_hints": [
         "search"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51013474",
-      "hn_id": 51013474,
-      "title": "AI is worse for the climate than previously known",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51013474",
-      "category": "AI",
-      "posted_at": "2026-12-22T21:02:33Z",
-      "fetched_at": "2026-12-26T06:02:33Z",
-      "score": 247,
-      "comment_count": 167,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     }
