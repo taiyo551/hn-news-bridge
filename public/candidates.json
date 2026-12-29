@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T04:49:54Z",
-  "source_data_as_of": "2026-12-28T22:35:41Z",
+  "generated_at": "2026-12-29T13:52:13Z",
+  "source_data_as_of": "2026-12-29T07:18:01Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-22T04:49:54Z",
-  "eligible_count_before_dedup": 494,
+  "window_start": "2026-12-22T13:52:13Z",
+  "eligible_count_before_dedup": 491,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "1a3042ae76ea41857a4eb4fd1b3c0b40df032a25"
+    "commit": "5f91b2d7d91d4c4a9e930d08ecce10bbc46b6507"
   },
   "articles": [
     {
@@ -21,9 +21,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "category": "AI",
       "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 2013,
-      "comment_count": 738,
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 2014,
+      "comment_count": 740,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -43,7 +43,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 237,
       "comment_count": 209,
       "score_gain_24h_observed": null,
@@ -63,7 +63,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 220,
       "comment_count": 110,
       "score_gain_24h_observed": null,
@@ -107,7 +107,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051727",
       "category": "AI",
       "posted_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 82,
       "comment_count": 9,
       "score_gain_24h_observed": null,
@@ -159,6 +159,26 @@
       "selection_hints": [
         "AI",
         "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51093486",
+      "hn_id": 51093486,
+      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
+      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
+      "hn_url": "https://news.ycombinator.com/item?id=51093486",
+      "category": "AI",
+      "posted_at": "2026-12-28T20:15:36Z",
+      "fetched_at": "2026-12-29T07:18:01Z",
+      "score": 35,
+      "comment_count": 1,
+      "score_gain_24h_observed": 25,
+      "comment_gain_24h_observed": 0,
+      "keywords": [],
+      "selection_hints": [
+        "AI",
+        "LLM"
       ],
       "snippet": ""
     },
@@ -225,26 +245,6 @@
       "selection_hints": [
         "security",
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51093486",
-      "hn_id": 51093486,
-      "title": "OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI",
-      "url": "https://github.com/Aligned-Institute/owasp-llm-procurement-checklist",
-      "hn_url": "https://news.ycombinator.com/item?id=51093486",
-      "category": "AI",
-      "posted_at": "2026-12-28T20:15:36Z",
-      "fetched_at": "2026-12-28T22:35:41Z",
-      "score": 10,
-      "comment_count": 1,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "LLM"
       ],
       "snippet": ""
     },
@@ -427,7 +427,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51036170",
       "category": "AI",
       "posted_at": "2026-12-24T11:33:09Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 1287,
       "comment_count": 760,
       "score_gain_24h_observed": null,
@@ -449,7 +449,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51008586",
       "category": "AI",
       "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 1596,
       "comment_count": 337,
       "score_gain_24h_observed": null,
@@ -463,27 +463,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51004044",
-      "hn_id": 51004044,
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "hn_url": "https://news.ycombinator.com/item?id=51004044",
-      "category": "Other",
-      "posted_at": "2026-12-22T09:36:14Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 1334,
-      "comment_count": 586,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site."
-    },
-    {
       "id": "HN-51062875",
       "hn_id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -491,9 +470,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 1198,
-      "comment_count": 474,
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 1201,
+      "comment_count": 476,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -534,7 +513,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 841,
       "comment_count": 116,
       "score_gain_24h_observed": null,
@@ -553,28 +532,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072023",
       "category": "AI",
       "posted_at": "2026-12-27T09:16:39Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 567,
-      "comment_count": 276,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51011848",
-      "hn_id": 51011848,
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "hn_url": "https://news.ycombinator.com/item?id=51011848",
-      "category": "AI",
-      "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 508,
-      "comment_count": 265,
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 569,
+      "comment_count": 278,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -591,9 +551,28 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
       "category": "AI",
       "posted_at": "2026-12-27T13:29:24Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 431,
-      "comment_count": 340,
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 434,
+      "comment_count": 341,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51011848",
+      "hn_id": 51011848,
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "hn_url": "https://news.ycombinator.com/item?id=51011848",
+      "category": "AI",
+      "posted_at": "2026-12-22T19:28:08Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 508,
+      "comment_count": 265,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -610,7 +589,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "category": "AI",
       "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 498,
       "comment_count": 246,
       "score_gain_24h_observed": null,
@@ -631,9 +610,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "category": "AI",
       "posted_at": "2026-12-26T17:23:59Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 230,
-      "comment_count": 381,
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 235,
+      "comment_count": 387,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -652,9 +631,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050669",
       "category": "Other",
       "posted_at": "2026-12-25T15:49:54Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 430,
-      "comment_count": 146,
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 436,
+      "comment_count": 147,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -690,11 +669,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086663",
       "category": "AI",
       "posted_at": "2026-12-28T12:39:41Z",
-      "fetched_at": "2026-12-28T22:35:41Z",
-      "score": 368,
-      "comment_count": 175,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-29T07:18:01Z",
+      "score": 388,
+      "comment_count": 176,
+      "score_gain_24h_observed": 20,
+      "comment_gain_24h_observed": 1,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -709,7 +688,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022963",
       "category": "AI",
       "posted_at": "2026-12-23T13:43:24Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 338,
       "comment_count": 109,
       "score_gain_24h_observed": null,
@@ -747,9 +726,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51077249",
       "category": "AI",
       "posted_at": "2026-12-27T19:28:49Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 236,
-      "comment_count": 164,
+      "comment_count": 166,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -766,14 +745,52 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059804",
       "category": "Security",
       "posted_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
       "score": 191,
-      "comment_count": 208,
+      "comment_count": 209,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51098769",
+      "hn_id": 51098769,
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51098769",
+      "category": "Other",
+      "posted_at": "2026-12-29T04:13:21Z",
+      "fetched_at": "2026-12-29T07:18:01Z",
+      "score": 241,
+      "comment_count": 130,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51065739",
+      "hn_id": 51065739,
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51065739",
+      "category": "AI",
+      "posted_at": "2026-12-26T19:49:28Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 139,
+      "comment_count": 227,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -814,25 +831,6 @@
       ],
       "selection_hints": [
         "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51079804",
-      "hn_id": 51079804,
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "hn_url": "https://news.ycombinator.com/item?id=51079804",
-      "category": "AI",
-      "posted_at": "2026-12-28T00:19:36Z",
-      "fetched_at": "2026-12-28T22:35:41Z",
-      "score": 180,
-      "comment_count": 147,
-      "score_gain_24h_observed": 82,
-      "comment_gain_24h_observed": 90,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     }
