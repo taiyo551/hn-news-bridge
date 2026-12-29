@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-29T13:52:13Z",
-  "source_data_as_of": "2026-12-29T07:18:01Z",
+  "generated_at": "2026-12-29T21:27:56Z",
+  "source_data_as_of": "2026-12-29T20:03:43Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-22T13:52:13Z",
-  "eligible_count_before_dedup": 491,
+  "window_start": "2026-12-22T21:27:56Z",
+  "eligible_count_before_dedup": 490,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "5f91b2d7d91d4c4a9e930d08ecce10bbc46b6507"
+    "commit": "1e07a36021f7ffb866db63f8d73b9712d430e0f0"
   },
   "articles": [
     {
@@ -21,9 +21,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "category": "AI",
       "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
       "score": 2014,
-      "comment_count": 740,
+      "comment_count": 744,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -43,7 +43,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51019266",
       "category": "Other",
       "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
       "score": 237,
       "comment_count": 209,
       "score_gain_24h_observed": null,
@@ -63,8 +63,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 220,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 221,
       "comment_count": 110,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -107,7 +107,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051727",
       "category": "AI",
       "posted_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
       "score": 82,
       "comment_count": 9,
       "score_gain_24h_observed": null,
@@ -170,10 +170,10 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093486",
       "category": "AI",
       "posted_at": "2026-12-28T20:15:36Z",
-      "fetched_at": "2026-12-29T07:18:01Z",
-      "score": 35,
+      "fetched_at": "2026-12-29T20:03:43Z",
+      "score": 40,
       "comment_count": 1,
-      "score_gain_24h_observed": 25,
+      "score_gain_24h_observed": 30,
       "comment_gain_24h_observed": 0,
       "keywords": [],
       "selection_hints": [
@@ -356,26 +356,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51007086",
-      "hn_id": 51007086,
-      "title": "GMAtari: An Atari Benchmark with Standardized Interface and Evaluation",
-      "url": "https://arxiv.org/abs/2612.29626",
-      "hn_url": "https://news.ycombinator.com/item?id=51007086",
-      "category": "Other",
-      "posted_at": "2026-12-22T14:20:21Z",
-      "fetched_at": "2026-12-24T14:05:00Z",
-      "score": 4,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "evaluation",
-        "benchmark"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51070262",
       "hn_id": 51070262,
       "title": "OpenWALDO – The First Open-Source AI Project and Community",
@@ -442,25 +422,23 @@
       "snippet": ""
     },
     {
-      "id": "HN-51008586",
-      "hn_id": 51008586,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "hn_url": "https://news.ycombinator.com/item?id=51008586",
-      "category": "AI",
-      "posted_at": "2026-12-22T15:58:09Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 1596,
-      "comment_count": 337,
+      "id": "HN-51104011",
+      "hn_id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104011",
+      "category": "Other",
+      "posted_at": "2026-12-29T14:16:35Z",
+      "fetched_at": "2026-12-29T20:03:43Z",
+      "score": 1190,
+      "comment_count": 620,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "frontier ai"
-      ],
+      "keywords": [],
       "selection_hints": [
-        "AI"
+        "testing"
       ],
-      "snippet": ""
+      "snippet": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke..."
     },
     {
       "id": "HN-51062875",
@@ -470,8 +448,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 1201,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 1205,
       "comment_count": 476,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -506,6 +484,25 @@
       "snippet": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your message"
     },
     {
+      "id": "HN-51102198",
+      "hn_id": 51102198,
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51102198",
+      "category": "AI",
+      "posted_at": "2026-12-29T11:37:46Z",
+      "fetched_at": "2026-12-29T20:03:43Z",
+      "score": 614,
+      "comment_count": 348,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51016411",
       "hn_id": 51016411,
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
@@ -513,7 +510,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51016411",
       "category": "AI",
       "posted_at": "2026-12-23T00:28:03Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
       "score": 841,
       "comment_count": 116,
       "score_gain_24h_observed": null,
@@ -532,9 +529,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072023",
       "category": "AI",
       "posted_at": "2026-12-27T09:16:39Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 569,
-      "comment_count": 278,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 571,
+      "comment_count": 279,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -551,28 +548,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
       "category": "AI",
       "posted_at": "2026-12-27T13:29:24Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 434,
-      "comment_count": 341,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51011848",
-      "hn_id": 51011848,
-      "title": "I do not consent to be governed by AI corporations",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-      "hn_url": "https://news.ycombinator.com/item?id=51011848",
-      "category": "AI",
-      "posted_at": "2026-12-22T19:28:08Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 508,
-      "comment_count": 265,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 435,
+      "comment_count": 344,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -589,14 +567,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "category": "AI",
       "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 498,
-      "comment_count": 246,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 500,
+      "comment_count": 247,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
         "ai labs"
       ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51098769",
+      "hn_id": 51098769,
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "hn_url": "https://news.ycombinator.com/item?id=51098769",
+      "category": "Other",
+      "posted_at": "2026-12-29T04:13:21Z",
+      "fetched_at": "2026-12-29T20:03:43Z",
+      "score": 443,
+      "comment_count": 214,
+      "score_gain_24h_observed": 202,
+      "comment_gain_24h_observed": 84,
+      "keywords": [],
       "selection_hints": [
         "AI"
       ],
@@ -610,9 +607,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "category": "AI",
       "posted_at": "2026-12-26T17:23:59Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 235,
-      "comment_count": 387,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 240,
+      "comment_count": 389,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -631,14 +628,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050669",
       "category": "Other",
       "posted_at": "2026-12-25T15:49:54Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 436,
-      "comment_count": 147,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 441,
+      "comment_count": 148,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "inference"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51086663",
+      "hn_id": 51086663,
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51086663",
+      "category": "AI",
+      "posted_at": "2026-12-28T12:39:41Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 397,
+      "comment_count": 181,
+      "score_gain_24h_observed": 20,
+      "comment_gain_24h_observed": 1,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -662,25 +678,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51086663",
-      "hn_id": 51086663,
-      "title": "SomebodyGPT – Humans Replace AI",
-      "url": "https://somebodygpt.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51086663",
-      "category": "AI",
-      "posted_at": "2026-12-28T12:39:41Z",
-      "fetched_at": "2026-12-29T07:18:01Z",
-      "score": 388,
-      "comment_count": 176,
-      "score_gain_24h_observed": 20,
-      "comment_gain_24h_observed": 1,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51022963",
       "hn_id": 51022963,
       "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
@@ -688,7 +685,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022963",
       "category": "AI",
       "posted_at": "2026-12-23T13:43:24Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
       "score": 338,
       "comment_count": 109,
       "score_gain_24h_observed": null,
@@ -700,16 +697,16 @@
       "snippet": ""
     },
     {
-      "id": "HN-51013474",
-      "hn_id": 51013474,
-      "title": "AI is worse for the climate than previously known",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51013474",
+      "id": "HN-51065739",
+      "hn_id": 51065739,
+      "title": "Biology won't fall to AI the way math did",
+      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51065739",
       "category": "AI",
-      "posted_at": "2026-12-22T21:02:33Z",
-      "fetched_at": "2026-12-26T06:02:33Z",
-      "score": 247,
-      "comment_count": 167,
+      "posted_at": "2026-12-26T19:49:28Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 154,
+      "comment_count": 256,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -726,8 +723,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51077249",
       "category": "AI",
       "posted_at": "2026-12-27T19:28:49Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 236,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 238,
       "comment_count": 166,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -745,8 +742,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059804",
       "category": "Security",
       "posted_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 191,
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 192,
       "comment_count": 209,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -757,35 +754,38 @@
       "snippet": ""
     },
     {
-      "id": "HN-51098769",
-      "hn_id": 51098769,
-      "title": "Every \"rogue AI\" incident was prompted to go rogue",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "hn_url": "https://news.ycombinator.com/item?id=51098769",
-      "category": "Other",
-      "posted_at": "2026-12-29T04:13:21Z",
-      "fetched_at": "2026-12-29T07:18:01Z",
-      "score": 241,
-      "comment_count": 130,
+      "id": "HN-51104927",
+      "hn_id": 51104927,
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51104927",
+      "category": "Security",
+      "posted_at": "2026-12-29T15:20:13Z",
+      "fetched_at": "2026-12-29T20:03:43Z",
+      "score": 213,
+      "comment_count": 157,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
+      "keywords": [
+        "open source",
+        "vibe coded"
+      ],
       "selection_hints": [
-        "AI"
+        "open source"
       ],
       "snippet": ""
     },
     {
-      "id": "HN-51065739",
-      "hn_id": 51065739,
-      "title": "Biology won't fall to AI the way math did",
-      "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51065739",
+      "id": "HN-51079804",
+      "hn_id": 51079804,
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "hn_url": "https://news.ycombinator.com/item?id=51079804",
       "category": "AI",
-      "posted_at": "2026-12-26T19:49:28Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 139,
-      "comment_count": 227,
+      "posted_at": "2026-12-28T00:19:36Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 186,
+      "comment_count": 157,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -814,23 +814,23 @@
       "snippet": "https://archive.ph/jdi31"
     },
     {
-      "id": "HN-51010508",
-      "hn_id": 51010508,
-      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
-      "hn_url": "https://news.ycombinator.com/item?id=51010508",
+      "id": "HN-51045551",
+      "hn_id": 51045551,
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "hn_url": "https://news.ycombinator.com/item?id=51045551",
       "category": "Security",
-      "posted_at": "2026-12-22T17:56:45Z",
-      "fetched_at": "2026-12-26T21:56:58Z",
-      "score": 238,
-      "comment_count": 103,
+      "posted_at": "2026-12-25T02:49:27Z",
+      "fetched_at": "2026-12-29T20:02:53Z",
+      "score": 214,
+      "comment_count": 85,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "open source"
+        "security incident"
       ],
       "selection_hints": [
-        "open source"
+        "security"
       ],
       "snippet": ""
     }
