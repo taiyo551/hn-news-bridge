@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T02:06:40Z",
-  "source_data_as_of": "2026-12-29T20:03:43Z",
+  "generated_at": "2026-12-30T09:46:12Z",
+  "source_data_as_of": "2026-12-30T06:40:52Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-23T02:06:40Z",
-  "eligible_count_before_dedup": 453,
+  "window_start": "2026-12-23T09:46:12Z",
+  "eligible_count_before_dedup": 460,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "1e07a36021f7ffb866db63f8d73b9712d430e0f0"
+    "commit": "d4b36381399045168cf7e54d4af1f02e1bcb722f"
   },
   "articles": [
     {
@@ -21,9 +21,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51027595",
       "category": "AI",
       "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 2014,
-      "comment_count": 744,
+      "comment_count": 745,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -36,26 +36,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51019266",
-      "hn_id": 51019266,
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51019266",
-      "category": "Other",
-      "posted_at": "2026-12-23T06:40:37Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 237,
-      "comment_count": 209,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "agent",
-        "monitoring"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51028083",
       "hn_id": 51028083,
       "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
@@ -63,7 +43,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51028083",
       "category": "AI",
       "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 221,
       "comment_count": 110,
       "score_gain_24h_observed": null,
@@ -107,7 +87,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051727",
       "category": "AI",
       "posted_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 82,
       "comment_count": 9,
       "score_gain_24h_observed": null,
@@ -170,37 +150,15 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093486",
       "category": "AI",
       "posted_at": "2026-12-28T20:15:36Z",
-      "fetched_at": "2026-12-29T20:03:43Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 40,
       "comment_count": 1,
-      "score_gain_24h_observed": 5,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI",
         "LLM"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51019267",
-      "hn_id": 51019267,
-      "title": "Update: Google took down the blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "hn_url": "https://news.ycombinator.com/item?id=51019267",
-      "category": "AI",
-      "posted_at": "2026-12-23T06:40:41Z",
-      "fetched_at": "2026-12-25T06:14:24Z",
-      "score": 32,
-      "comment_count": 4,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "blog post"
-      ],
-      "selection_hints": [
-        "AI",
-        "search"
       ],
       "snippet": ""
     },
@@ -271,26 +229,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51017954",
-      "hn_id": 51017954,
-      "title": "Security bulletin: Malicious agent skills listed on skills.sh",
-      "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh",
-      "hn_url": "https://news.ycombinator.com/item?id=51017954",
-      "category": "Security",
-      "posted_at": "2026-12-23T03:24:35Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 8,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "agent",
-        "security"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51034076",
       "hn_id": 51034076,
       "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
@@ -314,24 +252,22 @@
       "snippet": ""
     },
     {
-      "id": "HN-51017738",
-      "hn_id": 51017738,
-      "title": "CharAI: 2D character animation engine and AI agent skill",
-      "url": "https://github.com/riponcm/CharAI",
-      "hn_url": "https://news.ycombinator.com/item?id=51017738",
+      "id": "HN-51114330",
+      "hn_id": 51114330,
+      "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/llm-d-1-0-an-open-source-stack-for-distributed-inference",
+      "hn_url": "https://news.ycombinator.com/item?id=51114330",
       "category": "AI",
-      "posted_at": "2026-12-23T02:55:10Z",
-      "fetched_at": "2026-12-24T23:00:17Z",
-      "score": 6,
+      "posted_at": "2026-12-30T04:22:57Z",
+      "fetched_at": "2026-12-30T06:40:52Z",
+      "score": 3,
       "comment_count": 0,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai agent"
-      ],
+      "keywords": [],
       "selection_hints": [
-        "AI",
-        "agent"
+        "LLM",
+        "inference"
       ],
       "snippet": ""
     },
@@ -380,6 +316,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-51104011",
+      "hn_id": 51104011,
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104011",
+      "category": "Other",
+      "posted_at": "2026-12-29T14:16:35Z",
+      "fetched_at": "2026-12-30T06:40:52Z",
+      "score": 1623,
+      "comment_count": 816,
+      "score_gain_24h_observed": 433,
+      "comment_gain_24h_observed": 196,
+      "keywords": [],
+      "selection_hints": [
+        "testing"
+      ],
+      "snippet": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke..."
+    },
+    {
       "id": "HN-51036170",
       "hn_id": 51036170,
       "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -402,25 +357,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51104011",
-      "hn_id": 51104011,
-      "title": "Unauthorized exfiltration from a testing environment",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "hn_url": "https://news.ycombinator.com/item?id=51104011",
-      "category": "Other",
-      "posted_at": "2026-12-29T14:16:35Z",
-      "fetched_at": "2026-12-29T20:03:43Z",
-      "score": 1190,
-      "comment_count": 620,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "testing"
-      ],
-      "snippet": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke..."
-    },
-    {
       "id": "HN-51062875",
       "hn_id": 51062875,
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -428,8 +364,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 1205,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 1207,
       "comment_count": 476,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -443,27 +379,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51020354",
-      "hn_id": 51020354,
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "hn_url": "https://news.ycombinator.com/item?id=51020354",
-      "category": "Other",
-      "posted_at": "2026-12-23T08:57:45Z",
-      "fetched_at": "2026-12-28T06:47:30Z",
-      "score": 541,
-      "comment_count": 442,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your message"
-    },
-    {
       "id": "HN-51102198",
       "hn_id": 51102198,
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -471,11 +386,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102198",
       "category": "AI",
       "posted_at": "2026-12-29T11:37:46Z",
-      "fetched_at": "2026-12-29T20:03:43Z",
-      "score": 614,
-      "comment_count": 348,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "fetched_at": "2026-12-30T06:40:52Z",
+      "score": 704,
+      "comment_count": 405,
+      "score_gain_24h_observed": 90,
+      "comment_gain_24h_observed": 57,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -490,9 +405,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072023",
       "category": "AI",
       "posted_at": "2026-12-27T09:16:39Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 571,
-      "comment_count": 279,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 580,
+      "comment_count": 280,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -509,9 +424,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
       "category": "AI",
       "posted_at": "2026-12-27T13:29:24Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 435,
-      "comment_count": 344,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 437,
+      "comment_count": 345,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -528,7 +443,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51026332",
       "category": "AI",
       "posted_at": "2026-12-23T17:46:50Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 500,
       "comment_count": 247,
       "score_gain_24h_observed": null,
@@ -549,11 +464,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51098769",
       "category": "Other",
       "posted_at": "2026-12-29T04:13:21Z",
-      "fetched_at": "2026-12-29T20:03:43Z",
-      "score": 443,
-      "comment_count": 214,
-      "score_gain_24h_observed": 202,
-      "comment_gain_24h_observed": 84,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 464,
+      "comment_count": 237,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -568,9 +483,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "category": "AI",
       "posted_at": "2026-12-26T17:23:59Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 240,
-      "comment_count": 389,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 241,
+      "comment_count": 395,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -589,9 +504,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050669",
       "category": "Other",
       "posted_at": "2026-12-25T15:49:54Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 441,
-      "comment_count": 148,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 442,
+      "comment_count": 149,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -608,8 +523,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086663",
       "category": "AI",
       "posted_at": "2026-12-28T12:39:41Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 397,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 399,
       "comment_count": 181,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -646,7 +561,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51022963",
       "category": "AI",
       "posted_at": "2026-12-23T13:43:24Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 338,
       "comment_count": 109,
       "score_gain_24h_observed": null,
@@ -658,6 +573,28 @@
       "snippet": ""
     },
     {
+      "id": "HN-51104927",
+      "hn_id": 51104927,
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51104927",
+      "category": "Security",
+      "posted_at": "2026-12-29T15:20:13Z",
+      "fetched_at": "2026-12-30T06:40:52Z",
+      "score": 252,
+      "comment_count": 183,
+      "score_gain_24h_observed": 39,
+      "comment_gain_24h_observed": 26,
+      "keywords": [
+        "open source",
+        "vibe coded"
+      ],
+      "selection_hints": [
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51065739",
       "hn_id": 51065739,
       "title": "Biology won't fall to AI the way math did",
@@ -665,9 +602,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51065739",
       "category": "AI",
       "posted_at": "2026-12-26T19:49:28Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 154,
-      "comment_count": 256,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 156,
+      "comment_count": 271,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -684,7 +621,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51077249",
       "category": "AI",
       "posted_at": "2026-12-27T19:28:49Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 238,
       "comment_count": 166,
       "score_gain_24h_observed": null,
@@ -703,7 +640,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059804",
       "category": "Security",
       "posted_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 192,
       "comment_count": 209,
       "score_gain_24h_observed": null,
@@ -715,28 +652,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51104927",
-      "hn_id": 51104927,
-      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
-      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51104927",
-      "category": "Security",
-      "posted_at": "2026-12-29T15:20:13Z",
-      "fetched_at": "2026-12-29T20:03:43Z",
-      "score": 213,
-      "comment_count": 157,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source",
-        "vibe coded"
-      ],
-      "selection_hints": [
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51079804",
       "hn_id": 51079804,
       "title": "AI in 2050: Three obsessions and a utopia",
@@ -744,9 +659,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51079804",
       "category": "AI",
       "posted_at": "2026-12-28T00:19:36Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 186,
-      "comment_count": 157,
+      "comment_count": 160,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -782,7 +697,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51045551",
       "category": "Security",
       "posted_at": "2026-12-25T02:49:27Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
       "score": 214,
       "comment_count": 85,
       "score_gain_24h_observed": null,
@@ -796,6 +711,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51104266",
+      "hn_id": 51104266,
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104266",
+      "category": "AI",
+      "posted_at": "2026-12-29T14:34:56Z",
+      "fetched_at": "2026-12-30T06:40:52Z",
+      "score": 217,
+      "comment_count": 79,
+      "score_gain_24h_observed": 36,
+      "comment_gain_24h_observed": 10,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
+      ],
+      "snippet": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have "
+    },
+    {
       "id": "HN-51086720",
       "hn_id": 51086720,
       "title": "FastAPI now supports MCP (powered by FastMCP)",
@@ -803,9 +739,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086720",
       "category": "Other",
       "posted_at": "2026-12-28T12:43:26Z",
-      "fetched_at": "2026-12-29T20:02:53Z",
-      "score": 222,
-      "comment_count": 48,
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 227,
+      "comment_count": 49,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -834,6 +770,65 @@
         "AI"
       ],
       "snippet": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud i"
+    },
+    {
+      "id": "HN-51073170",
+      "hn_id": 51073170,
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/",
+      "hn_url": "https://news.ycombinator.com/item?id=51073170",
+      "category": "Other",
+      "posted_at": "2026-12-27T12:36:53Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 127,
+      "comment_count": 136,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "coding"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51070142",
+      "hn_id": 51070142,
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "hn_url": "https://news.ycombinator.com/item?id=51070142",
+      "category": "Programming",
+      "posted_at": "2026-12-27T03:57:34Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 205,
+      "comment_count": 49,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "programming language"
+      ],
+      "selection_hints": [
+        "coding"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51099528",
+      "hn_id": 51099528,
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "hn_url": "https://news.ycombinator.com/item?id=51099528",
+      "category": "AI",
+      "posted_at": "2026-12-29T05:47:47Z",
+      "fetched_at": "2026-12-30T06:39:58Z",
+      "score": 155,
+      "comment_count": 81,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
     }
   ],
   "candidate_count": 40
