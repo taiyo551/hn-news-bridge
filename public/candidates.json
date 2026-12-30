@@ -1,62 +1,18 @@
 {
-  "generated_at": "2026-12-30T17:54:58Z",
-  "source_data_as_of": "2026-12-30T06:40:52Z",
+  "generated_at": "2026-12-30T23:55:22Z",
+  "source_data_as_of": "2026-12-30T19:39:17Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-23T17:54:58Z",
-  "eligible_count_before_dedup": 431,
+  "window_start": "2026-12-23T23:55:22Z",
+  "eligible_count_before_dedup": 436,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "d4b36381399045168cf7e54d4af1f02e1bcb722f"
+    "commit": "55070d5f5583819d251a5b2b48d8ca6eda957b16"
   },
   "articles": [
-    {
-      "id": "HN-51027595",
-      "hn_id": 51027595,
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "hn_url": "https://news.ycombinator.com/item?id=51027595",
-      "category": "AI",
-      "posted_at": "2026-12-23T19:17:45Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
-      "score": 2014,
-      "comment_count": 745,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51028083",
-      "hn_id": 51028083,
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "hn_url": "https://news.ycombinator.com/item?id=51028083",
-      "category": "AI",
-      "posted_at": "2026-12-23T19:56:25Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
-      "score": 221,
-      "comment_count": 110,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai agent"
-      ],
-      "selection_hints": [
-        "AI",
-        "agent"
-      ],
-      "snippet": ""
-    },
     {
       "id": "HN-51055600",
       "hn_id": 51055600,
@@ -87,8 +43,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51051727",
       "category": "AI",
       "posted_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
-      "score": 82,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 83,
       "comment_count": 9,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -130,7 +86,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093486",
       "category": "AI",
       "posted_at": "2026-12-28T20:15:36Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 40,
       "comment_count": 1,
       "score_gain_24h_observed": null,
@@ -239,11 +195,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51114330",
       "category": "AI",
       "posted_at": "2026-12-30T04:22:57Z",
-      "fetched_at": "2026-12-30T06:40:52Z",
+      "fetched_at": "2026-12-30T19:39:17Z",
       "score": 3,
       "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "score_gain_24h_observed": 0,
+      "comment_gain_24h_observed": 0,
       "keywords": [],
       "selection_hints": [
         "LLM",
@@ -303,11 +259,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104011",
       "category": "Other",
       "posted_at": "2026-12-29T14:16:35Z",
-      "fetched_at": "2026-12-30T06:40:52Z",
-      "score": 1623,
-      "comment_count": 816,
-      "score_gain_24h_observed": 433,
-      "comment_gain_24h_observed": 196,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 1740,
+      "comment_count": 860,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "testing"
@@ -344,7 +300,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 1207,
       "comment_count": 476,
       "score_gain_24h_observed": null,
@@ -359,6 +315,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51090202",
+      "hn_id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "hn_url": "https://news.ycombinator.com/item?id=51090202",
+      "category": "Other",
+      "posted_at": "2026-12-28T16:44:20Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 961,
+      "comment_count": 663,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ask hn"
+      ],
+      "selection_hints": [
+        "coding"
+      ],
+      "snippet": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow \"check system security settings\" toggle it's a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank's own \"Desktop App Mode\" knowledge base article (updat"
+    },
+    {
       "id": "HN-51102198",
       "hn_id": 51102198,
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -366,11 +343,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102198",
       "category": "AI",
       "posted_at": "2026-12-29T11:37:46Z",
-      "fetched_at": "2026-12-30T06:40:52Z",
-      "score": 704,
-      "comment_count": 405,
-      "score_gain_24h_observed": 90,
-      "comment_gain_24h_observed": 57,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 718,
+      "comment_count": 422,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -385,7 +362,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072023",
       "category": "AI",
       "posted_at": "2026-12-27T09:16:39Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 580,
       "comment_count": 280,
       "score_gain_24h_observed": null,
@@ -404,7 +381,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
       "category": "AI",
       "posted_at": "2026-12-27T13:29:24Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 437,
       "comment_count": 345,
       "score_gain_24h_observed": null,
@@ -423,9 +400,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51098769",
       "category": "Other",
       "posted_at": "2026-12-29T04:13:21Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
-      "score": 464,
-      "comment_count": 237,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 470,
+      "comment_count": 239,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -442,9 +419,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "category": "AI",
       "posted_at": "2026-12-26T17:23:59Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 241,
-      "comment_count": 395,
+      "comment_count": 397,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -463,9 +440,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51050669",
       "category": "Other",
       "posted_at": "2026-12-25T15:49:54Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 442,
-      "comment_count": 149,
+      "comment_count": 151,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -482,14 +459,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086663",
       "category": "AI",
       "posted_at": "2026-12-28T12:39:41Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
-      "score": 399,
-      "comment_count": 181,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 401,
+      "comment_count": 182,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51117176",
+      "hn_id": 51117176,
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "hn_url": "https://news.ycombinator.com/item?id=51117176",
+      "category": "Security",
+      "posted_at": "2026-12-30T10:37:45Z",
+      "fetched_at": "2026-12-30T19:39:17Z",
+      "score": 325,
+      "comment_count": 195,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
       ],
       "snippet": ""
     },
@@ -501,11 +497,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104927",
       "category": "Security",
       "posted_at": "2026-12-29T15:20:13Z",
-      "fetched_at": "2026-12-30T06:40:52Z",
-      "score": 252,
-      "comment_count": 183,
-      "score_gain_24h_observed": 39,
-      "comment_gain_24h_observed": 26,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 256,
+      "comment_count": 188,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "open source",
         "vibe coded"
@@ -523,9 +519,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51065739",
       "category": "AI",
       "posted_at": "2026-12-26T19:49:28Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 156,
-      "comment_count": 271,
+      "comment_count": 274,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -542,7 +538,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51077249",
       "category": "AI",
       "posted_at": "2026-12-27T19:28:49Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 238,
       "comment_count": 166,
       "score_gain_24h_observed": null,
@@ -561,9 +557,28 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059804",
       "category": "Security",
       "posted_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 192,
-      "comment_count": 209,
+      "comment_count": 210,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51108351",
+      "hn_id": 51108351,
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "hn_url": "https://news.ycombinator.com/item?id=51108351",
+      "category": "Security",
+      "posted_at": "2026-12-29T19:11:52Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 286,
+      "comment_count": 93,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -580,7 +595,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51079804",
       "category": "AI",
       "posted_at": "2026-12-28T00:19:36Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 186,
       "comment_count": 160,
       "score_gain_24h_observed": null,
@@ -592,6 +607,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51104266",
+      "hn_id": 51104266,
+      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "hn_url": "https://news.ycombinator.com/item?id=51104266",
+      "category": "AI",
+      "posted_at": "2026-12-29T14:34:56Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 244,
+      "comment_count": 88,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "open source"
+      ],
+      "snippet": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have "
+    },
+    {
       "id": "HN-51045551",
       "hn_id": 51045551,
       "title": "Zerotier Data Security Incident",
@@ -599,7 +635,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51045551",
       "category": "Security",
       "posted_at": "2026-12-25T02:49:27Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 214,
       "comment_count": 85,
       "score_gain_24h_observed": null,
@@ -613,27 +649,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51104266",
-      "hn_id": 51104266,
-      "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-      "url": "https://kantiai.com/",
-      "hn_url": "https://news.ycombinator.com/item?id=51104266",
-      "category": "AI",
-      "posted_at": "2026-12-29T14:34:56Z",
-      "fetched_at": "2026-12-30T06:40:52Z",
-      "score": 217,
-      "comment_count": 79,
-      "score_gain_24h_observed": 36,
-      "comment_gain_24h_observed": 10,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "open source"
-      ],
-      "snippet": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have "
-    },
-    {
       "id": "HN-51086720",
       "hn_id": 51086720,
       "title": "FastAPI now supports MCP (powered by FastMCP)",
@@ -641,9 +656,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086720",
       "category": "Other",
       "posted_at": "2026-12-28T12:43:26Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
-      "score": 227,
-      "comment_count": 49,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 232,
+      "comment_count": 50,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -700,7 +715,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51070142",
       "category": "Programming",
       "posted_at": "2026-12-27T03:57:34Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 205,
       "comment_count": 49,
       "score_gain_24h_observed": null,
@@ -721,94 +736,12 @@
       "hn_url": "https://news.ycombinator.com/item?id=51099528",
       "category": "AI",
       "posted_at": "2026-12-29T05:47:47Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
       "score": 155,
-      "comment_count": 81,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51070459",
-      "hn_id": 51070459,
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51070459",
-      "category": "AI",
-      "posted_at": "2026-12-27T04:46:00Z",
-      "fetched_at": "2026-12-30T06:39:58Z",
-      "score": 151,
       "comment_count": 82,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai models"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51077159",
-      "hn_id": 51077159,
-      "title": "Things AI won't do in 2027",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "hn_url": "https://news.ycombinator.com/item?id=51077159",
-      "category": "AI",
-      "posted_at": "2026-12-27T19:18:59Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 115,
-      "comment_count": 101,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "things ai"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51108351",
-      "hn_id": 51108351,
-      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-      "url": "https://pentester.ca/blog/troomi",
-      "hn_url": "https://news.ycombinator.com/item?id=51108351",
-      "category": "Security",
-      "posted_at": "2026-12-29T19:11:52Z",
-      "fetched_at": "2026-12-30T06:40:52Z",
-      "score": 158,
-      "comment_count": 56,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
       "keywords": [],
-      "selection_hints": [
-        "security"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51068225",
-      "hn_id": 51068225,
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "hn_url": "https://news.ycombinator.com/item?id=51068225",
-      "category": "AI",
-      "posted_at": "2026-12-26T23:38:35Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 136,
-      "comment_count": 76,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai models"
-      ],
       "selection_hints": [
         "AI"
       ],
@@ -822,11 +755,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108165",
       "category": "Other",
       "posted_at": "2026-12-29T18:59:30Z",
-      "fetched_at": "2026-12-30T06:40:52Z",
-      "score": 61,
-      "comment_count": 146,
-      "score_gain_24h_observed": 31,
-      "comment_gain_24h_observed": 85,
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 66,
+      "comment_count": 168,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ask hn"
       ],
@@ -834,6 +767,65 @@
         "AI"
       ],
       "snippet": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done by AI? I can't imagine most humans would feel safe in a world where they are completely useless. Do you think OpenAI and Anthropic will stop AI development before this point?"
+    },
+    {
+      "id": "HN-51070459",
+      "hn_id": 51070459,
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51070459",
+      "category": "AI",
+      "posted_at": "2026-12-27T04:46:00Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 151,
+      "comment_count": 83,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai models"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51113632",
+      "hn_id": 51113632,
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "hn_url": "https://news.ycombinator.com/item?id=51113632",
+      "category": "AI",
+      "posted_at": "2026-12-30T02:47:06Z",
+      "fetched_at": "2026-12-30T19:39:17Z",
+      "score": 106,
+      "comment_count": 124,
+      "score_gain_24h_observed": 35,
+      "comment_gain_24h_observed": 49,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51102137",
+      "hn_id": 51102137,
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "hn_url": "https://news.ycombinator.com/item?id=51102137",
+      "category": "AI",
+      "posted_at": "2026-12-29T11:30:35Z",
+      "fetched_at": "2026-12-30T19:38:29Z",
+      "score": 177,
+      "comment_count": 47,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and lo"
     }
   ],
   "candidate_count": 40
