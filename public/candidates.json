@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-30T23:55:22Z",
-  "source_data_as_of": "2026-12-30T19:39:17Z",
+  "generated_at": "2026-12-31T15:38:42Z",
+  "source_data_as_of": "2026-12-31T06:36:06Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-23T23:55:22Z",
-  "eligible_count_before_dedup": 436,
+  "window_start": "2026-12-24T15:38:42Z",
+  "eligible_count_before_dedup": 435,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "55070d5f5583819d251a5b2b48d8ca6eda957b16"
+    "commit": "04640892d5afa4b99897a2ab93dae0b14bf5b319"
   },
   "articles": [
     {
@@ -86,7 +86,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51093486",
       "category": "AI",
       "posted_at": "2026-12-28T20:15:36Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 40,
       "comment_count": 1,
       "score_gain_24h_observed": null,
@@ -165,29 +165,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51034076",
-      "hn_id": 51034076,
-      "title": "I added 4 lines to a Hugging Face GGUF and hijacked a local coding agent",
-      "url": "https://quesma.com/blog/gguf-backdoor/",
-      "hn_url": "https://news.ycombinator.com/item?id=51034076",
-      "category": "Other",
-      "posted_at": "2026-12-24T06:27:08Z",
-      "fetched_at": "2026-12-26T06:02:33Z",
-      "score": 5,
-      "comment_count": 2,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "coding agent",
-        "hugging face"
-      ],
-      "selection_hints": [
-        "agent",
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51114330",
       "hn_id": 51114330,
       "title": "llm-d: Open distributed inference for agents on Google Cloud TPUs and GPUs",
@@ -195,11 +172,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51114330",
       "category": "AI",
       "posted_at": "2026-12-30T04:22:57Z",
-      "fetched_at": "2026-12-30T19:39:17Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 3,
       "comment_count": 0,
-      "score_gain_24h_observed": 0,
-      "comment_gain_24h_observed": 0,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "LLM",
@@ -230,28 +207,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51038413",
-      "hn_id": 51038413,
-      "title": "Are AI Walled Gardens Breaking Open Source? [video]",
-      "url": "https://www.youtube.com/watch?v=Mr2X8GjQL_s",
-      "hn_url": "https://news.ycombinator.com/item?id=51038413",
-      "category": "AI",
-      "posted_at": "2026-12-24T14:56:19Z",
-      "fetched_at": "2026-12-26T13:16:55Z",
-      "score": 3,
-      "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "open source"
-      ],
-      "selection_hints": [
-        "AI",
-        "open source"
-      ],
-      "snippet": ""
-    },
-    {
       "id": "HN-51104011",
       "hn_id": 51104011,
       "title": "Unauthorized exfiltration from a testing environment",
@@ -259,9 +214,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104011",
       "category": "Other",
       "posted_at": "2026-12-29T14:16:35Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 1740,
-      "comment_count": 860,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 1765,
+      "comment_count": 874,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -271,26 +226,25 @@
       "snippet": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke..."
     },
     {
-      "id": "HN-51036170",
-      "hn_id": 51036170,
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "hn_url": "https://news.ycombinator.com/item?id=51036170",
-      "category": "AI",
-      "posted_at": "2026-12-24T11:33:09Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 1287,
-      "comment_count": 760,
+      "id": "HN-51090202",
+      "hn_id": 51090202,
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "hn_url": "https://news.ycombinator.com/item?id=51090202",
+      "category": "Other",
+      "posted_at": "2026-12-28T16:44:20Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 1114,
+      "comment_count": 753,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ai model",
-        "frontier ai"
+        "ask hn"
       ],
       "selection_hints": [
-        "AI"
+        "coding"
       ],
-      "snippet": ""
+      "snippet": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow \"check system security settings\" toggle it's a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank's own \"Desktop App Mode\" knowledge base article (updat"
     },
     {
       "id": "HN-51062875",
@@ -300,8 +254,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 1207,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 1208,
       "comment_count": 476,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -315,27 +269,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51090202",
-      "hn_id": 51090202,
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item?id=51090202",
-      "hn_url": "https://news.ycombinator.com/item?id=51090202",
-      "category": "Other",
-      "posted_at": "2026-12-28T16:44:20Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 961,
-      "comment_count": 663,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "coding"
-      ],
-      "snippet": "I applied for an engineering role and was sent a 90-minute HackerRank assessment that requires their Desktop App on macOS. Before you can even see a question, the app blocks you from continuing unless you grant: - Screen Recording - Accessibility - Full Disk Access On macOS, Full Disk Access isn't a narrow \"check system security settings\" toggle it's a broad TCC grant that bypasses sandboxing for a closed-source binary. Meanwhile, HackerRank's own \"Desktop App Mode\" knowledge base article (updat"
-    },
-    {
       "id": "HN-51102198",
       "hn_id": 51102198,
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -343,9 +276,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102198",
       "category": "AI",
       "posted_at": "2026-12-29T11:37:46Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 718,
-      "comment_count": 422,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 722,
+      "comment_count": 423,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -355,6 +288,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-51121955",
+      "hn_id": 51121955,
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "hn_url": "https://news.ycombinator.com/item?id=51121955",
+      "category": "AI",
+      "posted_at": "2026-12-30T18:09:34Z",
+      "fetched_at": "2026-12-31T06:36:06Z",
+      "score": 499,
+      "comment_count": 408,
+      "score_gain_24h_observed": 373,
+      "comment_gain_24h_observed": 348,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert..."
+    },
+    {
       "id": "HN-51072023",
       "hn_id": 51072023,
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
@@ -362,7 +314,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072023",
       "category": "AI",
       "posted_at": "2026-12-27T09:16:39Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 580,
       "comment_count": 280,
       "score_gain_24h_observed": null,
@@ -381,8 +333,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
       "category": "AI",
       "posted_at": "2026-12-27T13:29:24Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 437,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 438,
       "comment_count": 345,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -400,9 +352,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51098769",
       "category": "Other",
       "posted_at": "2026-12-29T04:13:21Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 470,
-      "comment_count": 239,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 474,
+      "comment_count": 246,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -419,18 +371,38 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "category": "AI",
       "posted_at": "2026-12-26T17:23:59Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 241,
-      "comment_count": 397,
+      "comment_count": 400,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ask hn"
+        "ask hn",
+        "ai era"
       ],
       "selection_hints": [
         "AI"
       ],
       "snippet": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?"
+    },
+    {
+      "id": "HN-51120843",
+      "hn_id": 51120843,
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn_url": "https://news.ycombinator.com/item?id=51120843",
+      "category": "Other",
+      "posted_at": "2026-12-30T16:34:35Z",
+      "fetched_at": "2026-12-31T06:36:06Z",
+      "score": 482,
+      "comment_count": 148,
+      "score_gain_24h_observed": 332,
+      "comment_gain_24h_observed": 97,
+      "keywords": [],
+      "selection_hints": [
+        "agent"
+      ],
+      "snippet": ""
     },
     {
       "id": "HN-51050669",
@@ -459,33 +431,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086663",
       "category": "AI",
       "posted_at": "2026-12-28T12:39:41Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 401,
-      "comment_count": 182,
+      "comment_count": 184,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51117176",
-      "hn_id": 51117176,
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "hn_url": "https://news.ycombinator.com/item?id=51117176",
-      "category": "Security",
-      "posted_at": "2026-12-30T10:37:45Z",
-      "fetched_at": "2026-12-30T19:39:17Z",
-      "score": 325,
-      "comment_count": 195,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "security"
       ],
       "snippet": ""
     },
@@ -497,7 +450,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104927",
       "category": "Security",
       "posted_at": "2026-12-29T15:20:13Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 256,
       "comment_count": 188,
       "score_gain_24h_observed": null,
@@ -519,9 +472,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51065739",
       "category": "AI",
       "posted_at": "2026-12-26T19:49:28Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 156,
-      "comment_count": 274,
+      "comment_count": 275,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -538,7 +491,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51077249",
       "category": "AI",
       "posted_at": "2026-12-27T19:28:49Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 238,
       "comment_count": 166,
       "score_gain_24h_observed": null,
@@ -557,7 +510,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059804",
       "category": "Security",
       "posted_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 192,
       "comment_count": 210,
       "score_gain_24h_observed": null,
@@ -576,14 +529,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108351",
       "category": "Security",
       "posted_at": "2026-12-29T19:11:52Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 286,
-      "comment_count": 93,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 292,
+      "comment_count": 97,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51123733",
+      "hn_id": 51123733,
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "hn_url": "https://news.ycombinator.com/item?id=51123733",
+      "category": "AI",
+      "posted_at": "2026-12-30T20:14:05Z",
+      "fetched_at": "2026-12-31T06:36:06Z",
+      "score": 185,
+      "comment_count": 202,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -595,8 +567,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51079804",
       "category": "AI",
       "posted_at": "2026-12-28T00:19:36Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 186,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 187,
       "comment_count": 160,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -614,8 +586,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104266",
       "category": "AI",
       "posted_at": "2026-12-29T14:34:56Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 244,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 248,
       "comment_count": 88,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -656,7 +628,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086720",
       "category": "Other",
       "posted_at": "2026-12-28T12:43:26Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 232,
       "comment_count": 50,
       "score_gain_24h_observed": null,
@@ -715,7 +687,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51070142",
       "category": "Programming",
       "posted_at": "2026-12-27T03:57:34Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 205,
       "comment_count": 49,
       "score_gain_24h_observed": null,
@@ -729,23 +701,23 @@
       "snippet": ""
     },
     {
-      "id": "HN-51099528",
-      "hn_id": 51099528,
-      "title": "AI is making everything sound the same",
-      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-      "hn_url": "https://news.ycombinator.com/item?id=51099528",
+      "id": "HN-51102137",
+      "hn_id": 51102137,
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "hn_url": "https://news.ycombinator.com/item?id=51102137",
       "category": "AI",
-      "posted_at": "2026-12-29T05:47:47Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 155,
-      "comment_count": 82,
+      "posted_at": "2026-12-29T11:30:35Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 191,
+      "comment_count": 52,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
       ],
-      "snippet": ""
+      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and lo"
     },
     {
       "id": "HN-51108165",
@@ -755,9 +727,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108165",
       "category": "Other",
       "posted_at": "2026-12-29T18:59:30Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 66,
-      "comment_count": 168,
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 67,
+      "comment_count": 173,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -769,6 +741,44 @@
       "snippet": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done by AI? I can't imagine most humans would feel safe in a world where they are completely useless. Do you think OpenAI and Anthropic will stop AI development before this point?"
     },
     {
+      "id": "HN-51113632",
+      "hn_id": 51113632,
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "hn_url": "https://news.ycombinator.com/item?id=51113632",
+      "category": "AI",
+      "posted_at": "2026-12-30T02:47:06Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 112,
+      "comment_count": 127,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51099528",
+      "hn_id": 51099528,
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "hn_url": "https://news.ycombinator.com/item?id=51099528",
+      "category": "AI",
+      "posted_at": "2026-12-29T05:47:47Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
+      "score": 156,
+      "comment_count": 82,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51070459",
       "hn_id": 51070459,
       "title": "Intel GPU D270: Software Ready for Evolving AI Models",
@@ -776,7 +786,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51070459",
       "category": "AI",
       "posted_at": "2026-12-27T04:46:00Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
+      "fetched_at": "2026-12-31T06:35:19Z",
       "score": 151,
       "comment_count": 83,
       "score_gain_24h_observed": null,
@@ -790,42 +800,25 @@
       "snippet": ""
     },
     {
-      "id": "HN-51113632",
-      "hn_id": 51113632,
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "hn_url": "https://news.ycombinator.com/item?id=51113632",
+      "id": "HN-51077159",
+      "hn_id": 51077159,
+      "title": "Things AI won't do in 2027",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "hn_url": "https://news.ycombinator.com/item?id=51077159",
       "category": "AI",
-      "posted_at": "2026-12-30T02:47:06Z",
-      "fetched_at": "2026-12-30T19:39:17Z",
-      "score": 106,
-      "comment_count": 124,
-      "score_gain_24h_observed": 35,
-      "comment_gain_24h_observed": 49,
-      "keywords": [],
+      "posted_at": "2026-12-27T19:18:59Z",
+      "fetched_at": "2026-12-29T07:16:53Z",
+      "score": 115,
+      "comment_count": 101,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "things ai"
+      ],
       "selection_hints": [
         "AI"
       ],
       "snippet": ""
-    },
-    {
-      "id": "HN-51102137",
-      "hn_id": 51102137,
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "hn_url": "https://news.ycombinator.com/item?id=51102137",
-      "category": "AI",
-      "posted_at": "2026-12-29T11:30:35Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 177,
-      "comment_count": 47,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and lo"
     }
   ],
   "candidate_count": 40
