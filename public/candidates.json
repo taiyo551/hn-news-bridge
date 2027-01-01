@@ -1,18 +1,41 @@
 {
-  "generated_at": "2027-01-01T11:43:43Z",
-  "source_data_as_of": "2027-01-01T07:04:53Z",
+  "generated_at": "2027-01-01T20:20:01Z",
+  "source_data_as_of": "2027-01-01T19:57:30Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-25T11:43:43Z",
-  "eligible_count_before_dedup": 504,
+  "window_start": "2026-12-25T20:20:01Z",
+  "eligible_count_before_dedup": 516,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "3c7cc07c15bb2990d7ccfec0fc4cd1cc806b1328"
+    "commit": "d4f620148e97259d9341f9b8e49ee547cdc9134b"
   },
   "articles": [
+    {
+      "id": "HN-51141737",
+      "hn_id": 51141737,
+      "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+      "url": "https://cozec.github.io/silentdiff/",
+      "hn_url": "https://news.ycombinator.com/item?id=51141737",
+      "category": "AI",
+      "posted_at": "2027-01-01T02:03:56Z",
+      "fetched_at": "2027-01-01T19:57:30Z",
+      "score": 4,
+      "comment_count": 2,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "coding agent"
+      ],
+      "selection_hints": [
+        "AI",
+        "agent",
+        "coding"
+      ],
+      "snippet": ""
+    },
     {
       "id": "HN-51055600",
       "hn_id": 51055600,
@@ -32,49 +55,6 @@
       "selection_hints": [
         "agent",
         "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51051727",
-      "hn_id": 51051727,
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "hn_url": "https://news.ycombinator.com/item?id=51051727",
-      "category": "AI",
-      "posted_at": "2026-12-25T17:35:19Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 83,
-      "comment_count": 9,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "data center",
-        "supply chain"
-      ],
-      "selection_hints": [
-        "AI",
-        "MCP"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51050198",
-      "hn_id": 51050198,
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "hn_url": "https://news.ycombinator.com/item?id=51050198",
-      "category": "AI",
-      "posted_at": "2026-12-25T14:59:14Z",
-      "fetched_at": "2026-12-28T22:34:51Z",
-      "score": 76,
-      "comment_count": 14,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI",
-        "LLM"
       ],
       "snippet": ""
     },
@@ -150,17 +130,39 @@
       "hn_url": "https://news.ycombinator.com/item?id=51141572",
       "category": "Programming",
       "posted_at": "2027-01-01T01:45:34Z",
-      "fetched_at": "2027-01-01T07:04:53Z",
+      "fetched_at": "2027-01-01T19:57:30Z",
       "score": 10,
       "comment_count": 0,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
+      "score_gain_24h_observed": 0,
+      "comment_gain_24h_observed": 0,
       "keywords": [],
       "selection_hints": [
         "database",
         "Python"
       ],
       "snippet": ""
+    },
+    {
+      "id": "HN-51143616",
+      "hn_id": 51143616,
+      "title": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+      "url": "https://news.ycombinator.com/item?id=51143616",
+      "hn_url": "https://news.ycombinator.com/item?id=51143616",
+      "category": "AI",
+      "posted_at": "2027-01-01T06:32:03Z",
+      "fetched_at": "2027-01-01T19:57:30Z",
+      "score": 8,
+      "comment_count": 1,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "open source"
+      ],
+      "selection_hints": [
+        "AI",
+        "open source"
+      ],
+      "snippet": "$ cd /Users/me/code/pinetime/wasp-os D=$(mktemp -d /tmp/steps-review.XXXXXX); echo $D > /tmp/steps-review-path git worktree add -q --detach $D/src origin/main cat > $D/prompt.txt $D/review.txt 2>$D/err.txt < /dev/null; echo \"exit=$?\"; cat $D/review.txt | head -150; tail -5 $D/err.txt (timeout 600s) exit=1 Codex error: This content was flagged for possible cybersecurity risk. If this seems wrong, try rephrasing your request. If you’re doing authorized security work that requires more cyber permis"
     },
     {
       "id": "HN-51069030",
@@ -175,9 +177,7 @@
       "comment_count": 0,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [
-        "age ai"
-      ],
+      "keywords": [],
       "selection_hints": [
         "AI",
         "security"
@@ -234,9 +234,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104011",
       "category": "Other",
       "posted_at": "2026-12-29T14:16:35Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 1779,
-      "comment_count": 882,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 1780,
+      "comment_count": 883,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -253,9 +253,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51090202",
       "category": "Other",
       "posted_at": "2026-12-28T16:44:20Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 1181,
-      "comment_count": 788,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 1184,
+      "comment_count": 791,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -274,9 +274,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
+      "fetched_at": "2027-01-01T19:56:31Z",
       "score": 1208,
-      "comment_count": 479,
+      "comment_count": 480,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -296,8 +296,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102198",
       "category": "AI",
       "posted_at": "2026-12-29T11:37:46Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 726,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 727,
       "comment_count": 423,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -315,11 +315,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51130327",
       "category": "Other",
       "posted_at": "2026-12-31T09:16:33Z",
-      "fetched_at": "2027-01-01T07:04:53Z",
-      "score": 507,
-      "comment_count": 516,
-      "score_gain_24h_observed": 47,
-      "comment_gain_24h_observed": 52,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 528,
+      "comment_count": 543,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ai generated"
       ],
@@ -336,9 +336,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51121955",
       "category": "AI",
       "posted_at": "2026-12-30T18:09:34Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 562,
-      "comment_count": 446,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 569,
+      "comment_count": 447,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -355,9 +355,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51120843",
       "category": "Other",
       "posted_at": "2026-12-30T16:34:35Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 704,
-      "comment_count": 191,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 710,
+      "comment_count": 190,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -424,6 +424,27 @@
       "snippet": ""
     },
     {
+      "id": "HN-51147543",
+      "hn_id": 51147543,
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "hn_url": "https://news.ycombinator.com/item?id=51147543",
+      "category": "AI",
+      "posted_at": "2027-01-01T15:04:49Z",
+      "fetched_at": "2027-01-01T19:57:30Z",
+      "score": 367,
+      "comment_count": 310,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "lot like"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51063812",
       "hn_id": 51063812,
       "title": "Ask HN: How are you hoping to build a business in the AI era?",
@@ -437,8 +458,7 @@
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ask hn",
-        "ai era"
+        "ask hn"
       ],
       "selection_hints": [
         "AI"
@@ -446,23 +466,25 @@
       "snippet": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?"
     },
     {
-      "id": "HN-51050669",
-      "hn_id": 51050669,
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "hn_url": "https://news.ycombinator.com/item?id=51050669",
-      "category": "Other",
-      "posted_at": "2026-12-25T15:49:54Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 442,
-      "comment_count": 151,
+      "id": "HN-51146328",
+      "hn_id": 51146328,
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "hn_url": "https://news.ycombinator.com/item?id=51146328",
+      "category": "AI",
+      "posted_at": "2027-01-01T13:04:49Z",
+      "fetched_at": "2027-01-01T19:57:30Z",
+      "score": 188,
+      "comment_count": 425,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "inference"
+      "keywords": [
+        "ask hn"
       ],
-      "snippet": ""
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779"
     },
     {
       "id": "HN-51086663",
@@ -506,6 +528,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-51132881",
+      "hn_id": 51132881,
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132881",
+      "category": "Other",
+      "posted_at": "2026-12-31T14:04:36Z",
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 278,
+      "comment_count": 158,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "inference"
+      ],
+      "snippet": ""
+    },
+    {
       "id": "HN-51065739",
       "hn_id": 51065739,
       "title": "Biology won't fall to AI the way math did",
@@ -532,33 +573,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=51123733",
       "category": "AI",
       "posted_at": "2026-12-30T20:14:05Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 200,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 201,
       "comment_count": 227,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51132881",
-      "hn_id": 51132881,
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "hn_url": "https://news.ycombinator.com/item?id=51132881",
-      "category": "Other",
-      "posted_at": "2026-12-31T14:04:36Z",
-      "fetched_at": "2027-01-01T07:04:53Z",
-      "score": 263,
-      "comment_count": 152,
-      "score_gain_24h_observed": 75,
-      "comment_gain_24h_observed": 39,
-      "keywords": [],
-      "selection_hints": [
-        "inference"
       ],
       "snippet": ""
     },
@@ -589,7 +611,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059804",
       "category": "Security",
       "posted_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
+      "fetched_at": "2027-01-01T19:56:31Z",
       "score": 193,
       "comment_count": 211,
       "score_gain_24h_observed": null,
@@ -608,14 +630,33 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108351",
       "category": "Security",
       "posted_at": "2026-12-29T19:11:52Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 301,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 302,
       "comment_count": 97,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "security"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51139415",
+      "hn_id": 51139415,
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "hn_url": "https://news.ycombinator.com/item?id=51139415",
+      "category": "AI",
+      "posted_at": "2026-12-31T22:05:10Z",
+      "fetched_at": "2027-01-01T19:57:30Z",
+      "score": 208,
+      "comment_count": 170,
+      "score_gain_24h_observed": 31,
+      "comment_gain_24h_observed": 43,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
       ],
       "snippet": ""
     },
@@ -646,8 +687,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104266",
       "category": "AI",
       "posted_at": "2026-12-29T14:34:56Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 254,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 255,
       "comment_count": 91,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -660,15 +701,15 @@
       "snippet": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have "
     },
     {
-      "id": "HN-51139415",
-      "hn_id": 51139415,
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "hn_url": "https://news.ycombinator.com/item?id=51139415",
+      "id": "HN-51147905",
+      "hn_id": 51147905,
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "hn_url": "https://news.ycombinator.com/item?id=51147905",
       "category": "AI",
-      "posted_at": "2026-12-31T22:05:10Z",
-      "fetched_at": "2027-01-01T07:04:53Z",
-      "score": 177,
+      "posted_at": "2027-01-01T15:42:20Z",
+      "fetched_at": "2027-01-01T19:57:30Z",
+      "score": 187,
       "comment_count": 127,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -686,11 +727,11 @@
       "hn_url": "https://news.ycombinator.com/item?id=51129875",
       "category": "AI",
       "posted_at": "2026-12-31T08:00:01Z",
-      "fetched_at": "2027-01-01T07:04:53Z",
-      "score": 190,
-      "comment_count": 99,
-      "score_gain_24h_observed": 9,
-      "comment_gain_24h_observed": 3,
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 194,
+      "comment_count": 102,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [
         "ai tools"
       ],
@@ -707,7 +748,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086720",
       "category": "Other",
       "posted_at": "2026-12-28T12:43:26Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
+      "fetched_at": "2027-01-01T19:56:31Z",
       "score": 232,
       "comment_count": 50,
       "score_gain_24h_observed": null,
@@ -715,6 +756,44 @@
       "keywords": [],
       "selection_hints": [
         "MCP"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51102137",
+      "hn_id": 51102137,
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "hn_url": "https://news.ycombinator.com/item?id=51102137",
+      "category": "AI",
+      "posted_at": "2026-12-29T11:30:35Z",
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 203,
+      "comment_count": 62,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and lo"
+    },
+    {
+      "id": "HN-51129845",
+      "hn_id": 51129845,
+      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "hn_url": "https://news.ycombinator.com/item?id=51129845",
+      "category": "Other",
+      "posted_at": "2026-12-31T07:55:34Z",
+      "fetched_at": "2027-01-01T19:56:31Z",
+      "score": 221,
+      "comment_count": 43,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "OCR"
       ],
       "snippet": ""
     },
@@ -736,86 +815,6 @@
         "coding"
       ],
       "snippet": ""
-    },
-    {
-      "id": "HN-51102137",
-      "hn_id": 51102137,
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "hn_url": "https://news.ycombinator.com/item?id=51102137",
-      "category": "AI",
-      "posted_at": "2026-12-29T11:30:35Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 202,
-      "comment_count": 60,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and lo"
-    },
-    {
-      "id": "HN-51070142",
-      "hn_id": 51070142,
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "hn_url": "https://news.ycombinator.com/item?id=51070142",
-      "category": "Programming",
-      "posted_at": "2026-12-27T03:57:34Z",
-      "fetched_at": "2026-12-31T19:55:47Z",
-      "score": 205,
-      "comment_count": 49,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "programming language"
-      ],
-      "selection_hints": [
-        "coding"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51129845",
-      "hn_id": 51129845,
-      "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-      "url": "https://github.com/sunmodza/picgrep",
-      "hn_url": "https://news.ycombinator.com/item?id=51129845",
-      "category": "Other",
-      "posted_at": "2026-12-31T07:55:34Z",
-      "fetched_at": "2027-01-01T07:04:53Z",
-      "score": 209,
-      "comment_count": 41,
-      "score_gain_24h_observed": 25,
-      "comment_gain_24h_observed": 4,
-      "keywords": [],
-      "selection_hints": [
-        "OCR"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51108165",
-      "hn_id": 51108165,
-      "title": "Ask HN: What is the end game of AI?",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "hn_url": "https://news.ycombinator.com/item?id=51108165",
-      "category": "Other",
-      "posted_at": "2026-12-29T18:59:30Z",
-      "fetched_at": "2027-01-01T07:04:03Z",
-      "score": 72,
-      "comment_count": 177,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ask hn"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done by AI? I can't imagine most humans would feel safe in a world where they are completely useless. Do you think OpenAI and Anthropic will stop AI development before this point?"
     }
   ],
   "candidate_count": 40
