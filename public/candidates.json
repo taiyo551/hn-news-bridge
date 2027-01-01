@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-31T15:38:42Z",
-  "source_data_as_of": "2026-12-31T06:36:06Z",
+  "generated_at": "2027-01-01T03:05:44Z",
+  "source_data_as_of": "2026-12-31T19:56:44Z",
   "offline": false,
   "source_is_stale": false,
   "window_days": 7,
-  "window_start": "2026-12-24T15:38:42Z",
-  "eligible_count_before_dedup": 435,
+  "window_start": "2026-12-25T03:05:44Z",
+  "eligible_count_before_dedup": 456,
   "selection_method": "カテゴリとキーワードによる一次抽出。実務的価値の最終判断はChatGPTが原文を確認して行う。",
   "source": {
     "repository": "taiyo551/Hacker-News-Dashboard",
     "database_path": "data/hn_dashboard.sqlite",
-    "commit": "04640892d5afa4b99897a2ab93dae0b14bf5b319"
+    "commit": "69bd3f349b7d45273a6b995389d8437c566090d8"
   },
   "articles": [
     {
@@ -172,7 +172,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51114330",
       "category": "AI",
       "posted_at": "2026-12-30T04:22:57Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 3,
       "comment_count": 0,
       "score_gain_24h_observed": null,
@@ -214,9 +214,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104011",
       "category": "Other",
       "posted_at": "2026-12-29T14:16:35Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 1765,
-      "comment_count": 874,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 1778,
+      "comment_count": 879,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -233,9 +233,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51090202",
       "category": "Other",
       "posted_at": "2026-12-28T16:44:20Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 1114,
-      "comment_count": 753,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 1171,
+      "comment_count": 777,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -254,7 +254,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51062875",
       "category": "AI",
       "posted_at": "2026-12-26T16:19:19Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 1208,
       "comment_count": 476,
       "score_gain_24h_observed": null,
@@ -276,8 +276,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51102198",
       "category": "AI",
       "posted_at": "2026-12-29T11:37:46Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 722,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 725,
       "comment_count": 423,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -295,16 +295,56 @@
       "hn_url": "https://news.ycombinator.com/item?id=51121955",
       "category": "AI",
       "posted_at": "2026-12-30T18:09:34Z",
-      "fetched_at": "2026-12-31T06:36:06Z",
-      "score": 499,
-      "comment_count": 408,
-      "score_gain_24h_observed": 373,
-      "comment_gain_24h_observed": 348,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 553,
+      "comment_count": 437,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "AI"
       ],
       "snippet": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert..."
+    },
+    {
+      "id": "HN-51130327",
+      "hn_id": 51130327,
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "hn_url": "https://news.ycombinator.com/item?id=51130327",
+      "category": "Other",
+      "posted_at": "2026-12-31T09:16:33Z",
+      "fetched_at": "2026-12-31T19:56:44Z",
+      "score": 460,
+      "comment_count": 464,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [
+        "ai generated"
+      ],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51120843",
+      "hn_id": 51120843,
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "hn_url": "https://news.ycombinator.com/item?id=51120843",
+      "category": "Other",
+      "posted_at": "2026-12-30T16:34:35Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 691,
+      "comment_count": 187,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "agent"
+      ],
+      "snippet": ""
     },
     {
       "id": "HN-51072023",
@@ -314,9 +354,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51072023",
       "category": "AI",
       "posted_at": "2026-12-27T09:16:39Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 580,
-      "comment_count": 280,
+      "comment_count": 282,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -333,7 +373,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51073598",
       "category": "AI",
       "posted_at": "2026-12-27T13:29:24Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 438,
       "comment_count": 345,
       "score_gain_24h_observed": null,
@@ -352,9 +392,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51098769",
       "category": "Other",
       "posted_at": "2026-12-29T04:13:21Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 474,
-      "comment_count": 246,
+      "comment_count": 248,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -371,8 +411,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51063812",
       "category": "AI",
       "posted_at": "2026-12-26T17:23:59Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 241,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 242,
       "comment_count": 400,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -384,25 +424,6 @@
         "AI"
       ],
       "snippet": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?"
-    },
-    {
-      "id": "HN-51120843",
-      "hn_id": 51120843,
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "url": "https://github.com/xraymemory/shrooms.md",
-      "hn_url": "https://news.ycombinator.com/item?id=51120843",
-      "category": "Other",
-      "posted_at": "2026-12-30T16:34:35Z",
-      "fetched_at": "2026-12-31T06:36:06Z",
-      "score": 482,
-      "comment_count": 148,
-      "score_gain_24h_observed": 332,
-      "comment_gain_24h_observed": 97,
-      "keywords": [],
-      "selection_hints": [
-        "agent"
-      ],
-      "snippet": ""
     },
     {
       "id": "HN-51050669",
@@ -431,8 +452,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086663",
       "category": "AI",
       "posted_at": "2026-12-28T12:39:41Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 401,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 402,
       "comment_count": 184,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -450,8 +471,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104927",
       "category": "Security",
       "posted_at": "2026-12-29T15:20:13Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 256,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 257,
       "comment_count": 188,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -472,11 +493,30 @@
       "hn_url": "https://news.ycombinator.com/item?id=51065739",
       "category": "AI",
       "posted_at": "2026-12-26T19:49:28Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 156,
-      "comment_count": 275,
+      "comment_count": 276,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51123733",
+      "hn_id": 51123733,
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "hn_url": "https://news.ycombinator.com/item?id=51123733",
+      "category": "AI",
+      "posted_at": "2026-12-30T20:14:05Z",
+      "fetched_at": "2026-12-31T19:56:44Z",
+      "score": 199,
+      "comment_count": 224,
+      "score_gain_24h_observed": 14,
+      "comment_gain_24h_observed": 22,
       "keywords": [],
       "selection_hints": [
         "AI"
@@ -491,8 +531,8 @@
       "hn_url": "https://news.ycombinator.com/item?id=51077249",
       "category": "AI",
       "posted_at": "2026-12-27T19:28:49Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 238,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 239,
       "comment_count": 166,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
@@ -510,9 +550,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51059804",
       "category": "Security",
       "posted_at": "2026-12-26T11:10:31Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 192,
-      "comment_count": 210,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 193,
+      "comment_count": 211,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -529,33 +569,14 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108351",
       "category": "Security",
       "posted_at": "2026-12-29T19:11:52Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 292,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 300,
       "comment_count": 97,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
       "selection_hints": [
         "security"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51123733",
-      "hn_id": 51123733,
-      "title": "Nobody asked for this AI future",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "hn_url": "https://news.ycombinator.com/item?id=51123733",
-      "category": "AI",
-      "posted_at": "2026-12-30T20:14:05Z",
-      "fetched_at": "2026-12-31T06:36:06Z",
-      "score": 185,
-      "comment_count": 202,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
       ],
       "snippet": ""
     },
@@ -567,7 +588,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51079804",
       "category": "AI",
       "posted_at": "2026-12-28T00:19:36Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 187,
       "comment_count": 160,
       "score_gain_24h_observed": null,
@@ -586,9 +607,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51104266",
       "category": "AI",
       "posted_at": "2026-12-29T14:34:56Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 248,
-      "comment_count": 88,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 252,
+      "comment_count": 91,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -600,23 +621,43 @@
       "snippet": "Kanti TTS is an open-source series of extremely small neural text-to-speech models that are optimized for clean and high quality speech of commonly used words. We are excited to launch preview of two of our models: Kanti Tiny (254 KB: 259,878 bytes) and Kanti Small (5.4 MB: 5,678,184 bytes, still in training and constantly improving. Free to try in the website and we will be launching it with open weights in the coming days.) The size includes the engine, dictionary and rules. Kanti models have "
     },
     {
-      "id": "HN-51045551",
-      "hn_id": 51045551,
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "hn_url": "https://news.ycombinator.com/item?id=51045551",
+      "id": "HN-51129807",
+      "hn_id": 51129807,
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "hn_url": "https://news.ycombinator.com/item?id=51129807",
       "category": "Security",
-      "posted_at": "2026-12-25T02:49:27Z",
-      "fetched_at": "2026-12-30T19:38:29Z",
-      "score": 214,
-      "comment_count": 85,
+      "posted_at": "2026-12-31T07:49:12Z",
+      "fetched_at": "2026-12-31T19:56:44Z",
+      "score": 233,
+      "comment_count": 72,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "security incident"
+        "open source",
+        "web browser"
       ],
       "selection_hints": [
-        "security"
+        "open source"
+      ],
+      "snippet": ""
+    },
+    {
+      "id": "HN-51132881",
+      "hn_id": 51132881,
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "hn_url": "https://news.ycombinator.com/item?id=51132881",
+      "category": "Other",
+      "posted_at": "2026-12-31T14:04:36Z",
+      "fetched_at": "2026-12-31T19:56:44Z",
+      "score": 188,
+      "comment_count": 113,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "inference"
       ],
       "snippet": ""
     },
@@ -628,7 +669,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51086720",
       "category": "Other",
       "posted_at": "2026-12-28T12:43:26Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 232,
       "comment_count": 50,
       "score_gain_24h_observed": null,
@@ -640,25 +681,25 @@
       "snippet": ""
     },
     {
-      "id": "HN-51039208",
-      "hn_id": 51039208,
-      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "hn_url": "https://news.ycombinator.com/item?id=51039208",
+      "id": "HN-51129875",
+      "hn_id": 51129875,
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "hn_url": "https://news.ycombinator.com/item?id=51129875",
       "category": "AI",
-      "posted_at": "2026-12-24T15:58:39Z",
-      "fetched_at": "2026-12-27T13:28:21Z",
-      "score": 137,
-      "comment_count": 130,
+      "posted_at": "2026-12-31T08:00:01Z",
+      "fetched_at": "2026-12-31T19:56:44Z",
+      "score": 181,
+      "comment_count": 96,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
-        "ask hn"
+        "ai tools"
       ],
       "selection_hints": [
         "AI"
       ],
-      "snippet": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it's 36 month 0% financing. Recently there's been a trend of companies (eg. Mount Thor) setting up Apple Silicon cloud i"
+      "snippet": ""
     },
     {
       "id": "HN-51073170",
@@ -680,6 +721,25 @@
       "snippet": ""
     },
     {
+      "id": "HN-51102137",
+      "hn_id": 51102137,
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "hn_url": "https://news.ycombinator.com/item?id=51102137",
+      "category": "AI",
+      "posted_at": "2026-12-29T11:30:35Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 199,
+      "comment_count": 60,
+      "score_gain_24h_observed": null,
+      "comment_gain_24h_observed": null,
+      "keywords": [],
+      "selection_hints": [
+        "AI"
+      ],
+      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and lo"
+    },
+    {
       "id": "HN-51070142",
       "hn_id": 51070142,
       "title": "Dither is a programming language for creative coding",
@@ -687,7 +747,7 @@
       "hn_url": "https://news.ycombinator.com/item?id=51070142",
       "category": "Programming",
       "posted_at": "2026-12-27T03:57:34Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
+      "fetched_at": "2026-12-31T19:55:47Z",
       "score": 205,
       "comment_count": 49,
       "score_gain_24h_observed": null,
@@ -701,25 +761,6 @@
       "snippet": ""
     },
     {
-      "id": "HN-51102137",
-      "hn_id": 51102137,
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "hn_url": "https://news.ycombinator.com/item?id=51102137",
-      "category": "AI",
-      "posted_at": "2026-12-29T11:30:35Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 191,
-      "comment_count": 52,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old hash, or accidentally exposed email server or a database secret. The attacker will consume it and lo"
-    },
-    {
       "id": "HN-51108165",
       "hn_id": 51108165,
       "title": "Ask HN: What is the end game of AI?",
@@ -727,9 +768,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51108165",
       "category": "Other",
       "posted_at": "2026-12-29T18:59:30Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 67,
-      "comment_count": 173,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 72,
+      "comment_count": 177,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [
@@ -748,9 +789,9 @@
       "hn_url": "https://news.ycombinator.com/item?id=51113632",
       "category": "AI",
       "posted_at": "2026-12-30T02:47:06Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 112,
-      "comment_count": 127,
+      "fetched_at": "2026-12-31T19:55:47Z",
+      "score": 116,
+      "comment_count": 132,
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
@@ -773,48 +814,6 @@
       "score_gain_24h_observed": null,
       "comment_gain_24h_observed": null,
       "keywords": [],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51070459",
-      "hn_id": 51070459,
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "hn_url": "https://news.ycombinator.com/item?id=51070459",
-      "category": "AI",
-      "posted_at": "2026-12-27T04:46:00Z",
-      "fetched_at": "2026-12-31T06:35:19Z",
-      "score": 151,
-      "comment_count": 83,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "ai models"
-      ],
-      "selection_hints": [
-        "AI"
-      ],
-      "snippet": ""
-    },
-    {
-      "id": "HN-51077159",
-      "hn_id": 51077159,
-      "title": "Things AI won't do in 2027",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "hn_url": "https://news.ycombinator.com/item?id=51077159",
-      "category": "AI",
-      "posted_at": "2026-12-27T19:18:59Z",
-      "fetched_at": "2026-12-29T07:16:53Z",
-      "score": 115,
-      "comment_count": 101,
-      "score_gain_24h_observed": null,
-      "comment_gain_24h_observed": null,
-      "keywords": [
-        "things ai"
-      ],
       "selection_hints": [
         "AI"
       ],
